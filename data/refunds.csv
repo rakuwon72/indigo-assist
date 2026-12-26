@@ -1,0 +1,99 @@
+refund_id,pnr,reason,requested_at,hours_before_departure,fee_deducted_inr,refund_amount_inr,refund_to,status,expected_by,note
+R0001,XFNQXA,Cancelled by airline,2026-12-21T18:15:00+05:30,2.0,0,40152,Credit card,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0002,XSN42W,Cancelled by airline,2026-12-25T10:00:00+05:30,8.1,0,7956,UPI,Initiated,2027-01-05,"Full refund, flight cancelled by airline"
+R0003,XV4YNU,Cancelled by airline,2026-12-23T03:35:00+05:30,3.0,0,8932,Credit card,Processing,2027-01-01,"Full refund, flight cancelled by airline"
+R0004,XJD347,Cancelled by airline,2026-12-21T18:15:00+05:30,2.0,0,9915,Debit card,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0005,XUMVHL,Cancelled by airline,2026-12-25T11:00:00+05:30,4.9,0,64436,American Express card,Initiated,2027-01-25,"Full refund, flight cancelled by airline"
+R0006,X99WZM,Cancelled by airline,2026-12-23T11:55:00+05:30,1.0,0,9272,Net banking,Processing,2027-01-01,"Full refund, flight cancelled by airline"
+R0007,X6UWA9,Cancelled by airline,2026-12-21T15:15:00+05:30,5.0,0,10633,Credit card,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0008,XGM7KE,Cancelled by airline,2026-12-21T18:15:00+05:30,2.0,0,22566,Net banking,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0009,XL2QRC,Cancelled by airline,2026-12-20T12:50:00+05:30,4.0,0,7504,Credit card,Processing,2026-12-29,"Full refund, flight cancelled by airline"
+R0010,XMVVBD,Cancelled by airline,2026-12-21T18:15:00+05:30,2.0,0,21266,Credit card,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0011,XZX73T,Cancelled by airline,2026-12-22T08:30:00+05:30,2.0,0,4187,Credit card,Processing,2026-12-31,"Full refund, flight cancelled by airline"
+R0012,XDKQ77,Cancelled by airline,2026-12-21T15:15:00+05:30,3.0,0,15554,Travel agency,Processing,2027-01-08,"Full refund, flight cancelled by airline"
+R0013,XY55DG,Cancelled by airline,2026-12-24T05:50:00+05:30,4.0,0,9770,Travel agency,Processing,2027-01-13,"Full refund, flight cancelled by airline"
+R0014,XJWD7V,Cancelled by airline,2026-12-25T03:15:00+05:30,3.0,0,19150,Credit card,Initiated,2027-01-05,"Full refund, flight cancelled by airline"
+R0015,XXHPVP,Cancelled by airline,2026-12-25T08:00:00+05:30,7.9,0,16109,UPI,Initiated,2027-01-05,"Full refund, flight cancelled by airline"
+R0016,XHF674,Cancelled by airline,2026-12-20T09:15:00+05:30,1.0,0,16938,Travel agency,Completed,2027-01-07,"Full refund, flight cancelled by airline"
+R0017,X2YGDA,Cancelled by airline,2026-12-23T07:55:00+05:30,5.0,0,9334,UPI,Processing,2027-01-01,"Full refund, flight cancelled by airline"
+R0018,X7428E,Cancelled by airline,2026-12-25T08:00:00+05:30,10.1,0,13677,Travel agency,Initiated,2027-01-14,"Full refund, flight cancelled by airline"
+R0019,XKAKKX,Cancelled by airline,2026-12-25T09:00:00+05:30,10.6,0,12710,Debit card,Initiated,2027-01-05,"Full refund, flight cancelled by airline"
+R0020,XQVGNY,Cancelled by airline,2026-12-21T07:15:00+05:30,1.0,0,28636,UPI,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0021,XPJCSR,Cancelled by airline,2026-12-25T02:15:00+05:30,4.0,0,52688,Travel agency,Initiated,2027-01-14,"Full refund, flight cancelled by airline"
+R0022,XQPEYX,Cancelled by airline,2026-12-23T19:00:00+05:30,1.0,0,15315,Credit card,Processing,2027-01-01,"Full refund, flight cancelled by airline"
+R0023,X5A48X,Cancelled by airline,2026-12-21T10:55:00+05:30,4.0,0,36317,Debit card,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0024,XAPKQ5,Cancelled by airline,2026-12-25T10:00:00+05:30,9.6,0,25420,UPI,Initiated,2027-01-05,"Full refund, flight cancelled by airline"
+R0025,X9UMR2,Cancelled by airline,2026-12-21T15:15:00+05:30,3.0,0,15554,Credit card,Processing,2026-12-30,"Full refund, flight cancelled by airline"
+R0026,XHAUHN,No-show,2026-12-20T17:50:00+05:30,-8.0,16029,2661,UPI,Processing,2026-12-29,No-show: taxes only
+R0027,X4LKU5,Cancelled by customer,2026-12-22T07:01:00+05:30,22.1,8999,9345,Net banking,Processing,2026-12-31,
+R0028,XM5WMA,No-show,2026-12-22T17:35:00+05:30,-8.0,13093,3055,Travel agency,Processing,2027-01-11,No-show: taxes only
+R0029,XUX9PD,Cancelled by airline,2026-12-23T11:45:00+05:30,1.0,0,5530,UPI,Processing,2027-01-01,"Full refund, flight cancelled by airline"
+R0030,X2SV2F,Cancelled by customer,2026-12-13T05:04:00+05:30,205.0,7354,1608,Debit card,Completed,2026-12-22,Fee capped at base fare plus fuel
+R0031,XC8K56,Cancelled by customer,2026-12-19T08:58:00+05:30,34.9,1599,5414,UPI,Completed,2026-12-29,
+R0032,X8AUKH,Cancelled by customer,2026-12-15T23:35:00+05:30,164.3,7497,9444,UPI,Completed,2026-12-24,
+R0033,XL668U,No-show,2026-12-23T02:05:00+05:30,-8.0,4370,1458,Credit card,Processing,2027-01-01,No-show: taxes only
+R0034,X7WD9P,Cancelled by customer,2026-12-14T22:29:00+05:30,229.8,3999,3298,UPI,Completed,2026-12-23,
+R0035,X2H6CN,Cancelled by customer,2026-12-22T14:17:00+05:30,6.5,3171,779,Credit card,Processing,2026-12-31,Fee capped at base fare plus fuel
+R0036,XHATVC,Cancelled by customer,2026-12-21T13:31:00+05:30,46.9,1599,3444,UPI,Processing,2026-12-30,
+R0037,XG9NU3,Cancelled by customer,2026-11-14T08:41:00+05:30,884.5,13998,8848,UPI,Completed,2026-11-24,
+R0038,XD2RW6,Cancelled by customer,2026-12-13T11:03:00+05:30,176.9,4998,14184,UPI,Completed,2026-12-22,
+R0039,X8W6FW,No-show,2026-12-23T15:10:00+05:30,-8.0,3786,809,Debit card,Processing,2027-01-01,No-show: taxes only
+R0040,XN94UZ,Cancelled by airline,2026-12-23T15:00:00+05:30,5.0,0,13869,American Express card,Processing,2027-01-21,"Full refund, flight cancelled by airline"
+R0041,XFSB56,Cancelled by customer,2026-12-02T10:58:00+05:30,488.6,17196,14688,Credit card,Completed,2026-12-11,
+R0042,XHNULM,Cancelled by customer,2026-12-20T03:19:00+05:30,127.1,6999,10208,Travel agency,Completed,2027-01-07,
+R0043,XV37UN,Cancelled by airline,2026-12-24T08:50:00+05:30,1.0,0,11068,UPI,Processing,2027-01-04,"Full refund, flight cancelled by airline"
+R0044,XQ8A2C,Cancelled by customer,2026-12-19T20:27:00+05:30,89.7,4299,1807,UPI,Completed,2026-12-29,
+R0045,XJ64RN,Cancelled by customer,2026-12-02T11:22:00+05:30,522.5,3999,3349,Travel agency,Completed,2026-12-22,
+R0046,XCJZ8Y,Cancelled by customer,2026-12-04T23:41:00+05:30,402.4,4998,4968,Debit card,Completed,2026-12-15,
+R0047,XBYKT9,Cancelled by customer,2026-12-16T06:21:00+05:30,127.8,3892,815,Travel agency,Completed,2027-01-05,Fee capped at base fare plus fuel
+R0048,XFTKXL,Cancelled by customer,2026-12-13T14:47:00+05:30,268.0,3324,786,UPI,Completed,2026-12-22,Fee capped at base fare plus fuel
+R0049,X2X3M9,Cancelled by customer,2026-12-13T18:27:00+05:30,181.1,4299,2945,Debit card,Completed,2026-12-22,
+R0050,X3YN4B,Cancelled by airline,2026-12-22T10:15:00+05:30,3.0,0,30024,UPI,Processing,2026-12-31,"Full refund, flight cancelled by airline"
+R0051,XW9SR8,Cancelled by customer,2026-12-18T11:05:00+05:30,90.0,4299,1615,Debit card,Completed,2026-12-29,
+R0052,XXKHJH,Cancelled by customer,2026-12-09T18:43:00+05:30,336.4,2645,752,Travel agency,Completed,2026-12-29,Fee capped at base fare plus fuel
+R0053,XQJF5B,Cancelled by customer,2026-12-01T02:39:00+05:30,831.7,5264,1504,Debit card,Completed,2026-12-10,Fee capped at base fare plus fuel
+R0054,XA7L8A,Cancelled by customer,2026-12-02T11:13:00+05:30,931.9,2499,1570,UPI,Completed,2026-12-11,
+R0055,XGYF84,Cancelled by customer,2026-12-23T13:27:00+05:30,401.7,6140,1548,Travel agency,Processing,2027-01-12,Fee capped at base fare plus fuel
+R0056,XBQMDB,Cancelled by customer,2026-12-14T15:09:00+05:30,638.0,6827,2741,Debit card,Completed,2026-12-23,Fee capped at base fare plus fuel
+R0057,XH9MXW,Cancelled by customer,2026-12-22T17:04:00+05:30,73.2,4999,17493,Travel agency,Processing,2027-01-11,
+R0058,X6NKKS,Cancelled by customer,2026-12-22T05:24:00+05:30,79.4,1499,26428,Credit card,Processing,2026-12-31,
+R0059,XJJQXS,Cancelled by customer,2026-12-17T01:11:00+05:30,460.7,2999,6371,Travel agency,Processing,2027-01-06,
+R0060,XCL769,Cancelled by customer,2026-11-30T05:56:00+05:30,625.6,4998,13670,Travel agency,Completed,2026-12-18,
+R0061,X9Z9RA,Cancelled by customer,2026-12-12T09:23:00+05:30,599.2,9996,22748,Debit card,Completed,2026-12-22,
+R0062,XQ9N4L,Cancelled by customer,2026-12-07T01:56:00+05:30,630.6,2997,25359,Credit card,Completed,2026-12-16,
+R0063,XYDD88,Cancelled by customer,2026-12-02T01:35:00+05:30,588.6,3499,795,Debit card,Completed,2026-12-11,Fee capped at base fare plus fuel
+R0064,XTFD5T,Cancelled by customer,2026-12-21T06:34:00+05:30,224.2,6999,4695,UPI,Processing,2026-12-30,
+R0065,XG232G,Cancelled by customer,2026-12-22T23:24:00+05:30,448.5,9998,24452,Credit card,Processing,2026-12-31,
+R0066,X8CUAZ,Cancelled by customer,2026-12-15T00:57:00+05:30,537.5,0,40500,UPI,Completed,2026-12-24,"48-hour look-in, no fee"
+R0067,XWHKCF,Cancelled by customer,2026-12-20T03:59:00+05:30,343.3,3135,777,UPI,Processing,2026-12-29,Fee capped at base fare plus fuel
+R0068,XGN2JG,Cancelled by customer,2026-12-25T02:37:00+05:30,249.5,2499,1752,Credit card,Initiated,2027-01-05,
+R0069,X7SEEB,Cancelled by customer,2026-12-21T13:22:00+05:30,384.8,5130,1496,Debit card,Processing,2026-12-30,Fee capped at base fare plus fuel
+R0070,X6VLBZ,Cancelled by customer,2026-12-08T04:00:00+05:30,660.8,2883,764,Credit card,Completed,2026-12-17,Fee capped at base fare plus fuel
+R0071,XSPYP5,Cancelled by customer,2026-12-04T15:09:00+05:30,699.1,20997,27582,Debit card,Completed,2026-12-15,
+R0072,XFG8A5,Cancelled by customer,2026-12-15T07:11:00+05:30,335.1,8598,8588,Credit card,Completed,2026-12-24,
+R0073,XHFVQS,Cancelled by customer,2026-12-24T23:57:00+05:30,55.2,2983,769,Travel agency,Initiated,2027-01-13,Fee capped at base fare plus fuel
+R0074,XK98X3,Cancelled by customer,2026-12-25T07:20:00+05:30,220.0,4998,3682,Net banking,Initiated,2027-01-05,
+R0075,X8MTR8,Cancelled by customer,2026-12-17T05:47:00+05:30,559.8,3988,819,Travel agency,Completed,2027-01-06,Fee capped at base fare plus fuel
+R0076,X9P52Q,Cancelled by customer,2026-12-15T06:33:00+05:30,557.8,15996,12404,Travel agency,Completed,2027-01-04,
+R0077,X98Y84,Cancelled by customer,2026-12-24T18:00:00+05:30,337.9,999,6052,Net banking,Initiated,2027-01-04,
+R0078,X3TTML,Cancelled by customer,2026-12-11T06:12:00+05:30,348.5,4998,2994,Net banking,Completed,2026-12-22,
+R0079,XGRPMT,Cancelled by customer,2026-11-21T03:28:00+05:30,1093.8,0,6764,American Express card,Completed,2026-12-21,"48-hour look-in, no fee"
+R0080,XXWBU6,Cancelled by customer,2026-12-04T04:31:00+05:30,776.2,5746,1528,American Express card,Processing,2027-01-04,Fee capped at base fare plus fuel
+R0081,XXLSSU,Cancelled by customer,2026-11-25T13:55:00+05:30,1103.7,8476,1664,Debit card,Completed,2026-12-04,Fee capped at base fare plus fuel
+R0082,XX7NPV,Cancelled by customer,2026-12-24T18:20:00+05:30,121.6,1998,9232,Travel agency,Initiated,2027-01-13,
+R0083,XXBQJL,Cancelled by customer,2026-12-22T20:29:00+05:30,252.3,9998,25978,Travel agency,Processing,2027-01-11,
+R0084,X6TWUP,Cancelled by customer,2026-12-25T03:44:00+05:30,129.8,17196,6756,Travel agency,Initiated,2027-01-14,
+R0085,XY3SXU,Cancelled by customer,2026-12-21T02:39:00+05:30,113.9,999,6672,Credit card,Processing,2026-12-30,
+R0086,XZSPRK,Cancelled by customer,2026-11-26T01:05:00+05:30,757.1,999,7552,Travel agency,Completed,2026-12-16,
+R0087,XBKGVR,Cancelled by customer,2026-12-07T09:49:00+05:30,486.1,9998,17150,Travel agency,Completed,2026-12-25,
+R0088,XNYREL,Cancelled by customer,2026-12-18T20:42:00+05:30,519.4,3163,778,UPI,Processing,2026-12-29,Fee capped at base fare plus fuel
+R0089,X797RV,Cancelled by customer,2026-12-18T18:38:00+05:30,289.6,4998,16290,Travel agency,Processing,2027-01-07,
+R0090,X4EEUZ,Cancelled by customer,2026-12-24T11:59:00+05:30,200.8,6784,1580,Debit card,Processing,2027-01-04,Fee capped at base fare plus fuel
+R0091,XV4Q5Y,Cancelled by customer,2026-12-25T04:44:00+05:30,98.8,4299,4736,Credit card,Initiated,2027-01-05,
+R0092,X25232,Cancelled by customer,2026-12-23T06:04:00+05:30,95.1,4999,8238,Debit card,Processing,2027-01-01,
+R0093,XRDN64,Cancelled by customer,2026-12-23T04:14:00+05:30,147.3,17196,16356,Net banking,Processing,2027-01-01,
+R0094,XB73RF,Cancelled by customer,2026-11-28T17:22:00+05:30,716.3,13998,6826,Travel agency,Completed,2026-12-17,
+R0095,XLF9VA,Cancelled by customer,2026-11-25T09:08:00+05:30,869.4,12897,9387,American Express card,Completed,2026-12-24,
+R0096,XLNRR6,Cancelled by customer,2026-12-25T03:52:00+05:30,275.0,14999,17868,Travel agency,Initiated,2027-01-14,
+R0097,XXK5KR,Cancelled by customer,2026-12-02T17:20:00+05:30,548.2,8598,5682,Credit card,Completed,2026-12-11,
+R0098,X59Q7M,Cancelled by customer,2026-11-27T17:54:00+05:30,715.0,3764,808,Travel agency,Completed,2026-12-17,Fee capped at base fare plus fuel

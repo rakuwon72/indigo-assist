@@ -1,0 +1,361 @@
+pnr,customer_id,contact_last_name,contact_email,flight_id,status,fare_type,passengers,booking_channel,payment_method,booked_at,base_fare_and_fuel_per_pax,taxes_per_pax,convenience_fee_per_pax,addons_total,total_paid_inr,checkin_baggage_kg_per_pax,bluchips_expected_or_earned
+XFNQXA,C0125,Rao,imran.rao125@example.com,9046-20261221,Cancelled by airline,UpFront,3,IndiGo app,Credit card,2026-11-17T08:04:00+05:30,11871,1214,299,0,40152,20,0
+XSN42W,C0092,Reddy,ishaan.reddy92@example.com,9044-20261225,Cancelled by airline,Lite,2,IndiGo website,UPI,2026-11-17T06:42:00+05:30,2913,766,299,0,7956,0,0
+XV4YNU,C0021,Mishra,ishaan.mishra21@example.com,9001-20261223,Cancelled by airline,Flexi Plus,1,IndiGo app,Credit card,2026-12-09T02:22:00+05:30,7631,1002,299,0,8932,15,0
+XJD347,C0066,Banerjee,maria.banerjee66@example.com,9046-20261221,Cancelled by airline,Saver,1,IndiGo website,Debit card,2026-11-29T02:17:00+05:30,8187,1029,299,400,9915,15,0
+XUMVHL,C0158,Bose,nikhil.bose158@example.com,9066-20261225,Cancelled by airline,Flexi Plus,4,IndiGo website,American Express card,2026-12-17T01:28:00+05:30,12390,3020,699,0,64436,30,0
+X99WZM,C0042,Singh,gurleen.singh42@example.com,9037-20261223,Cancelled by airline,Saver,2,IndiGo website,Net banking,2026-12-12T13:35:00+05:30,3159,778,299,800,9272,15,0
+X6UWA9,C0157,Singh,lakshmi.singh157@example.com,9046-20261221,Cancelled by airline,Flexi Plus,1,IndiGo app,Credit card,2026-11-13T10:07:00+05:30,9251,1083,299,0,10633,15,0
+XGM7KE,C0163,Joshi,pooja.joshi163@example.com,9046-20261221,Cancelled by airline,Flexi Plus,2,IndiGo website,Net banking,2026-11-17T07:33:00+05:30,9251,1083,299,1300,22566,15,0
+XL2QRC,C0116,Gupta,rohan.gupta116@example.com,9026-20261220,Cancelled by airline,Flexi Plus,1,IndiGo website,Credit card,2026-11-19T14:18:00+05:30,6271,934,299,0,7504,15,0
+XMVVBD,C0102,Mishra,kavya.mishra102@example.com,9046-20261221,Cancelled by airline,Flexi Plus,2,IndiGo website,Credit card,2026-12-18T11:21:00+05:30,9251,1083,299,0,21266,15,0
+XZX73T,C0087,Fernandes,imran.fernandes87@example.com,9061-20261222,Cancelled by airline,Flexi Plus,1,IndiGo website,Credit card,2026-11-25T03:17:00+05:30,2493,745,299,650,4187,15,0
+XDKQ77,C0051,Fernandes,vivaan.fernandes51@example.com,9080-20261221,Cancelled by airline,Saver,1,Travel agent,Agency account,2026-12-21T05:50:00+05:30,12528,3026,0,0,15554,30,0
+XY55DG,C0184,Bose,maria.bose184@example.com,9027-20261224,Cancelled by airline,Flexi Plus,2,Travel agent,Agency account,2026-12-04T08:58:00+05:30,4062,823,0,0,9770,15,0
+XJWD7V,C0078,Das,maria.das78@example.com,9041-20261225,Cancelled by airline,Saver,2,IndiGo website,Credit card,2026-12-24T08:15:00+05:30,8244,1032,299,0,19150,15,0
+XXHPVP,C0129,Das,vivaan.das129@example.com,9066-20261225,Cancelled by airline,Flexi Plus,1,IndiGo website,UPI,2026-12-17T04:24:00+05:30,12390,3020,699,0,16109,30,0
+XHF674,C0101,Nair,zoya.nair101@example.com,9009-20261220,Cancelled by airline,Flexi Plus,2,Travel agent,Agency account,2026-12-04T01:35:00+05:30,7475,994,0,0,16938,15,0
+X2YGDA,C0156,Verma,ayesha.verma156@example.com,9037-20261223,Cancelled by airline,Flexi Plus,2,IndiGo website,UPI,2026-11-19T23:03:00+05:30,3570,798,299,0,9334,15,0
+X7428E,C0138,Mishra,pooja.mishra138@example.com,9044-20261225,Cancelled by airline,Saver,3,Travel agent,Agency account,2026-12-13T09:46:00+05:30,3132,777,0,1950,13677,15,0
+XKAKKX,C0080,Banerjee,harpreet.banerjee80@example.com,9006-20261225,Cancelled by airline,Saver,2,IndiGo website,Debit card,2026-12-03T22:29:00+05:30,5177,879,299,0,12710,15,0
+XQVGNY,C0110,Gupta,imran.gupta110@example.com,9031-20261221,Cancelled by airline,Saver,4,IndiGo app,UPI,2026-11-08T17:33:00+05:30,5943,917,299,0,28636,15,0
+XPJCSR,C0035,Mehta,zoya.mehta35@example.com,9041-20261225,Cancelled by airline,UpFront,4,Travel agent,Agency account,2026-12-15T02:35:00+05:30,11954,1218,0,0,52688,20,0
+XQPEYX,C0030,Mehta,aarav.mehta30@example.com,9048-20261223,Cancelled by airline,Flexi Plus,3,IndiGo app,Credit card,2026-11-10T08:11:00+05:30,3987,819,299,0,15315,15,0
+X5A48X,C0143,Bose,kavya.bose143@example.com,9082-20261221,Cancelled by airline,UpFront,1,IndiGo website,Debit card,2026-11-11T18:33:00+05:30,31636,3982,699,0,36317,35,0
+XAPKQ5,C0116,Gupta,rohan.gupta116@example.com,9006-20261225,Cancelled by airline,Saver,4,IndiGo website,UPI,2026-11-19T17:37:00+05:30,5177,879,299,0,25420,15,0
+X9UMR2,C0117,Verma,ishaan.verma117@example.com,9080-20261221,Cancelled by airline,Saver,1,Call centre,Credit card,2026-12-05T16:47:00+05:30,12528,3026,0,0,15554,30,0
+XHAUHN,C0144,Rao,isha.rao144@example.com,9025-20261220,No-show,Saver,3,IndiGo app,UPI,2026-12-15T01:57:00+05:30,5343,887,299,1200,20787,15,0
+X4LKU5,C0119,Fernandes,vivaan.fernandes119@example.com,9067-20261223,Cancelled by customer,Saver,1,IndiGo app,Net banking,2026-12-05T17:45:00+05:30,15185,3159,699,400,19443,30,0
+XCL5QA,C0015,Kapoor,rohan.kapoor15@example.com,9013-20261220,Flown,Saver,2,Travel agent,Agency account,2026-11-28T15:00:00+05:30,3568,798,0,0,8732,15,0
+XMK4LU,C0141,Gupta,joseph.gupta141@example.com,9059-20261225,No-show,Saver,3,IndiGo website,UPI,2026-11-23T06:55:00+05:30,2570,748,299,0,10851,15,0
+XM5WMA,C0047,Joshi,isha.joshi47@example.com,9068-20261222,No-show,Saver,1,Travel agent,Agency account,2026-12-01T11:43:00+05:30,13093,3055,0,0,16148,30,0
+XUX9PD,C0082,Joshi,arjun.joshi82@example.com,9060-20261223,Cancelled by airline,Saver,1,IndiGo website,UPI,2026-11-29T17:56:00+05:30,4391,840,299,0,5530,15,0
+X6A59U,C0010,Verma,gurleen.verma10@example.com,9035-20261224,Flown,Flexi Plus,1,IndiGo app,UPI,2026-11-09T09:16:00+05:30,7043,972,299,0,8314,15,840
+X3E8TB,C0190,Singh,gurleen.singh190@example.com,9072-20261223,Flown,Lite,2,IndiGo website,UPI,2026-12-01T10:29:00+05:30,10977,2949,699,0,29250,0,0
+X6NUS4,C0031,Joshi,aarav.joshi31@example.com,9078-20261222,Flown,Saver,2,Call centre,UPI,2026-11-16T16:18:00+05:30,4896,2645,0,0,15082,30,384
+X2QBCM,C0078,Das,maria.das78@example.com,9060-20261220,Flown,Flexi Plus,2,IndiGo website,Debit card,2026-12-01T17:20:00+05:30,4300,835,299,700,11568,15,0
+XFWA34,C0089,Mehta,suresh.mehta89@example.com,9023-20261224,Flown,Saver,2,IndiGo app,UPI,2026-12-01T12:42:00+05:30,5702,905,299,0,13812,15,684
+XC9FFE,C0185,Bose,riya.bose185@example.com,9025-20261221,Flown,Stretch,2,IndiGo website,Credit card,2026-11-10T00:52:00+05:30,8983,2237,299,800,23838,30,0
+X555EQ,C0023,Kaur,rohan.kaur23@example.com,9031-20261222,Flown,Saver,4,IndiGo website,American Express card,2026-11-12T06:37:00+05:30,3601,800,299,0,18800,15,0
+X7EZGZ,C0150,Das,ayesha.das150@example.com,9045-20261223,Flown,Saver,1,IndiGo app,Net banking,2026-12-04T16:21:00+05:30,7986,1019,299,0,9304,15,0
+X6CHQ3,C0185,Bose,riya.bose185@example.com,9017-20261225,Flown,Saver,3,IndiGo app,Net banking,2026-11-25T19:18:00+05:30,3065,773,299,0,12411,15,0
+X9AJWX,C0059,Khan,kavya.khan59@example.com,9034-20261222,Flown,Lite,1,Travel agent,Agency account,2026-11-07T19:35:00+05:30,7221,981,0,2000,10202,0,576
+XKPQH3,C0180,Banerjee,aarav.banerjee180@example.com,9082-20261224,Flown,Saver,1,IndiGo website,UPI,2026-11-29T20:26:00+05:30,30797,3940,699,0,35436,30,3684
+X88TGS,C0055,Joshi,diya.joshi55@example.com,9050-20261220,Flown,Lite,1,IndiGo website,UPI,2026-11-30T02:50:00+05:30,3436,792,299,2000,6527,0,544
+XS9PBT,C0114,Sharma,harpreet.sharma114@example.com,9006-20261220,Flown,Saver,3,IndiGo app,Credit card,2026-12-08T11:50:00+05:30,7468,993,299,0,26280,15,888
+XK4BAQ,C0164,Gupta,joseph.gupta164@example.com,9077-20261220,Flown,Saver,1,Travel agent,Agency account,2026-11-26T03:03:00+05:30,4175,2609,0,12999,19783,30,328
+X2SV2F,C0122,Bose,kavya.bose122@example.com,9044-20261221,Cancelled by customer,Saver,2,IndiGo website,Debit card,2026-11-14T22:46:00+05:30,3677,804,299,800,10360,15,0
+XPU7V6,C0010,Verma,gurleen.verma10@example.com,9069-20261225,Flown,UpFront,2,IndiGo website,UPI,2026-12-21T00:52:00+05:30,18295,3315,699,0,44618,35,2184
+X7Z2BW,C0114,Sharma,harpreet.sharma114@example.com,9077-20261221,Flown,Saver,1,IndiGo website,Net banking,2026-11-08T05:04:00+05:30,3908,2595,699,0,7202,30,468
+XC8K56,C0059,Khan,kavya.khan59@example.com,9014-20261220,Cancelled by customer,UpFront,1,Call centre,UPI,2026-12-13T22:15:00+05:30,6089,924,0,0,7013,20,0
+X8AUKH,C0182,Mehta,ananya.mehta182@example.com,9038-20261222,Cancelled by customer,Flexi Plus,3,IndiGo app,UPI,2026-12-13T02:11:00+05:30,4788,859,299,0,17838,15,0
+XPH2CG,C0086,Patel,gurleen.patel86@example.com,9055-20261221,Flown,Flexi Plus,2,IndiGo app,Credit card,2026-12-15T14:38:00+05:30,4658,853,299,0,11620,15,0
+X2PDYU,C0117,Verma,ishaan.verma117@example.com,9074-20261221,Flown,Saver,1,Travel agent,Agency account,2026-11-22T20:29:00+05:30,8877,2844,0,0,11721,20,704
+XJ7CME,C0027,Patel,isha.patel27@example.com,9076-20261220,Flown,Saver,1,IndiGo website,UPI,2026-12-16T03:33:00+05:30,4143,2607,699,0,7449,20,0
+XL668U,C0081,Kaur,nikhil.kaur81@example.com,9044-20261222,No-show,Saver,2,IndiGo website,Credit card,2026-11-10T06:36:00+05:30,2185,729,299,0,6426,15,0
+X7WD9P,C0043,Rao,ayesha.rao43@example.com,9077-20261224,Cancelled by customer,Saver,1,IndiGo app,UPI,2026-12-12T00:05:00+05:30,4664,2633,699,0,7996,30,0
+XWWEHP,C0163,Joshi,pooja.joshi163@example.com,9058-20261224,Flown,Lite,2,IndiGo app,Credit card,2026-11-23T13:06:00+05:30,5029,871,299,1300,13698,0,800
+XUSBSA,C0086,Patel,gurleen.patel86@example.com,9077-20261220,Flown,Flexi Plus,1,IndiGo app,Credit card,2026-12-01T09:39:00+05:30,4718,2636,699,0,8053,30,0
+X2H6CN,C0149,Das,maria.das149@example.com,9050-20261222,Cancelled by customer,Saver,1,IndiGo app,Credit card,2026-12-22T14:05:00+05:30,3171,779,299,0,4249,15,0
+X44Y85,C0078,Das,maria.das78@example.com,9002-20261223,Flown,Flexi Plus,1,IndiGo website,Debit card,2026-12-12T05:59:00+05:30,5860,913,299,350,7422,15,0
+X9USQN,C0061,Iyer,diya.iyer61@example.com,9078-20261223,Flown,Lite,4,IndiGo app,Credit card,2026-12-22T17:28:00+05:30,4373,2619,699,0,30764,0,602
+XDZS9T,C0185,Bose,riya.bose185@example.com,9012-20261223,Flown,Saver,1,IndiGo website,American Express card,2026-11-24T05:26:00+05:30,8447,1042,299,650,10438,15,0
+XXWJFU,C0196,Kaur,farhan.kaur196@example.com,9010-20261224,Flown,Saver,1,IndiGo website,UPI,2026-11-20T07:45:00+05:30,10155,1128,299,0,11582,15,1616
+XHATVC,C0058,Joshi,diya.joshi58@example.com,9052-20261223,Cancelled by customer,UpFront,1,IndiGo app,UPI,2026-11-18T23:06:00+05:30,4212,831,299,0,5342,20,0
+XG9NU3,C0032,Reddy,aarav.reddy32@example.com,9063-20261221,Cancelled by customer,Saver,2,IndiGo app,UPI,2026-11-11T15:55:00+05:30,8593,2830,699,0,24244,30,0
+XD2RW6,C0098,Mehta,priya.mehta98@example.com,9020-20261220,Cancelled by customer,Flexi Plus,2,IndiGo app,UPI,2026-12-11T05:30:00+05:30,8544,1047,299,0,19780,15,0
+XS5BBY,C0094,Rao,imran.rao94@example.com,9078-20261224,Flown,Saver,1,IndiGo website,Credit card,2026-12-20T10:06:00+05:30,4582,2629,699,0,7910,30,0
+XZZN2W,C0028,Gupta,harpreet.gupta28@example.com,9050-20261221,Flown,Saver,1,IndiGo website,Net banking,2026-11-28T02:12:00+05:30,4050,822,299,350,5521,15,0
+X8W6FW,C0085,Kapoor,pooja.kapoor85@example.com,9039-20261223,No-show,Saver,1,IndiGo website,Debit card,2026-12-03T21:28:00+05:30,3786,809,299,0,4894,15,0
+XN94UZ,C0200,Mishra,nikhil.mishra200@example.com,9048-20261223,Cancelled by airline,Saver,3,IndiGo website,American Express card,2026-11-20T06:52:00+05:30,3528,796,299,0,13869,15,0
+XYSM7Y,C0140,Banerjee,ishaan.banerjee140@example.com,9075-20261224,Flown,Lite,4,IndiGo website,UPI,2026-12-01T09:11:00+05:30,4382,2619,699,14000,44800,0,0
+XP6PVE,C0039,Verma,ayesha.verma39@example.com,9010-20261222,Flown,Saver,1,IndiGo website,UPI,2026-11-30T23:17:00+05:30,7858,1013,299,0,9170,15,0
+XPAN7J,C0110,Gupta,imran.gupta110@example.com,9081-20261224,Flown,Saver,2,Call centre,Debit card,2026-12-11T09:03:00+05:30,23073,3554,0,0,53254,30,0
+XFSB56,C0134,Kaur,dev.kaur134@example.com,9006-20261222,Cancelled by customer,Saver,4,Call centre,Credit card,2026-11-23T19:31:00+05:30,7001,970,0,2600,34484,15,0
+XHNULM,C0072,Pillai,zoya.pillai72@example.com,9070-20261225,Cancelled by customer,Saver,1,Travel agent,Agency account,2026-12-10T18:34:00+05:30,14102,3105,0,0,17207,30,0
+XG62BY,C0089,Mehta,suresh.mehta89@example.com,9070-20261220,Flown,Flexi Plus,3,IndiGo website,Debit card,2026-12-19T06:00:00+05:30,14897,3145,699,0,56223,30,1776
+XGWVJ7,C0040,Nair,isha.nair40@example.com,9040-20261223,Flown,Saver,1,IndiGo app,Net banking,2026-12-01T23:00:00+05:30,4123,826,299,0,5248,15,574
+XV37UN,C0149,Das,maria.das149@example.com,9027-20261224,Cancelled by airline,Flexi Plus,2,IndiGo app,UPI,2026-11-17T23:11:00+05:30,4062,823,299,700,11068,15,0
+XQ8A2C,C0105,Mehta,isha.mehta105@example.com,9016-20261223,Cancelled by customer,Saver,1,IndiGo app,UPI,2026-11-27T04:25:00+05:30,5225,881,299,0,6405,15,0
+X48VXN,C0078,Das,maria.das78@example.com,9008-20261221,Flown,Saver,1,IndiGo website,UPI,2026-12-12T07:38:00+05:30,5618,901,299,0,6818,15,0
+XWUPF4,C0192,Mehta,joseph.mehta192@example.com,9081-20261223,Flown,Saver,1,IndiGo website,Net banking,2026-11-19T15:47:00+05:30,26831,3742,699,0,31272,30,0
+XTRUEC,C0099,Kapoor,suresh.kapoor99@example.com,9030-20261220,Flown,Flexi Plus,1,Call centre,Net banking,2026-12-16T21:33:00+05:30,4447,842,0,0,5289,15,0
+XC9PSW,C0039,Verma,ayesha.verma39@example.com,9003-20261221,Flown,Flexi Plus,1,IndiGo app,American Express card,2026-11-21T02:46:00+05:30,10291,1135,299,0,11725,15,0
+XHALSQ,C0081,Kaur,nikhil.kaur81@example.com,9067-20261223,Flown,Flexi Plus,2,IndiGo app,Debit card,2026-12-07T05:38:00+05:30,17159,3258,699,0,42232,30,2052
+XUPWHR,C0062,Gupta,aarav.gupta62@example.com,9026-20261222,Flown,Lite,2,IndiGo app,Debit card,2026-12-08T23:12:00+05:30,4028,821,299,1300,11596,0,560
+X5XNPH,C0133,Khan,joseph.khan133@example.com,9055-20261222,Flown,Flexi Plus,1,Travel agent,Agency account,2026-11-11T07:27:00+05:30,3075,774,0,0,3849,15,300
+XJ64RN,C0151,Mehta,dev.mehta151@example.com,9075-20261224,Cancelled by customer,Saver,1,Travel agent,Agency account,2026-11-17T05:12:00+05:30,4712,2636,0,0,7348,20,0
+XBE7TF,C0124,Verma,karan.verma124@example.com,9063-20261222,Flown,UpFront,2,IndiGo website,Credit card,2026-12-18T09:46:00+05:30,14616,3131,699,0,36892,35,1752
+XCJZ8Y,C0101,Nair,zoya.nair101@example.com,9044-20261221,Cancelled by customer,Flexi Plus,2,IndiGo website,Debit card,2026-11-23T07:31:00+05:30,4155,828,299,0,10564,15,0
+XLEUVB,C0178,Singh,suresh.singh178@example.com,9031-20261223,Flown,Lite,4,Call centre,Net banking,2026-12-09T02:29:00+05:30,3766,808,0,9600,27896,0,0
+X2F3PG,C0078,Das,maria.das78@example.com,9042-20261221,Flown,Saver,1,IndiGo website,Credit card,2026-11-12T17:17:00+05:30,6283,934,299,5999,13515,15,0
+XLZWHN,C0066,Banerjee,maria.banerjee66@example.com,9083-20261224,Flown,Saver,2,IndiGo website,Credit card,2026-12-11T06:07:00+05:30,18882,3344,699,0,45850,30,0
+XD6P8X,C0091,Patel,imran.patel91@example.com,9047-20261223,Flown,Saver,4,IndiGo website,UPI,2026-12-01T11:38:00+05:30,4017,821,299,0,20548,15,560
+X6YBZX,C0186,Singh,ananya.singh186@example.com,9013-20261221,Flown,Saver,1,Call centre,Debit card,2026-11-24T21:43:00+05:30,4916,866,0,0,5782,15,392
+X45FRZ,C0098,Mehta,priya.mehta98@example.com,9075-20261223,Flown,Saver,1,IndiGo app,UPI,2026-11-11T16:06:00+05:30,5169,2658,699,0,8526,20,714
+X6PMNA,C0159,Reddy,sneha.reddy159@example.com,9064-20261222,Flown,Saver,1,Travel agent,Agency account,2026-11-09T01:28:00+05:30,8103,2805,0,0,10908,30,648
+XZGV84,C0075,Mishra,meera.mishra75@example.com,9035-20261225,No-show,Saver,1,IndiGo website,Credit card,2026-12-21T09:42:00+05:30,5929,916,299,0,7144,15,0
+XBYKT9,C0144,Rao,isha.rao144@example.com,9016-20261221,Cancelled by customer,Lite,1,Travel agent,Agency account,2026-11-12T13:50:00+05:30,3892,815,0,0,4707,0,0
+XWL7M2,C0048,Kaur,nikhil.kaur48@example.com,9016-20261220,Flown,Saver,2,IndiGo website,UPI,2026-12-20T03:15:00+05:30,5441,892,299,0,13264,15,0
+XK6996,C0134,Kaur,dev.kaur134@example.com,9023-20261221,Flown,Flexi Plus,1,IndiGo app,Net banking,2026-12-04T01:13:00+05:30,5790,910,299,0,6999,15,0
+X2XZVN,C0069,Kapoor,nikhil.kapoor69@example.com,9019-20261220,Flown,Flexi Plus,1,IndiGo website,Debit card,2026-12-08T00:27:00+05:30,7618,1001,299,0,8918,15,0
+X5SCW5,C0002,Banerjee,aarav.banerjee2@example.com,9059-20261223,Flown,Flexi Plus,1,IndiGo app,Credit card,2026-11-09T10:23:00+05:30,4035,822,299,0,5156,15,480
+XHC6DK,C0023,Kaur,rohan.kaur23@example.com,9079-20261224,Flown,UpFront,1,IndiGo app,Credit card,2026-11-30T20:53:00+05:30,28436,3822,699,850,33807,35,0
+XZGRDL,C0140,Banerjee,ishaan.banerjee140@example.com,9002-20261221,Flown,Saver,1,IndiGo app,UPI,2026-11-12T05:38:00+05:30,4473,844,299,0,5616,15,0
+XFTKXL,C0130,Rao,dev.rao130@example.com,9018-20261224,Cancelled by customer,Saver,1,IndiGo app,UPI,2026-12-03T08:41:00+05:30,3324,786,299,0,4409,15,0
+XRHCLB,C0056,Reddy,aditya.reddy56@example.com,9023-20261224,Flown,Saver,2,IndiGo website,Debit card,2026-11-29T07:48:00+05:30,5702,905,299,0,13812,15,798
+XVZ4VY,C0069,Kapoor,nikhil.kapoor69@example.com,9030-20261220,Flown,Saver,1,IndiGo website,Credit card,2026-11-12T05:37:00+05:30,3935,817,299,0,5051,15,0
+X2X3M9,C0070,Fernandes,nikhil.fernandes70@example.com,9011-20261221,Cancelled by customer,Saver,1,IndiGo app,Debit card,2026-12-01T15:42:00+05:30,6309,935,299,0,7543,15,0
+X5W4QS,C0034,Khan,isha.khan34@example.com,9075-20261221,Flown,Saver,2,IndiGo app,Credit card,2026-12-11T18:36:00+05:30,5087,2654,699,0,16880,20,0
+XW97EH,C0145,Reddy,joseph.reddy145@example.com,9050-20261220,Flown,Saver,1,IndiGo app,UPI,2026-12-02T09:22:00+05:30,3695,805,299,0,4799,15,0
+XSUY98,C0137,Pillai,vivaan.pillai137@example.com,9046-20261222,Flown,Saver,1,IndiGo website,UPI,2026-11-22T05:03:00+05:30,6226,931,299,0,7456,15,992
+XWPUK3,C0188,Pillai,maria.pillai188@example.com,9010-20261224,Flown,Lite,3,IndiGo app,Debit card,2026-11-17T03:09:00+05:30,9444,1092,299,7200,39705,0,1316
+XCKT2L,C0111,Joshi,tara.joshi111@example.com,9004-20261220,Flown,Saver,2,Travel agent,Agency account,2026-11-14T15:50:00+05:30,7308,985,0,0,16586,15,584
+XCRB8J,C0093,Kapoor,vivaan.kapoor93@example.com,9065-20261224,Flown,Saver,2,Travel agent,Agency account,2026-11-29T05:12:00+05:30,7198,2760,0,0,19916,30,568
+X3YN4B,C0091,Patel,imran.patel91@example.com,9045-20261222,Cancelled by airline,Saver,3,IndiGo website,UPI,2026-12-10T06:59:00+05:30,8656,1053,299,0,30024,15,0
+XQREGS,C0049,Mishra,dev.mishra49@example.com,9063-20261224,Flown,Saver,1,IndiGo app,Debit card,2026-11-11T13:34:00+05:30,8139,2807,699,0,11645,30,0
+XLE74L,C0083,Bose,zoya.bose83@example.com,9082-20261220,Flown,Saver,1,IndiGo app,Credit card,2026-12-05T08:01:00+05:30,29727,3886,699,400,34712,30,4158
+XW9SR8,C0019,Verma,isha.verma19@example.com,9057-20261222,Cancelled by customer,Saver,1,IndiGo app,Debit card,2026-12-15T21:31:00+05:30,5042,872,299,0,6213,15,0
+XYZFPE,C0002,Banerjee,aarav.banerjee2@example.com,9072-20261222,Flown,Saver,1,IndiGo website,Net banking,2026-11-29T07:16:00+05:30,17495,3275,699,0,21469,20,2088
+X73MKS,C0171,Fernandes,imran.fernandes171@example.com,9063-20261224,Flown,Saver,2,Travel agent,Agency account,2026-12-12T08:02:00+05:30,8139,2807,0,0,21892,30,648
+XG4U9R,C0143,Bose,kavya.bose143@example.com,9022-20261220,Flown,Saver,1,IndiGo website,Net banking,2026-12-17T04:15:00+05:30,4978,869,299,350,6496,15,686
+XBSRWB,C0193,Mehta,diya.mehta193@example.com,9010-20261222,Flown,Saver,1,IndiGo app,Debit card,2026-12-22T00:39:00+05:30,7858,1013,299,0,9170,15,936
+XXKHJH,C0091,Patel,imran.patel91@example.com,9030-20261223,Cancelled by customer,Saver,1,Travel agent,Agency account,2026-11-16T12:38:00+05:30,2645,752,0,0,3397,15,0
+XPDDS8,C0192,Mehta,joseph.mehta192@example.com,9019-20261221,Flown,Flexi Plus,1,Travel agent,Agency account,2026-11-07T03:37:00+05:30,8979,1069,0,400,10448,15,0
+XAPWSU,C0042,Singh,gurleen.singh42@example.com,9007-20261222,Flown,Saver,2,IndiGo website,Credit card,2026-11-29T19:27:00+05:30,5074,874,299,0,12494,15,0
+XLQVWE,C0095,Pillai,meera.pillai95@example.com,9054-20261221,Flown,Saver,2,IndiGo website,Debit card,2026-11-13T10:08:00+05:30,3049,772,299,0,8240,15,420
+XGWQ9G,C0148,Khan,gurleen.khan148@example.com,9072-20261224,Flown,Saver,1,IndiGo app,Credit card,2026-12-06T06:43:00+05:30,20177,3409,699,0,24285,20,0
+XD4AU8,C0086,Patel,gurleen.patel86@example.com,9048-20261221,Flown,Saver,2,IndiGo website,Credit card,2026-11-20T18:26:00+05:30,3960,818,299,800,10954,15,0
+XWNGMJ,C0013,Mishra,harpreet.mishra13@example.com,9014-20261221,Flown,Lite,1,IndiGo website,UPI,2026-12-15T12:20:00+05:30,3517,796,299,2000,6612,0,560
+XWAUZD,C0126,Mehta,ananya.mehta126@example.com,9070-20261223,Flown,Flexi Plus,1,IndiGo app,Net banking,2026-11-20T14:47:00+05:30,22951,3548,699,0,27198,30,0
+XFZCJ2,C0142,Rao,arjun.rao142@example.com,9064-20261220,Flown,Saver,1,IndiGo website,American Express card,2026-11-06T09:05:00+05:30,8070,2804,699,850,12423,30,1280
+XQJF5B,C0193,Mehta,diya.mehta193@example.com,9056-20270104,Cancelled by customer,Saver,2,IndiGo app,Debit card,2026-11-15T06:17:00+05:30,2632,752,299,0,7366,15,0
+XC3BTE,C0101,Nair,zoya.nair101@example.com,9051-20270101,Confirmed,Saver,1,IndiGo app,Credit card,2026-11-16T21:26:00+05:30,2856,763,299,350,4268,15,392
+XRFT9K,C0042,Singh,gurleen.singh42@example.com,9038-20261227,Confirmed,Lite,2,IndiGo website,Debit card,2026-12-18T23:15:00+05:30,3253,783,299,700,9370,0,0
+XVEF7E,C0118,Sharma,kavya.sharma118@example.com,9003-20261231,Confirmed,Saver,1,IndiGo app,Credit card,2026-12-17T11:59:00+05:30,7101,975,299,0,8375,15,852
+XMK8DC,C0060,Reddy,ananya.reddy60@example.com,9003-20261230,Confirmed,Saver,1,IndiGo website,Net banking,2026-11-23T17:28:00+05:30,7024,971,299,5999,14293,15,980
+XX8RLP,C0077,Das,sneha.das77@example.com,9001-20270101,Confirmed,Saver,1,IndiGo website,Debit card,2026-12-22T08:59:00+05:30,6426,941,299,0,7666,15,768
+X49Y8C,C0089,Mehta,suresh.mehta89@example.com,9036-20270101,Confirmed,Lite,1,IndiGo website,UPI,2026-12-16T19:02:00+05:30,6084,924,299,2000,9307,0,720
+XKCV6U,C0170,Reddy,priya.reddy170@example.com,9081-20270106,Confirmed,Saver,2,IndiGo website,American Express card,2026-11-11T13:16:00+05:30,27951,3798,699,700,65596,30,3348
+X6T5EY,C0113,Pillai,ishaan.pillai113@example.com,9024-20270110,Confirmed,Saver,2,IndiGo app,Debit card,2026-11-19T18:09:00+05:30,5533,897,299,0,13458,15,660
+XSCDH4,C0177,Patel,riya.patel177@example.com,9021-20270108,Confirmed,Flexi Plus,1,IndiGo website,UPI,2026-12-06T12:34:00+05:30,4397,840,299,0,5536,15,602
+XAPHEM,C0155,Joshi,suresh.joshi155@example.com,9048-20270110,Confirmed,Saver,1,Travel agent,Agency account,2026-12-23T10:05:00+05:30,4652,853,0,0,5505,15,368
+XY3PVL,C0172,Nair,isha.nair172@example.com,9009-20270106,Confirmed,Saver,3,IndiGo website,UPI,2026-12-07T20:39:00+05:30,9192,1080,299,1050,32763,15,1092
+XZVZQT,C0010,Verma,gurleen.verma10@example.com,9016-20261230,Confirmed,Flexi Plus,1,Travel agent,Agency account,2026-11-11T18:19:00+05:30,5332,887,0,0,6219,15,424
+X39YQH,C0123,Nair,kabir.nair123@example.com,9010-20270104,Confirmed,Saver,3,IndiGo app,Debit card,2026-11-22T13:10:00+05:30,10042,1122,299,0,34389,15,0
+XA7L8A,C0182,Mehta,ananya.mehta182@example.com,9039-20270110,Cancelled by customer,Flexi Plus,1,IndiGo website,UPI,2026-11-16T13:44:00+05:30,3285,784,299,350,4718,15,0
+XDZ6JS,C0050,Pillai,imran.pillai50@example.com,9071-20270107,Confirmed,Saver,3,IndiGo website,UPI,2026-12-22T22:43:00+05:30,16934,3247,699,0,62640,20,0
+XKYL68,C0164,Gupta,joseph.gupta164@example.com,9079-20261230,Confirmed,Flexi Plus,2,IndiGo website,UPI,2026-12-23T03:30:00+05:30,21888,3494,699,0,52162,30,2616
+XDV8UN,C0088,Gupta,vivaan.gupta88@example.com,9084-20270106,Confirmed,Saver,2,IndiGo website,Credit card,2026-12-24T09:17:00+05:30,17146,3257,699,800,43004,30,0
+X94YHS,C0108,Banerjee,vivaan.banerjee108@example.com,9006-20270109,Confirmed,Saver,1,IndiGo website,Net banking,2026-12-11T17:12:00+05:30,6587,949,299,0,7835,15,780
+XGYF84,C0054,Reddy,joseph.reddy54@example.com,9039-20270109,Cancelled by customer,Saver,2,Travel agent,Agency account,2026-12-11T03:45:00+05:30,3070,774,0,0,7688,15,0
+X3UJHE,C0180,Banerjee,aarav.banerjee180@example.com,9036-20270110,Confirmed,Saver,1,Travel agent,Agency account,2026-11-15T07:40:00+05:30,5151,878,0,0,6029,15,408
+XTXLE2,C0096,Nair,rohan.nair96@example.com,9002-20261228,Confirmed,Lite,2,IndiGo app,Debit card,2026-11-19T18:32:00+05:30,5734,907,299,4700,18580,0,684
+XVSFQR,C0140,Banerjee,ishaan.banerjee140@example.com,9063-20270110,Confirmed,Lite,2,IndiGo website,Credit card,2026-12-15T20:42:00+05:30,6827,2741,699,0,20534,0,0
+XCEXTZ,C0183,Verma,pooja.verma183@example.com,9049-20270109,Confirmed,Flexi Plus,2,Call centre,Credit card,2026-11-22T12:41:00+05:30,4251,833,0,1300,11468,15,336
+XBQMDB,C0071,Sharma,ananya.sharma71@example.com,9063-20270110,Cancelled by customer,Lite,1,IndiGo website,Debit card,2026-11-10T13:52:00+05:30,6827,2741,699,3500,13767,0,0
+X4GK4N,C0195,Das,maria.das195@example.com,9060-20270109,Confirmed,Saver,4,Travel agent,Agency account,2026-11-14T09:56:00+05:30,3006,770,0,0,15104,15,240
+XTUHPV,C0053,Kapoor,lakshmi.kapoor53@example.com,9046-20270107,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-03T16:37:00+05:30,5439,892,299,400,7030,15,648
+XTWZCX,C0109,Verma,nikhil.verma109@example.com,9020-20261230,Confirmed,Flexi Plus,1,IndiGo app,UPI,2026-11-15T13:47:00+05:30,8864,1063,299,0,10226,15,0
+X2SLQ5,C0110,Gupta,imran.gupta110@example.com,9034-20261227,Confirmed,UpFront,1,IndiGo website,Net banking,2026-12-24T19:32:00+05:30,10555,1148,299,650,12652,20,0
+XH9MXW,C0124,Verma,karan.verma124@example.com,9080-20261225,Cancelled by customer,Flexi Plus,1,Travel agent,Agency account,2026-12-16T20:41:00+05:30,19135,3357,0,0,22492,30,0
+XAD4WM,C0013,Mishra,harpreet.mishra13@example.com,9046-20261229,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-23T04:00:00+05:30,7700,1005,299,0,9004,15,1232
+X9G6U8,C0146,Pillai,ishaan.pillai146@example.com,9038-20270109,Confirmed,Lite,1,IndiGo website,Credit card,2026-12-07T11:40:00+05:30,2614,751,299,2000,5664,0,364
+X6NKKS,C0083,Bose,zoya.bose83@example.com,9083-20261225,Cancelled by customer,UpFront,1,IndiGo app,Credit card,2026-12-22T00:02:00+05:30,24311,3616,699,0,28626,35,0
+XY57BS,C0113,Pillai,ishaan.pillai113@example.com,9034-20261226,Checked-in,Lite,1,Travel agent,Agency account,2026-12-13T05:14:00+05:30,7232,982,0,2650,10864,0,576
+XJJQXS,C0005,Iyer,joseph.iyer5@example.com,9075-20270105,Cancelled by customer,Flexi Plus,1,Travel agent,Agency account,2026-11-22T09:16:00+05:30,6638,2732,0,850,10220,20,0
+XATFEW,C0023,Kaur,rohan.kaur23@example.com,9075-20270102,Confirmed,Saver,1,Travel agent,Agency account,2026-12-18T19:43:00+05:30,4732,2637,0,0,7369,20,0
+XDXPCL,C0131,Gupta,diya.gupta131@example.com,9068-20270109,Confirmed,Saver,1,IndiGo app,UPI,2026-12-09T11:46:00+05:30,20559,3428,699,0,24686,30,0
+XJ5FAQ,C0190,Singh,gurleen.singh190@example.com,9018-20270106,Confirmed,Saver,4,IndiGo website,UPI,2026-11-25T15:40:00+05:30,2928,766,299,1400,17372,15,0
+XXP2BU,C0178,Singh,suresh.singh178@example.com,9021-20261226,Checked-in,Saver,3,IndiGo app,Credit card,2026-12-15T20:43:00+05:30,4148,827,299,1950,17772,15,0
+XCL769,C0065,Kapoor,pooja.kapoor65@example.com,9011-20261226,Cancelled by customer,Flexi Plus,2,Travel agent,Agency account,2026-11-13T15:19:00+05:30,8299,1035,0,0,18668,15,0
+X9Z9RA,C0066,Banerjee,maria.banerjee66@example.com,9035-20270106,Cancelled by customer,Flexi Plus,4,IndiGo app,Debit card,2026-11-22T09:55:00+05:30,7206,980,299,0,33940,15,0
+XXEN9F,C0032,Reddy,aarav.reddy32@example.com,9036-20270103,Confirmed,Saver,4,IndiGo app,Credit card,2026-12-17T00:08:00+05:30,5390,890,299,0,26316,15,636
+XVRBRE,C0123,Nair,kabir.nair123@example.com,9030-20261230,Confirmed,Flexi Plus,4,IndiGo website,Debit card,2026-12-06T10:36:00+05:30,3556,798,299,0,18612,15,0
+XM5V7S,C0076,Kaur,arjun.kaur76@example.com,9076-20261228,Confirmed,Saver,2,IndiGo website,Credit card,2026-12-23T09:54:00+05:30,4537,2627,699,800,16526,20,0
+XUH497,C0171,Fernandes,imran.fernandes171@example.com,9050-20261231,Confirmed,Saver,4,IndiGo website,Credit card,2026-11-12T01:43:00+05:30,2667,753,299,1400,16276,15,312
+XQCL62,C0028,Gupta,harpreet.gupta28@example.com,9043-20270101,Confirmed,Saver,3,Travel agent,Agency account,2026-12-01T01:32:00+05:30,3484,794,0,0,12834,15,0
+XQ9N4L,C0028,Gupta,harpreet.gupta28@example.com,9035-20270102,Cancelled by customer,UpFront,3,IndiGo website,Credit card,2026-11-21T15:28:00+05:30,8411,1041,299,0,29253,20,0
+XYDD88,C0148,Khan,gurleen.khan148@example.com,9016-20261226,Cancelled by customer,Lite,1,IndiGo website,Debit card,2026-11-12T14:36:00+05:30,3499,795,299,2650,7243,0,0
+X7A43G,C0005,Iyer,joseph.iyer5@example.com,9062-20270101,Confirmed,Lite,3,IndiGo app,Debit card,2026-11-22T01:53:00+05:30,2667,753,299,7950,19107,0,0
+XBUBMZ,C0134,Kaur,dev.kaur134@example.com,9080-20270110,Confirmed,Saver,1,IndiGo app,Net banking,2026-12-23T02:59:00+05:30,20104,3405,699,12999,37207,30,0
+XTFD5T,C0070,Fernandes,nikhil.fernandes70@example.com,9074-20261230,Cancelled by customer,Lite,1,IndiGo app,UPI,2026-12-16T11:58:00+05:30,8851,2843,699,3500,15893,0,0
+XG232G,C0157,Singh,lakshmi.singh157@example.com,9072-20270110,Cancelled by customer,Flexi Plus,2,IndiGo app,Credit card,2026-11-15T22:57:00+05:30,14119,3106,699,800,36648,20,0
+XXGFST,C0198,Mishra,vivaan.mishra198@example.com,9082-20270109,Confirmed,Saver,1,IndiGo website,UPI,2026-11-23T06:55:00+05:30,18824,3341,699,0,22864,30,2256
+XBU9P3,C0127,Nair,vivaan.nair127@example.com,9074-20270106,Confirmed,Lite,3,Travel agent,Agency account,2026-11-10T20:40:00+05:30,5376,2669,0,10500,34635,0,424
+XRAXJU,C0185,Bose,riya.bose185@example.com,9042-20261226,Checked-in,Saver,1,IndiGo app,Debit card,2026-12-02T09:59:00+05:30,6500,945,299,0,7744,15,0
+X8CUAZ,C0169,Mehta,ishaan.mehta169@example.com,9071-20270106,Cancelled by customer,Saver,2,IndiGo website,UPI,2026-12-13T03:09:00+05:30,17000,3250,699,0,41898,20,0
+XM7F2W,C0195,Das,maria.das195@example.com,9067-20261226,Checked-in,Lite,1,Travel agent,Agency account,2026-11-11T01:52:00+05:30,12470,3024,0,0,15494,0,992
+XKYLTU,C0142,Rao,arjun.rao142@example.com,9023-20270109,Confirmed,Flexi Plus,1,IndiGo website,UPI,2026-12-12T19:40:00+05:30,4845,862,299,0,6006,15,768
+X675HD,C0102,Mishra,kavya.mishra102@example.com,9063-20270107,Confirmed,Lite,1,IndiGo website,American Express card,2026-11-22T19:41:00+05:30,7222,2761,699,4350,15032,0,0
+XLW7Q9,C0021,Mishra,ishaan.mishra21@example.com,9069-20261229,Confirmed,Saver,1,Call centre,Credit card,2026-12-20T11:55:00+05:30,14933,3147,0,0,18080,30,1490
+XXFSCD,C0036,Banerjee,ayesha.banerjee36@example.com,9043-20261228,Confirmed,UpFront,1,IndiGo website,UPI,2026-12-14T07:51:00+05:30,3593,800,299,350,5042,20,0
+X4UC8W,C0200,Mishra,nikhil.mishra200@example.com,9003-20270104,Confirmed,Saver,2,Travel agent,Agency account,2026-12-09T18:50:00+05:30,7427,991,0,0,16836,15,0
+XPZDCK,C0127,Nair,vivaan.nair127@example.com,9041-20270109,Confirmed,UpFront,2,IndiGo website,UPI,2026-11-29T06:05:00+05:30,12086,1224,299,700,27918,20,1440
+XJK6BE,C0098,Mehta,priya.mehta98@example.com,9084-20270105,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-02T04:51:00+05:30,18143,3307,699,850,22999,30,2534
+XHYLZT,C0022,Kaur,ishaan.kaur22@example.com,9084-20270102,Confirmed,Saver,1,IndiGo app,Credit card,2026-11-14T10:56:00+05:30,17484,3274,699,0,21457,30,0
+XWHKCF,C0019,Verma,isha.verma19@example.com,9055-20270103,Cancelled by customer,Saver,1,IndiGo website,UPI,2026-11-20T18:03:00+05:30,3135,777,299,0,4211,15,0
+XVWRTN,C0108,Banerjee,vivaan.banerjee108@example.com,9011-20261228,Confirmed,Saver,1,IndiGo app,Debit card,2026-11-23T00:54:00+05:30,6414,941,299,0,7654,15,768
+XGN2JG,C0057,Verma,sneha.verma57@example.com,9029-20270104,Cancelled by customer,Flexi Plus,1,IndiGo website,Credit card,2026-12-14T10:20:00+05:30,3458,793,299,0,4550,15,0
+X7SEEB,C0033,Verma,pooja.verma33@example.com,9040-20270106,Cancelled by customer,Saver,2,IndiGo website,Debit card,2026-11-24T12:28:00+05:30,2565,748,299,0,7224,15,0
+XSDN3F,C0133,Khan,joseph.khan133@example.com,9043-20270102,Confirmed,Saver,1,IndiGo app,UPI,2026-12-24T21:28:00+05:30,3708,805,299,0,4812,15,518
+XTPSGC,C0095,Pillai,meera.pillai95@example.com,9059-20270108,Confirmed,Saver,2,IndiGo website,Debit card,2026-12-03T13:23:00+05:30,3767,808,299,800,10548,15,518
+XRPGJA,C0027,Patel,isha.patel27@example.com,9057-20270103,Confirmed,Saver,2,IndiGo website,Credit card,2026-11-23T21:49:00+05:30,5370,888,299,0,13114,15,0
+XGKX28,C0067,Reddy,diya.reddy67@example.com,9056-20261229,Confirmed,Saver,3,IndiGo website,UPI,2026-11-19T22:47:00+05:30,2692,755,299,0,11238,15,312
+X6VLBZ,C0154,Nair,harpreet.nair154@example.com,9028-20270104,Cancelled by customer,Saver,1,IndiGo app,Credit card,2026-11-12T08:29:00+05:30,2883,764,299,0,3946,15,0
+X7LXKG,C0016,Mishra,kabir.mishra16@example.com,9064-20261227,Confirmed,Saver,1,IndiGo website,UPI,2026-11-13T14:37:00+05:30,9806,2890,699,0,13395,30,0
+XAQ2KR,C0189,Nair,ananya.nair189@example.com,9018-20270108,Confirmed,Saver,2,IndiGo website,UPI,2026-11-24T13:42:00+05:30,2430,742,299,0,6942,15,0
+XZTN7L,C0016,Mishra,kabir.mishra16@example.com,9020-20270102,Confirmed,Lite,1,IndiGo website,Debit card,2026-11-14T09:25:00+05:30,5983,919,299,0,7201,0,0
+XW5U7P,C0181,Das,ananya.das181@example.com,9019-20261228,Confirmed,Saver,2,IndiGo website,Credit card,2026-12-19T18:53:00+05:30,5438,892,299,0,13258,15,0
+XSPYP5,C0127,Nair,vivaan.nair127@example.com,9080-20270102,Cancelled by customer,Saver,3,IndiGo website,Debit card,2026-12-02T02:52:00+05:30,13136,3057,699,0,50676,30,0
+XFG8A5,C0053,Kapoor,lakshmi.kapoor53@example.com,9041-20261229,Cancelled by customer,Saver,2,IndiGo website,Credit card,2026-12-09T18:56:00+05:30,7593,1000,299,0,17784,15,0
+XYLQ7V,C0197,Joshi,aditya.joshi197@example.com,9064-20270110,Confirmed,Saver,1,Travel agent,Agency account,2026-12-02T21:19:00+05:30,9405,2870,0,0,12275,30,752
+XXPQQC,C0014,Singh,nikhil.singh14@example.com,9004-20261229,Confirmed,Saver,1,IndiGo app,UPI,2026-11-28T19:06:00+05:30,5857,913,299,0,7069,15,0
+XVYJVK,C0024,Gupta,priya.gupta24@example.com,9065-20261227,Confirmed,Saver,2,IndiGo app,UPI,2026-11-14T05:59:00+05:30,10874,2944,699,0,29034,30,0
+XNETHG,C0019,Verma,isha.verma19@example.com,9034-20270108,Confirmed,Saver,1,IndiGo website,UPI,2026-12-12T06:26:00+05:30,9597,1100,299,0,10996,15,0
+XHFVQS,C0021,Mishra,ishaan.mishra21@example.com,9039-20261227,Cancelled by customer,Saver,1,Travel agent,Agency account,2026-12-17T14:58:00+05:30,2983,769,0,0,3752,15,0
+XN7B3G,C0127,Nair,vivaan.nair127@example.com,9043-20270102,Confirmed,Saver,1,IndiGo website,Credit card,2026-11-20T16:33:00+05:30,3708,805,299,0,4812,15,444
+XC22HY,C0161,Kaur,vivaan.kaur161@example.com,9036-20261229,Confirmed,Lite,2,IndiGo app,Credit card,2026-12-11T21:13:00+05:30,5803,910,299,5300,19324,0,812
+XGKAZ6,C0098,Mehta,priya.mehta98@example.com,9026-20270105,Confirmed,Saver,3,IndiGo website,American Express card,2026-11-14T11:06:00+05:30,5455,893,299,0,19941,15,756
+XK98X3,C0057,Verma,sneha.verma57@example.com,9055-20270103,Cancelled by customer,Flexi Plus,2,IndiGo app,Net banking,2026-11-21T04:22:00+05:30,3543,797,299,700,9978,15,0
+X33KCG,C0176,Kaur,vivaan.kaur176@example.com,9024-20261231,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-23T11:29:00+05:30,7169,978,299,0,8446,15,0
+XF5W9C,C0176,Kaur,vivaan.kaur176@example.com,9002-20270103,Confirmed,UpFront,2,IndiGo app,UPI,2026-12-18T03:17:00+05:30,6515,946,299,0,15520,20,0
+X8P83J,C0060,Reddy,ananya.reddy60@example.com,9026-20261229,Confirmed,Saver,2,IndiGo website,Credit card,2026-11-29T07:00:00+05:30,3784,809,299,0,9784,15,518
+XKRD9Z,C0033,Verma,pooja.verma33@example.com,9025-20261227,Confirmed,Saver,1,Travel agent,Agency account,2026-11-16T04:31:00+05:30,4490,844,0,0,5334,15,0
+X8P9WQ,C0154,Nair,harpreet.nair154@example.com,9058-20270102,Confirmed,Saver,2,IndiGo website,Debit card,2026-11-12T12:33:00+05:30,6870,964,299,0,16266,15,0
+XSGP7S,C0004,Verma,ayesha.verma4@example.com,9002-20270105,Confirmed,Saver,1,Call centre,Debit card,2026-12-23T10:30:00+05:30,7042,972,0,5999,14013,15,0
+XRCJMH,C0042,Singh,gurleen.singh42@example.com,9013-20261230,Confirmed,UpFront,2,IndiGo app,Credit card,2026-11-25T10:15:00+05:30,4673,854,299,0,11652,20,0
+XLP9UP,C0050,Pillai,imran.pillai50@example.com,9082-20270102,Confirmed,Saver,2,IndiGo website,UPI,2026-11-13T06:09:00+05:30,22733,3537,699,0,53938,30,0
+XL6X6C,C0009,Fernandes,kavya.fernandes9@example.com,9009-20270104,Confirmed,Flexi Plus,1,IndiGo website,Credit card,2026-11-24T06:11:00+05:30,10440,1142,299,0,11881,15,1456
+XFXZ95,C0183,Verma,pooja.verma183@example.com,9001-20270105,Confirmed,Flexi Plus,1,Travel agent,Agency account,2026-11-20T03:10:00+05:30,7725,1006,0,0,8731,15,616
+X9RMTV,C0170,Reddy,priya.reddy170@example.com,9047-20261227,Confirmed,Saver,4,IndiGo app,Credit card,2026-12-04T23:47:00+05:30,4453,843,299,0,22380,15,528
+XLUQ4P,C0029,Pillai,ananya.pillai29@example.com,9012-20270101,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-17T05:52:00+05:30,5458,893,299,0,6650,15,756
+XRGUC9,C0075,Mishra,meera.mishra75@example.com,9010-20270104,Confirmed,Lite,3,Travel agent,Agency account,2026-12-19T20:46:00+05:30,9339,1087,0,1050,32328,0,0
+X3VPDZ,C0126,Mehta,ananya.mehta126@example.com,9022-20261229,Confirmed,Saver,1,IndiGo app,Credit card,2026-11-16T22:09:00+05:30,4889,864,299,0,6052,15,0
+XN7YW8,C0200,Mishra,nikhil.mishra200@example.com,9034-20270109,Confirmed,Saver,1,Call centre,American Express card,2026-12-09T01:27:00+05:30,5782,909,0,0,6691,15,0
+X9KX6D,C0057,Verma,sneha.verma57@example.com,9029-20270104,Confirmed,Saver,3,IndiGo app,Credit card,2026-12-16T20:02:00+05:30,3060,773,299,0,12396,15,360
+XWNATB,C0106,Rao,ananya.rao106@example.com,9034-20270104,Confirmed,Flexi Plus,1,IndiGo app,Net banking,2026-12-01T06:39:00+05:30,9778,1109,299,0,11186,15,1164
+XVQVGW,C0094,Rao,imran.rao94@example.com,9074-20270103,Confirmed,UpFront,1,IndiGo website,Credit card,2026-11-10T23:46:00+05:30,11493,2975,699,0,15167,25,0
+XGRW54,C0200,Mishra,nikhil.mishra200@example.com,9014-20270110,Confirmed,Saver,2,IndiGo app,UPI,2026-11-12T08:21:00+05:30,4047,822,299,700,11036,15,0
+X8MTR8,C0167,Kaur,imran.kaur167@example.com,9023-20270109,Cancelled by customer,Lite,1,Travel agent,Agency account,2026-12-16T08:48:00+05:30,3988,819,0,400,5207,0,0
+XS8QDJ,C0119,Fernandes,vivaan.fernandes119@example.com,9069-20270106,Confirmed,Saver,1,IndiGo app,Debit card,2026-11-18T22:51:00+05:30,19373,3369,699,850,24291,30,0
+XQMD9L,C0034,Khan,isha.khan34@example.com,9034-20261227,Confirmed,Saver,3,Travel agent,Agency account,2026-11-14T02:47:00+05:30,7279,984,0,0,24789,15,0
+X46ZKC,C0001,Banerjee,aarav.banerjee1@example.com,9078-20270104,Confirmed,Saver,1,IndiGo website,UPI,2026-11-12T05:30:00+05:30,3942,2597,699,0,7238,30,0
+XEK8FU,C0160,Joshi,joseph.joshi160@example.com,9062-20270105,Confirmed,Flexi Plus,1,IndiGo website,Credit card,2026-12-01T09:29:00+05:30,3060,773,299,0,4132,15,0
+X9P52Q,C0196,Kaur,farhan.kaur196@example.com,9077-20270107,Cancelled by customer,Saver,4,Travel agent,Agency account,2026-11-17T05:09:00+05:30,4476,2624,0,0,28400,30,0
+XSQYGK,C0004,Verma,ayesha.verma4@example.com,9069-20270107,Confirmed,Saver,2,Travel agent,Agency account,2026-11-28T21:35:00+05:30,20404,3420,0,0,47648,30,0
+XL5EMW,C0010,Verma,gurleen.verma10@example.com,9074-20270108,Confirmed,Saver,1,IndiGo app,UPI,2026-12-24T00:41:00+05:30,8245,2812,699,0,11756,20,984
+X98Y84,C0078,Das,maria.das78@example.com,9014-20270107,Cancelled by customer,UpFront,1,IndiGo website,Net banking,2026-12-01T02:42:00+05:30,6125,926,299,0,7350,20,0
+XN36NK,C0103,Banerjee,vivaan.banerjee103@example.com,9039-20270105,Confirmed,Flexi Plus,2,IndiGo website,Credit card,2026-12-12T22:13:00+05:30,3918,816,299,0,10066,15,624
+X3TTML,C0118,Sharma,kavya.sharma118@example.com,9018-20261225,Cancelled by customer,Flexi Plus,2,IndiGo app,Net banking,2026-11-27T00:47:00+05:30,3215,781,299,0,8590,15,0
+XGRPMT,C0147,Gupta,riya.gupta147@example.com,9010-20270105,Cancelled by customer,Lite,1,IndiGo website,American Express card,2026-11-19T21:31:00+05:30,5851,913,299,2000,9063,0,0
+XAUXEY,C0032,Reddy,aarav.reddy32@example.com,9075-20270102,Confirmed,Saver,1,IndiGo website,Credit card,2026-11-22T18:19:00+05:30,4732,2637,699,850,8918,20,564
+XWB6ZW,C0149,Das,maria.das149@example.com,9001-20270109,Confirmed,Stretch+,1,IndiGo website,UPI,2026-11-20T09:48:00+05:30,21933,4568,299,0,26800,40,0
+X63P85,C0045,Bose,imran.bose45@example.com,9007-20261227,Checked-in,Saver,1,Travel agent,Agency account,2026-12-22T19:15:00+05:30,5407,890,0,650,6947,15,432
+XFPZBL,C0141,Gupta,joseph.gupta141@example.com,9074-20270108,Confirmed,Saver,2,IndiGo app,UPI,2026-12-05T12:09:00+05:30,8245,2812,699,1700,25212,20,0
+XXWBU6,C0058,Joshi,diya.joshi58@example.com,9060-20270105,Cancelled by customer,Saver,2,IndiGo app,American Express card,2026-11-25T10:48:00+05:30,2873,764,299,800,8672,15,0
+XXLSSU,C0023,Kaur,rohan.kaur23@example.com,9023-20270110,Cancelled by customer,Saver,2,IndiGo website,Debit card,2026-11-19T08:17:00+05:30,4238,832,299,1300,12038,15,0
+XX7NPV,C0044,Banerjee,dev.banerjee44@example.com,9014-20261229,Cancelled by customer,UpFront,2,Travel agent,Agency account,2026-12-09T20:32:00+05:30,4757,858,0,0,11230,20,0
+XXBQJL,C0109,Verma,nikhil.verma109@example.com,9079-20270102,Cancelled by customer,Flexi Plus,2,Travel agent,Agency account,2026-12-19T07:37:00+05:30,14846,3142,0,0,35976,30,0
+XGHN8R,C0014,Singh,nikhil.singh14@example.com,9063-20261227,Confirmed,Saver,3,IndiGo website,Credit card,2026-12-07T06:34:00+05:30,9134,2857,699,0,38070,30,0
+XS2U7G,C0144,Rao,isha.rao144@example.com,9038-20261228,Confirmed,UpFront,2,IndiGo website,Credit card,2026-12-23T16:39:00+05:30,6019,921,299,0,14478,20,720
+XGZHA3,C0144,Rao,isha.rao144@example.com,9073-20261227,Confirmed,Saver,2,Travel agent,Agency account,2026-11-22T02:14:00+05:30,7955,2798,0,700,22206,20,632
+XGZGLZ,C0187,Kapoor,ayesha.kapoor187@example.com,9083-20270106,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-04T21:16:00+05:30,16201,3210,699,400,20510,30,1944
+XPRGU4,C0139,Fernandes,tara.fernandes139@example.com,9043-20270102,Confirmed,Lite,1,IndiGo website,Debit card,2026-12-20T03:15:00+05:30,3448,792,299,0,4539,0,408
+X6TWUP,C0102,Mishra,kavya.mishra102@example.com,9002-20261230,Cancelled by customer,Saver,4,Travel agent,Agency account,2026-12-03T20:34:00+05:30,5112,876,0,1600,25552,15,0
+X6WUSV,C0159,Reddy,sneha.reddy159@example.com,9084-20261226,Confirmed,Saver,3,Travel agent,Agency account,2026-12-17T04:19:00+05:30,14258,3113,0,1050,53163,30,1136
+XS8U95,C0092,Reddy,ishaan.reddy92@example.com,9076-20270105,Confirmed,Saver,3,IndiGo app,Debit card,2026-11-16T07:14:00+05:30,4269,2613,699,0,22743,20,504
+X58UFN,C0091,Patel,imran.patel91@example.com,9068-20261231,Confirmed,Saver,1,Travel agent,Agency account,2026-11-11T15:39:00+05:30,19918,3396,0,0,23314,30,1990
+XLKBN4,C0146,Pillai,ishaan.pillai146@example.com,9055-20270103,Confirmed,Saver,3,Travel agent,Agency account,2026-12-24T16:44:00+05:30,3135,777,0,0,11736,15,310
+X79U2P,C0200,Mishra,nikhil.mishra200@example.com,9052-20270103,Confirmed,Saver,1,IndiGo app,Credit card,2026-12-07T08:52:00+05:30,3301,785,299,0,4385,15,0
+XVE7PK,C0026,Reddy,sneha.reddy26@example.com,9003-20270103,Confirmed,Saver,1,IndiGo website,Net banking,2026-11-14T05:27:00+05:30,6850,962,299,5999,14110,15,0
+XF3N86,C0071,Sharma,ananya.sharma71@example.com,9019-20261230,Confirmed,Saver,3,Travel agent,Agency account,2026-11-22T05:41:00+05:30,7380,989,0,0,25107,15,584
+XMEY4F,C0053,Kapoor,lakshmi.kapoor53@example.com,9074-20270107,Confirmed,Lite,4,Call centre,UPI,2026-11-21T12:43:00+05:30,6588,2729,0,15600,52868,0,520
+XELMYA,C0177,Patel,riya.patel177@example.com,9071-20270107,Confirmed,Saver,4,IndiGo app,UPI,2026-11-19T08:39:00+05:30,16934,3247,699,0,83520,20,2366
+XTEWRB,C0048,Kaur,nikhil.kaur48@example.com,9033-20261230,Confirmed,Saver,1,Travel agent,Agency account,2026-11-22T13:30:00+05:30,8240,1032,0,0,9272,15,0
+XXAXY2,C0102,Mishra,kavya.mishra102@example.com,9075-20261228,Confirmed,Saver,3,IndiGo app,Credit card,2026-11-23T12:52:00+05:30,5179,2659,699,0,25611,20,0
+XFBRTW,C0173,Patel,zoya.patel173@example.com,9039-20261226,Checked-in,Flexi Plus,1,IndiGo app,Debit card,2026-12-24T16:39:00+05:30,2983,769,299,350,4401,15,0
+X8N4EL,C0193,Mehta,diya.mehta193@example.com,9001-20261226,Checked-in,Saver,2,IndiGo website,Credit card,2026-12-18T08:05:00+05:30,5958,918,299,800,15150,15,708
+XY3SXU,C0124,Verma,karan.verma124@example.com,9024-20261225,Cancelled by customer,UpFront,1,IndiGo website,Credit card,2026-12-02T15:30:00+05:30,6715,956,299,0,7970,20,0
+XQGZM7,C0038,Banerjee,karan.banerjee38@example.com,9034-20270105,Confirmed,Saver,1,IndiGo website,Debit card,2026-12-24T00:38:00+05:30,6822,961,299,0,8082,15,816
+XJ83JY,C0163,Joshi,pooja.joshi163@example.com,9041-20270108,Confirmed,Flexi Plus,1,Travel agent,Agency account,2026-12-15T17:55:00+05:30,10133,1127,0,0,11260,15,1212
+XSH5TV,C0066,Banerjee,maria.banerjee66@example.com,9015-20261228,Confirmed,Saver,1,IndiGo website,UPI,2026-11-15T21:36:00+05:30,4239,832,299,0,5370,15,0
+XZ3F8Z,C0129,Das,vivaan.das129@example.com,9078-20261229,Confirmed,UpFront,2,IndiGo app,Net banking,2026-12-07T06:22:00+05:30,6061,2703,699,0,18926,35,0
+XM26PC,C0181,Das,ananya.das181@example.com,9039-20261231,Confirmed,Saver,3,IndiGo website,UPI,2026-12-04T22:36:00+05:30,4137,827,299,0,15789,15,0
+XZSPRK,C0021,Mishra,ishaan.mishra21@example.com,9016-20261227,Cancelled by customer,UpFront,1,Travel agent,Agency account,2026-11-25T14:53:00+05:30,7553,998,0,0,8551,20,0
+XKMCQH,C0066,Banerjee,maria.banerjee66@example.com,9068-20270108,Confirmed,Saver,2,IndiGo website,Debit card,2026-11-27T00:00:00+05:30,13209,3060,699,0,33936,30,0
+XNPG56,C0119,Fernandes,vivaan.fernandes119@example.com,9013-20270105,Confirmed,Flexi Plus,3,Travel agent,Agency account,2026-12-04T14:38:00+05:30,4391,840,0,0,15693,15,0
+X7QX7A,C0153,Pillai,arjun.pillai153@example.com,9013-20261230,Confirmed,Saver,3,Travel agent,Agency account,2026-12-12T16:56:00+05:30,3223,781,0,0,12012,15,320
+XW6J7W,C0173,Patel,zoya.patel173@example.com,9055-20270101,Confirmed,Saver,2,IndiGo website,Net banking,2026-12-10T07:56:00+05:30,3572,799,299,0,9340,15,0
+XPMQE7,C0147,Gupta,riya.gupta147@example.com,9075-20270108,Confirmed,Lite,1,IndiGo app,Net banking,2026-12-22T21:34:00+05:30,3448,2572,699,3500,10219,0,0
+X8ZKJ4,C0069,Kapoor,nikhil.kapoor69@example.com,9039-20261228,Confirmed,Saver,4,IndiGo website,Debit card,2026-11-17T02:41:00+05:30,2717,756,299,0,15088,15,0
+XSG8TH,C0160,Joshi,joseph.joshi160@example.com,9048-20261228,Confirmed,Lite,1,Call centre,Debit card,2026-12-14T12:38:00+05:30,4672,854,0,2650,8176,0,0
+XMUMXV,C0080,Banerjee,harpreet.banerjee80@example.com,9008-20270103,Confirmed,Saver,1,Travel agent,Agency account,2026-11-24T21:36:00+05:30,7531,997,0,350,8878,15,750
+XJ37VR,C0127,Nair,vivaan.nair127@example.com,9053-20261230,Confirmed,Saver,3,IndiGo website,UPI,2026-11-26T10:31:00+05:30,3627,801,299,1950,16131,15,432
+X6G32Q,C0030,Mehta,aarav.mehta30@example.com,9027-20270104,Confirmed,Saver,1,Travel agent,Agency account,2026-12-16T17:55:00+05:30,4275,834,0,0,5109,15,0
+X37K46,C0137,Pillai,vivaan.pillai137@example.com,9016-20270109,Confirmed,Saver,1,IndiGo website,American Express card,2026-11-15T12:48:00+05:30,5173,879,299,0,6351,15,816
+X4HSAM,C0082,Joshi,arjun.joshi82@example.com,9054-20270104,Confirmed,Saver,1,IndiGo app,UPI,2026-12-24T09:42:00+05:30,2463,743,299,400,3905,15,0
+XB4VF2,C0141,Gupta,joseph.gupta141@example.com,9083-20270107,Confirmed,UpFront,1,IndiGo website,Debit card,2026-12-03T07:17:00+05:30,21047,3452,699,0,25198,35,0
+XLNH4J,C0057,Verma,sneha.verma57@example.com,9072-20270106,Confirmed,Saver,1,IndiGo website,UPI,2026-12-02T19:09:00+05:30,16480,3224,699,0,20403,20,1968
+XBKGVR,C0011,Pillai,rohan.pillai11@example.com,9066-20261227,Cancelled by customer,Flexi Plus,2,Travel agent,Agency account,2026-11-18T19:09:00+05:30,10642,2932,0,0,27148,30,0
+XKZKB4,C0117,Verma,ishaan.verma117@example.com,9050-20270110,Confirmed,Lite,1,IndiGo website,UPI,2026-12-13T06:41:00+05:30,2889,764,299,2350,6302,0,336
+XT3K2U,C0008,Reddy,riya.reddy8@example.com,9048-20270104,Confirmed,Flexi Plus,2,IndiGo website,Net banking,2026-11-22T07:07:00+05:30,6112,926,299,800,15474,15,732
+XJ46EM,C0181,Das,ananya.das181@example.com,9051-20270101,Confirmed,Saver,1,Travel agent,Agency account,2026-12-16T01:03:00+05:30,2856,763,0,650,4269,15,0
+XNYREL,C0158,Bose,nikhil.bose158@example.com,9029-20270109,Cancelled by customer,Saver,1,IndiGo website,UPI,2026-12-10T15:25:00+05:30,3163,778,299,650,4890,15,0
+XN727Q,C0092,Reddy,ishaan.reddy92@example.com,9038-20270105,Confirmed,Lite,3,IndiGo app,UPI,2026-12-13T09:43:00+05:30,2446,742,299,1200,11661,0,288
+X797RV,C0174,Mehta,ayesha.mehta174@example.com,9046-20261230,Cancelled by customer,Flexi Plus,2,Travel agent,Agency account,2026-12-18T07:45:00+05:30,9547,1097,0,0,21288,15,0
+XNRGP9,C0109,Verma,nikhil.verma109@example.com,9050-20261230,Confirmed,Saver,1,IndiGo website,UPI,2026-12-17T23:14:00+05:30,3304,785,299,0,4388,15,0
+X5L7YC,C0042,Singh,gurleen.singh42@example.com,9010-20261229,Confirmed,Saver,1,IndiGo website,Debit card,2026-11-28T19:48:00+05:30,5878,914,299,0,7091,15,0
+XLWZJH,C0013,Mishra,harpreet.mishra13@example.com,9058-20261226,Checked-in,Saver,1,IndiGo app,Debit card,2026-11-25T23:56:00+05:30,8460,1043,299,0,9802,15,1344
+XR7QUB,C0184,Bose,maria.bose184@example.com,9009-20261231,Confirmed,UpFront,1,Travel agent,Agency account,2026-12-06T21:39:00+05:30,9157,1078,0,0,10235,20,0
+XNW45N,C0099,Kapoor,suresh.kapoor99@example.com,9013-20270110,Confirmed,UpFront,1,Travel agent,Agency account,2026-12-16T21:11:00+05:30,6644,952,0,0,7596,20,0
+X4EEUZ,C0162,Joshi,dev.joshi162@example.com,9050-20270101,Cancelled by customer,Saver,2,IndiGo website,Debit card,2026-12-07T06:57:00+05:30,3392,790,299,0,8962,15,0
+XV4Q5Y,C0034,Khan,isha.khan34@example.com,9033-20261229,Cancelled by customer,Saver,1,IndiGo app,Credit card,2026-12-23T21:19:00+05:30,8014,1021,299,350,9684,15,0
+XAKBXS,C0150,Das,ayesha.das150@example.com,9033-20261227,Confirmed,Saver,2,Travel agent,Agency account,2026-12-14T20:54:00+05:30,7311,986,0,1300,17894,15,0
+XUEDE3,C0093,Kapoor,vivaan.kapoor93@example.com,9039-20270101,Confirmed,Saver,2,Travel agent,Agency account,2026-11-16T15:06:00+05:30,3746,807,0,0,9106,15,296
+XQT2VF,C0111,Joshi,tara.joshi111@example.com,9015-20261227,Confirmed,Saver,1,IndiGo website,American Express card,2026-11-26T17:44:00+05:30,5081,874,299,5999,12253,15,600
+XNMVEN,C0080,Banerjee,harpreet.banerjee80@example.com,9065-20261227,Confirmed,Flexi Plus,1,IndiGo app,Debit card,2026-11-13T00:07:00+05:30,12288,3014,699,850,16851,30,1708
+XU3N5H,C0103,Banerjee,vivaan.banerjee103@example.com,9010-20270105,Confirmed,UpFront,1,IndiGo app,UPI,2026-12-21T03:56:00+05:30,9122,1076,299,0,10497,20,1456
+X28NF8,C0152,Kaur,suresh.kaur152@example.com,9028-20270108,Confirmed,Flexi Plus,1,Travel agent,Agency account,2026-11-25T14:30:00+05:30,3303,785,0,650,4738,15,0
+XBHS2C,C0066,Banerjee,maria.banerjee66@example.com,9001-20270105,Confirmed,Saver,1,IndiGo website,UPI,2026-12-20T22:42:00+05:30,6836,962,299,400,8497,15,0
+X5WXJH,C0144,Rao,isha.rao144@example.com,9073-20261230,Confirmed,Flexi Plus,1,IndiGo website,Net banking,2026-11-21T18:32:00+05:30,8665,2833,699,350,12547,20,1032
+X25232,C0036,Banerjee,ayesha.banerjee36@example.com,9063-20261227,Cancelled by customer,Flexi Plus,1,IndiGo website,Debit card,2026-12-14T01:51:00+05:30,10321,2916,699,0,13936,30,0
+X4XNUS,C0199,Das,isha.das199@example.com,9062-20270104,Confirmed,Flexi Plus,1,IndiGo website,Credit card,2026-12-10T03:31:00+05:30,3446,792,299,0,4537,15,0
+XCX2FX,C0183,Verma,pooja.verma183@example.com,9043-20270110,Confirmed,UpFront,2,Travel agent,Agency account,2026-12-17T21:15:00+05:30,5139,877,0,1300,13332,20,408
+XBMS9K,C0059,Khan,kavya.khan59@example.com,9028-20270103,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-14T17:37:00+05:30,3868,813,299,0,4980,15,456
+XXY95P,C0123,Nair,kabir.nair123@example.com,9004-20270107,Confirmed,Saver,1,IndiGo website,Debit card,2026-11-18T05:01:00+05:30,7661,1003,299,650,9613,15,0
+X9G67D,C0198,Mishra,vivaan.mishra198@example.com,9016-20270110,Confirmed,UpFront,2,Travel agent,Agency account,2026-12-04T08:31:00+05:30,8533,1047,0,800,19960,20,680
+XSMY4U,C0046,Das,rohan.das46@example.com,9032-20270107,Confirmed,UpFront,2,IndiGo website,American Express card,2026-11-14T19:43:00+05:30,6389,939,299,0,15254,20,0
+X26QXV,C0180,Banerjee,aarav.banerjee180@example.com,9047-20270103,Confirmed,Saver,4,IndiGo website,Debit card,2026-11-13T18:44:00+05:30,5434,892,299,1400,27900,15,648
+XS2T7G,C0122,Bose,kavya.bose122@example.com,9024-20270106,Confirmed,Saver,4,IndiGo app,Credit card,2026-11-26T11:00:00+05:30,7025,971,299,0,33180,15,980
+XRKS7H,C0081,Kaur,nikhil.kaur81@example.com,9048-20270102,Confirmed,Lite,1,IndiGo app,Credit card,2026-12-23T13:19:00+05:30,4924,866,299,0,6089,0,588
+XSWFJT,C0133,Khan,joseph.khan133@example.com,9033-20270110,Confirmed,Lite,2,IndiGo app,Credit card,2026-11-17T14:29:00+05:30,8472,1044,299,4000,23630,0,1176
+XC8HFP,C0028,Gupta,harpreet.gupta28@example.com,9076-20270107,Confirmed,Saver,1,IndiGo app,Net banking,2026-12-08T11:03:00+05:30,3902,2595,699,0,7196,20,0
+XCQQ3E,C0162,Joshi,dev.joshi162@example.com,9009-20270103,Confirmed,Saver,1,IndiGo app,UPI,2026-12-01T15:04:00+05:30,6334,937,299,0,7570,15,1008
+XRDN64,C0158,Bose,nikhil.bose158@example.com,9011-20261229,Cancelled by customer,Saver,4,IndiGo website,Net banking,2026-12-06T03:28:00+05:30,7398,990,299,0,34748,15,0
+XRHQ72,C0139,Fernandes,tara.fernandes139@example.com,9051-20261229,Confirmed,Saver,1,IndiGo website,UPI,2026-11-30T17:20:00+05:30,2648,752,299,0,3699,15,312
+XDVM9U,C0096,Nair,rohan.nair96@example.com,9001-20270109,Confirmed,Saver,1,Travel agent,Agency account,2026-12-04T07:23:00+05:30,7311,986,0,0,8297,15,584
+XD88GC,C0173,Patel,zoya.patel173@example.com,9072-20270110,Confirmed,Saver,1,IndiGo website,Credit card,2026-12-17T11:52:00+05:30,12495,3025,699,0,16219,20,0
+XB73RF,C0159,Reddy,sneha.reddy159@example.com,9064-20261228,Cancelled by customer,Saver,2,Travel agent,Agency account,2026-11-27T02:47:00+05:30,7630,2782,0,0,20824,30,0
+X8AVLK,C0188,Pillai,maria.pillai188@example.com,9062-20270108,Confirmed,Saver,2,IndiGo website,Credit card,2026-12-02T16:20:00+05:30,1981,719,299,0,5998,15,266
+XLF9VA,C0196,Kaur,farhan.kaur196@example.com,9034-20261231,Cancelled by customer,Lite,3,IndiGo website,American Express card,2026-11-19T01:07:00+05:30,6484,944,299,6000,29181,0,0
+X2ZAQG,C0124,Verma,karan.verma124@example.com,9046-20270107,Confirmed,Saver,3,IndiGo website,UPI,2026-12-12T06:27:00+05:30,5439,892,299,0,19890,15,648
+XLNRR6,C0096,Nair,rohan.nair96@example.com,9082-20270105,Cancelled by customer,Saver,1,Travel agent,Agency account,2026-12-07T16:36:00+05:30,29016,3851,0,0,32867,30,0
+X8UJV7,C0023,Kaur,rohan.kaur23@example.com,9004-20261227,Confirmed,UpFront,1,IndiGo app,UPI,2026-12-16T01:11:00+05:30,12554,1248,299,400,14501,20,0
+XQN2GR,C0156,Verma,ayesha.verma156@example.com,9016-20270103,Confirmed,Flexi Plus,1,IndiGo website,Credit card,2026-11-22T11:50:00+05:30,5512,896,299,0,6707,15,770
+XFPNLL,C0134,Kaur,dev.kaur134@example.com,9084-20270108,Confirmed,Saver,2,Travel agent,Agency account,2026-12-10T06:19:00+05:30,17385,3269,0,0,41308,30,0
+XYF4D9,C0165,Mishra,dev.mishra165@example.com,9053-20270101,Confirmed,Lite,1,IndiGo app,Net banking,2026-11-28T15:36:00+05:30,2499,745,299,2400,5943,0,336
+XSBRT7,C0129,Das,vivaan.das129@example.com,9083-20270105,Confirmed,Flexi Plus,2,IndiGo app,Debit card,2026-11-23T02:44:00+05:30,14626,3131,699,0,36912,30,0
+XSYJJR,C0044,Banerjee,dev.banerjee44@example.com,9081-20270109,Confirmed,UpFront,1,IndiGo app,American Express card,2026-12-03T07:25:00+05:30,42102,4505,699,0,47306,35,0
+XNSDJG,C0183,Verma,pooja.verma183@example.com,9008-20261226,Confirmed,Saver,1,IndiGo app,Credit card,2026-12-20T19:04:00+05:30,7803,1010,299,0,9112,15,936
+XXK5KR,C0022,Kaur,ishaan.kaur22@example.com,9002-20261225,Cancelled by customer,Lite,2,IndiGo app,Credit card,2026-11-23T17:56:00+05:30,6210,930,299,4000,18878,0,0
+XAX9RR,C0014,Singh,nikhil.singh14@example.com,9050-20261230,Confirmed,Saver,1,IndiGo website,Credit card,2026-11-25T18:12:00+05:30,3304,785,299,0,4388,15,0
+XMCEJT,C0070,Fernandes,nikhil.fernandes70@example.com,9079-20261230,Confirmed,Flexi Plus,4,IndiGo website,Debit card,2026-12-24T10:58:00+05:30,21888,3494,699,0,104324,30,2616
+XL79C4,C0169,Mehta,ishaan.mehta169@example.com,9031-20270104,Confirmed,UpFront,4,IndiGo website,Net banking,2026-12-10T01:27:00+05:30,8690,1054,299,0,40172,20,0
+XQEUHX,C0185,Bose,riya.bose185@example.com,9080-20261228,Confirmed,Saver,1,IndiGo website,Net banking,2026-11-28T03:14:00+05:30,11609,2980,699,0,15288,30,0
+XKUCMG,C0053,Kapoor,lakshmi.kapoor53@example.com,9067-20270104,Confirmed,Flexi Plus,1,IndiGo website,Credit card,2026-11-24T06:11:00+05:30,21407,3470,699,400,25976,30,2568
+X4KMNK,C0119,Fernandes,vivaan.fernandes119@example.com,9009-20261228,Confirmed,Saver,1,IndiGo website,American Express card,2026-11-21T05:38:00+05:30,7564,998,299,0,8861,15,0
+X59Q7M,C0036,Banerjee,ayesha.banerjee36@example.com,9013-20261227,Cancelled by customer,Saver,1,Travel agent,Agency account,2026-11-13T17:52:00+05:30,3764,808,0,650,5222,15,0
+XPSM54,C0131,Gupta,diya.gupta131@example.com,9015-20270109,Confirmed,Flexi Plus,2,IndiGo website,Credit card,2026-12-09T00:22:00+05:30,5140,877,299,0,12632,15,0
+XW4AFQ,C0025,Fernandes,arjun.fernandes25@example.com,9083-20261231,Confirmed,Saver,4,IndiGo website,Net banking,2026-11-27T05:58:00+05:30,13536,3077,699,0,69248,30,0
+XNCZR3,C0076,Kaur,arjun.kaur76@example.com,9023-20261229,Confirmed,Saver,1,IndiGo website,UPI,2026-11-17T01:50:00+05:30,5029,871,299,5999,12198,15,0

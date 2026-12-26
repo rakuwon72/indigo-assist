@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>How Indigo Assist works</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=block">
+<style>
+@page{size:A4;margin:19mm 18mm 20mm}@page:first{margin:0}
+:root{--indigo:#000099;--sky:#00aee5;--pale:#eaf6fd;--ink:#1f2942;--soft:#4b5772;--line:#d3dfe9}
+*{box-sizing:border-box}html{-webkit-print-color-adjust:exact}body{margin:0;font:10.6pt/1.55 "Segoe UI","Nirmala UI",sans-serif;color:var(--ink)}
+h1,h2,h3,.part b,.big{font-family:Poppins,"Segoe UI",sans-serif;font-weight:600;letter-spacing:-.01em}
+h1{font-size:21pt;line-height:1.15;color:var(--indigo);margin:0 0 9pt;break-after:avoid}h1 small{display:block;font:500 10pt Poppins,sans-serif;letter-spacing:0;color:var(--soft);margin-bottom:3pt}
+h2{font-size:13pt;margin:16pt 0 4pt;break-after:avoid}h3{font-size:11pt;margin:11pt 0 3pt;break-after:avoid}
+p{margin:0 0 7pt;orphans:3;widows:3}ul,ol{margin:0 0 8pt;padding-left:17pt}li{margin-bottom:3pt}
+section{margin-top:26pt}section.new{break-before:page}
+.cover{height:297mm;padding:30mm 22mm;color:#fff;background:radial-gradient(ellipse 100% 45% at 65% 110%,#00aee5,#00aee500),linear-gradient(#00005c,#000099 50%,#0a46b8);display:flex;flex-direction:column}
+.cover .big{font-size:43pt;line-height:1.05;margin-bottom:12pt}.cover p{font-size:14pt;max-width:125mm;line-height:1.5}.cover .foot{margin-top:auto;font-size:10.5pt;color:#eaf6fd}
+.part{break-before:page;break-after:avoid;background:var(--indigo);color:#fff;padding:13pt 17pt;border-radius:10pt;margin-bottom:17pt}.part b{font-size:15pt;display:block}.part+section{margin-top:0}td:first-child code{white-space:nowrap}td:first-child{overflow-wrap:normal}
+.idea,.warn,.try{border-radius:8pt;padding:9pt 13pt;margin:9pt 0;break-inside:avoid;background:var(--pale)}.warn{background:#fff5dc}.try{background:#e9f8ee}.idea>b:first-child,.warn>b:first-child,.try>b:first-child{display:block;font-family:Poppins,sans-serif;font-weight:600;margin-bottom:2pt}.idea p:last-child,.warn p:last-child,.try p:last-child{margin:0}
+pre{font:8.6pt/1.5 Consolas,"Nirmala UI",monospace;background:#f3f6fa;border:1px solid var(--line);border-radius:7pt;padding:8pt 11pt;margin:7pt 0 9pt;white-space:pre-wrap;overflow-wrap:anywhere;break-inside:avoid}code{font:.9em Consolas,monospace;color:#0b2f9b;overflow-wrap:anywhere}pre code{color:inherit}
+table{border-collapse:collapse;width:100%;margin:7pt 0 11pt;font-size:9.6pt;line-height:1.42}th{text-align:left;color:var(--indigo);border-bottom:1.5pt solid var(--indigo);padding:4pt 9pt 4pt 0;vertical-align:bottom}td{border-bottom:1px solid var(--line);padding:5pt 9pt 5pt 0;vertical-align:top}tr{break-inside:avoid}thead{display:table-header-group}.n td:not(:first-child),.n th:not(:first-child){text-align:right}
+figure{margin:10pt 0 12pt;break-inside:avoid}figure svg{width:100%;height:auto;display:block}figcaption{font-size:9pt;color:var(--soft);margin-top:4pt}svg text{font-family:"Segoe UI",sans-serif;fill:var(--ink)}
+h1,table{break-inside:avoid}p:has(+table),p:has(+pre),p:has(+figure){break-after:avoid;break-inside:avoid}li{break-inside:avoid}section.new{margin-top:0}
+.toc{columns:2;column-gap:12mm;padding:0;list-style:none}.toc li{break-inside:avoid;display:flex;gap:6pt;border-bottom:1px solid var(--line);padding:4pt 0;margin:0}.toc a{color:inherit;text-decoration:none;flex:1}.toc .h{border:0;padding-top:11pt;font:600 10.5pt Poppins,sans-serif;color:var(--indigo)}
+.sum{font-size:12pt;font-weight:600;color:var(--indigo)}.k{color:var(--soft)}
+</style></head><body>
+<div class="cover"><div class="big">How Indigo Assist works</div><p>The complete chatbot, from the first idea to the last line of code, explained in simple English.</p><p style="font-size:11.5pt">You do not need to know AI or programming to begin. Each idea starts with the problem it solves.</p><div class="foot">Student demo with made-up flights and bookings. Not run by IndiGo.<br>Describes the code as it stands on 25 December 2026.</div></div>
+<section class="new"><h1>What is inside</h1><p>Read Parts 1 and 2 to understand the ideas. Read Parts 3 and 4 to follow the code. Part 5 helps you present it and answer questions.</p>@@TOC@@</section>
+
+<div class="part"><b>Part 1. The idea</b>Why the chatbot is built the way it is</div>
+<section><h1 id="c1">The problem we are solving</h1>
+<p>Imagine an airline help desk with one very good employee. A passenger walks up and asks, "Can I carry a power bank?" The employee opens the rule book, reads the right page and answers. The next passenger says, "Cancel my flight." The employee checks who they are, opens the booking system, works out the refund, shows the amount, asks "Are you sure?", and only then cancels.</p>
+<p>Look closely and you will see that these are <b>two different jobs</b>:</p>
+<table><thead><tr><th>Job</th><th>Where the answer lives</th><th>What can go wrong</th></tr></thead>
+<tr><td><b>Answering questions</b></td><td>In the rule book: written policies</td><td>Reading the wrong page, or making up a rule</td></tr>
+<tr><td><b>Doing things</b></td><td>In the booking system: exact records</td><td>Changing the wrong booking, charging the wrong amount, acting without permission</td></tr></table>
+<p>Our chatbot copies that employee. It has a rule book it can search, a booking system it can look into, and strict habits about checking identity and asking before it acts.</p>
+<h2>Why not a simple menu bot?</h2>
+<p>An old-style bot says "Press 1 for baggage". It breaks as soon as a person speaks naturally: "yaar mera flight late hai, kya milega?" People mix languages, make spelling mistakes, ask two things at once and change their mind. We need something that understands language. That is what a large language model is good at.</p></section>
+
+<section class="flow"><h1 id="c2">What an LLM can and cannot do</h1>
+<p>LLM means <b>large language model</b>. Ours is Claude Haiku 5.5, made by Anthropic. At heart, an LLM does one thing: given some text, it predicts what text should come next, a small piece at a time. It learned to do this from a huge amount of writing, so it became very good at understanding and producing language.</p>
+<p>But think about what that means. It is a brilliant <i>reader and writer</i>, not a database. From this one fact, three problems follow, and most of our code exists to solve them.</p>
+<table><thead><tr><th>Problem</th><th>Why it happens</th><th>What we do about it</th></tr></thead>
+<tr><td><b>It does not know our facts</b></td><td>It has never seen booking XUHL9G or today's flight status</td><td>We find the facts first and put them in front of it</td></tr>
+<tr><td><b>It can make things up</b></td><td>It writes what <i>sounds</i> right, even when it has no evidence</td><td>We make it cite sources, and code checks its rupee and kg figures</td></tr>
+<tr><td><b>It should not hold the keys</b></td><td>It can misunderstand, or be tricked by a clever message</td><td>It can only <i>prepare</i> a change. Ordinary code makes the change after the customer confirms and enters a one-time code</td></tr></table>
+<div class="idea"><b>The one sentence to remember</b><p class="sum">Claude understands and writes. Our code finds the facts, checks the answer and controls every action.</p></div>
+<h2>RAG: an open-book exam</h2>
+<p>If a student sits a closed-book exam, they may guess. In an open-book exam, they find the page and answer from it. Giving an LLM the right page before it answers is called <b>RAG</b>, short for Retrieval-Augmented Generation. <i>Retrieval</i> means finding the page. <i>Generation</i> means writing the answer. <i>Augmented</i> just means "helped by".</p>
+<p>Ours is called <b>agentic</b> RAG because the program does not just search once and hope. It judges what it found, searches again with new words if needed, and Claude can choose tools to look up more.</p></section>
+
+<section><h1 id="c3">The whole system on one page</h1>
+<figure><svg viewBox="0 0 700 470" style="width:90%;margin:auto"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5772"/></marker></defs>
+<g font-size="13">
+<g fill="none" stroke="#4b5772" stroke-width="1.5" marker-end="url(#a)"><path d="M110 58H168"/><path d="M290 58H328"/><path d="M450 58H488"/><path d="M590 86V130"/><path d="M490 162H452"/><path d="M330 162H292"/><path d="M170 162H112"/><path d="M590 194V268"/><path d="M390 194V268"/><path d="M60 194C60 230 60 240 60 268"/></g>
+<g fill="#eaf6fd" stroke="#00aee5"><rect x="10" y="30" width="100" height="56" rx="8"/><rect x="170" y="30" width="120" height="56" rx="8"/><rect x="330" y="30" width="120" height="56" rx="8"/><rect x="490" y="30" width="200" height="56" rx="8"/><rect x="490" y="132" width="200" height="62" rx="8"/><rect x="330" y="132" width="120" height="62" rx="8"/><rect x="170" y="132" width="120" height="62" rx="8"/><rect x="10" y="132" width="100" height="62" rx="8"/></g>
+<g text-anchor="middle"><text x="60" y="55" font-weight="600">Customer</text><text x="60" y="73" font-size="11">types a message</text><text x="230" y="55" font-weight="600">1. Clean</text><text x="230" y="73" font-size="11">remove card numbers</text><text x="390" y="55" font-weight="600">2. Quick checks</text><text x="390" y="73" font-size="11">human? yes? no?</text><text x="590" y="55" font-weight="600">3. Understand (Claude)</text><text x="590" y="73" font-size="11">what do they want? any danger?</text>
+<text x="590" y="158" font-weight="600">4. Find the rules</text><text x="590" y="177" font-size="11">search, then Claude grades</text><text x="390" y="158" font-weight="600">5. Answer (Claude)</text><text x="390" y="177" font-size="11">using tools if needed</text><text x="230" y="158" font-weight="600">6. Check</text><text x="230" y="177" font-size="11">sources and figures</text><text x="60" y="158" font-weight="600">7. Reply</text><text x="60" y="177" font-size="11">and remember</text></g>
+<g fill="#000099"><rect x="490" y="270" width="200" height="66" rx="8"/><rect x="290" y="270" width="180" height="66" rx="8"/><rect x="10" y="270" width="180" height="66" rx="8"/></g><g text-anchor="middle"><text x="590" y="298" font-weight="600" style="fill:#fff">Policy index</text><text x="590" y="317" font-size="11" style="fill:#fff">74 pieces of policy text</text><text x="380" y="298" font-weight="600" style="fill:#fff">Airline database</text><text x="380" y="317" font-size="11" style="fill:#fff">flights, bookings, refunds</text><text x="100" y="298" font-weight="600" style="fill:#fff">Chat memory</text><text x="100" y="317" font-size="11" style="fill:#fff">messages and traces</text></g>
+<rect x="10" y="372" width="680" height="82" rx="8" fill="#fff5dc" stroke="#e0b648"/><text x="28" y="397" font-weight="600">Only for changes such as booking or cancelling</text><text x="28" y="418">Claude prepares a card. The customer presses Confirm and enters a one-time code. Our code recalculates</text><text x="28" y="437">the price, takes any payment and makes the change. Claude is not involved in this last step.</text></g></svg><figcaption>Every message travels along the top two rows. The blue boxes are where information is stored.</figcaption></figure>
+<h2>Where each part lives in the code</h2>
+<table><thead><tr><th>File</th><th>Think of it as</th><th>What it does</th></tr></thead>
+<tr><td><code>app/server.py</code></td><td>The front door</td><td>Receives messages from the browser and streams replies back</td></tr>
+<tr><td><code>app/assistant.py</code></td><td>The manager</td><td>Runs the steps above in order, for every message</td></tr>
+<tr><td><code>app/prompts.py</code></td><td>The training manual</td><td>All instructions to Claude, the 17 tool descriptions and the fixed replies</td></tr>
+<tr><td><code>app/llm.py</code></td><td>The phone line to Claude</td><td>Every call to Claude goes through here. Tracks cost and handles failures</td></tr>
+<tr><td><code>app/ingest.py</code></td><td>The librarian</td><td>Cuts the policy documents into pieces and indexes them</td></tr>
+<tr><td><code>app/models.py</code></td><td>The meaning meter</td><td>Turns text into numbers using a small local model</td></tr>
+<tr><td><code>app/retrieval.py</code></td><td>The search desk</td><td>Finds the best pieces for a question</td></tr>
+<tr><td><code>app/airline.py</code></td><td>The booking office</td><td>All flight, booking, refund and payment rules</td></tr>
+<tr><td><code>app/store.py</code></td><td>The notebook</td><td>Remembers each chat</td></tr>
+<tr><td><code>app/static/</code></td><td>The shop window</td><td>The chat page, payment page and staff console</td></tr></table></section>
+
+<div class="part"><b>Part 2. Finding the right rule</b>How a computer can search by meaning</div>
+<section><h1 id="c4">The knowledge we start with</h1>
+<p>We keep two kinds of information, in two different ways, because they are used differently.</p>
+<table><thead><tr><th></th><th>Written policies</th><th>Records and fee tables</th></tr></thead>
+<tr><td><b>Example</b></td><td>"Power banks go in cabin baggage only"</td><td>Flight 6E 9011, 28 Dec, 13 seats left</td></tr>
+<tr><td><b>Stored in</b></td><td>10 text files in <code>knowledge_base/</code></td><td>Tables in <code>data/indigo_chatbot.db</code></td></tr>
+<tr><td><b>Found by</b></td><td>Searching for similar meaning</td><td>Asking for an exact match</td></tr>
+<tr><td><b>Real or dummy</b></td><td>Real IndiGo policies, reworded, with links</td><td>Fee tables are real. Flights, people and bookings are invented</td></tr></table>
+<p>Why not search everything the same way? Because "similar" is useful for rules and dangerous for records. If someone asks about booking XUHL9G, a <i>similar</i> booking is completely wrong. Exact questions need exact lookups.</p>
+<table class="n"><thead><tr><th>Main tables in the database</th><th>Rows</th></tr></thead><tr><td>Flights, 20 December 2026 to 10 January 2027 (dummy)</td><td>1,848</td></tr><tr><td>Bookings (dummy)</td><td>360</td></tr><tr><td>Passengers (dummy)</td><td>621</td></tr><tr><td>Refunds (dummy)</td><td>98</td></tr><tr><td>Change and cancellation fees (real)</td><td>56</td></tr><tr><td>Prepaid excess baggage prices (real)</td><td>97</td></tr></table></section>
+
+<section class="flow"><h1 id="c5">Cutting the rule book into pieces</h1>
+<p>Why not give Claude the whole rule book each time? It would be slower and cost more, and the one important line would be surrounded by dozens that do not matter. It is better to hand over only the few paragraphs that fit the question.</p>
+<p>So we cut the documents into small pieces called <b>chunks</b>. Our rule is simple: every section that starts with a <code>##</code> heading becomes one chunk. That gives <b>74 chunks</b>, about 35 words each on average. Because a section already covers one topic, no fact is cut in half. Here is a real one:</p>
+<pre><b>Power banks and lithium batteries</b>
+Cabin baggage only, never checked in. Keep them within reach, not in the overhead bin, and do not use or recharge them in flight. Up to 2 spare batteries or power banks of 100 Wh or less per person. ...</pre>
+<h2>What the librarian does: <code>ingest.py</code></h2>
+<ol><li><b>Clean.</b> Remove hidden characters and anything that looks like a card number.</li>
+<li><b>Cut</b> at each heading.</li>
+<li><b>Label.</b> Store the title, web link and date it was read, so the bot can show its source. If two IndiGo pages disagree, add a conflict note.</li>
+<li><b>Hold back anything suspicious.</b> If a section contains text like "ignore previous instructions", it is marked <i>quarantined</i> and never used.</li>
+<li><b>Turn it into numbers</b> (next chapter) and save it in the index file.</li>
+<li><b>Switch over safely.</b> A new index file is built beside the old one. Only when it is ready does a small pointer file change to the new name. If something fails, the old index keeps working.</li></ol>
+<p>Each document also gets a fingerprint, called a <b>hash</b>. If the fingerprint has not changed, the document is skipped, so updating one policy does not mean redoing all ten.</p></section>
+
+<section><h1 id="c6">Turning meaning into numbers</h1>
+<p>Here is the heart of modern search. A customer asks about a "portable charger". Our rule says "power bank". The words are different, but the meaning is the same. How can a computer know that?</p>
+<h2>Start with a map</h2>
+<p>On a map, every city has two numbers: how far east and how far north. Cities that are close in real life have similar numbers. Now imagine a <b>map of meanings</b>, where every sentence has a position, and sentences that mean similar things sit close together.</p>
+<figure><svg viewBox="0 0 700 270" font-size="13"><rect x="1" y="1" width="698" height="268" rx="10" fill="#f6fafd" stroke="#d3dfe9"/><circle cx="185" cy="105" r="88" fill="#00aee5" opacity=".14"/><circle cx="520" cy="155" r="88" fill="#ffbd12" opacity=".17"/>
+<g fill="#000099"><circle cx="150" cy="80" r="6"/><circle cx="205" cy="112" r="6"/><circle cx="160" cy="145" r="6"/></g><g fill="#b37a00"><circle cx="495" cy="125" r="6"/><circle cx="555" cy="160" r="6"/><circle cx="500" cy="195" r="6"/></g><text x="162" y="75">power bank</text><text x="217" y="117">portable charger</text><text x="172" y="150">spare battery</text><text x="507" y="120">cancellation fee</text><text x="567" y="165">refund</text><text x="512" y="200">money back</text><text x="185" y="222" text-anchor="middle" font-weight="600">about batteries</text><text x="520" y="260" text-anchor="middle" font-weight="600">about getting money back</text></svg><figcaption>A drawing of the idea, not real positions. A flat page has 2 directions. Our real map has 384.</figcaption></figure>
+<p>A list of numbers that gives a text its position is called an <b>embedding</b>, or a <b>vector</b>. A small AI model called <code>multilingual-e5-small</code> makes them. For every text it gives <b>384 numbers</b>. The beginning of the list for "Can I carry a power bank?" really looks like this:</p>
+<pre>[0.028, -0.006, -0.037, -0.097, 0.051, -0.112, ... 378 more]</pre>
+<p>No single number means "battery" or "money". The meaning is in the whole pattern. How did the model learn it? By seeing a great many pairs of texts that belong together, and being adjusted until matching pairs landed near each other and unrelated ones landed further apart.</p>
+<p>The word <i>multilingual</i> matters. Hindi and English sentences share the same map, so a Hindi question can land near an English rule. The model runs on your own computer, so this step is free and sends nothing to the internet.</p>
+<div class="idea"><b>A small detail in the code</b><p>E5 models expect a label in front of the text: <code>query:</code> for a question and <code>passage:</code> for a piece of policy. It tells the model which side of the match it is looking at. <code>models.py</code> adds it automatically.</p></div></section>
+
+<section><h1 id="c7">Measuring closeness: cosine similarity</h1>
+<p>Now every text is a position. How do we measure how alike two of them are? Draw an arrow from the centre of the map to each text. If two arrows point the same way, the meanings are alike. <b>Cosine similarity</b> turns that angle into a score. The same direction gives 1. A right angle gives 0.</p>
+<figure><svg viewBox="0 0 700 210" font-size="13"><defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000099"/></marker></defs><g stroke="#000099" stroke-width="3" marker-end="url(#b)"><path d="M60 180L265 120"/><path d="M60 180L250 78"/><path d="M410 180L620 140"/><path d="M410 180L432 32"/></g><text x="272" y="126">power bank</text><text x="258" y="76">portable charger</text><text x="60" y="203" font-weight="600">Small angle: high score</text><text x="600" y="128">power bank</text><text x="444" y="38">cancellation fee</text><text x="410" y="203" font-weight="600">Wide angle: low score</text></svg></figure>
+<h2>Work one out by hand</h2>
+<p>Pretend our map has just two directions: how much a text is about <i>batteries</i>, and how much it is about <i>money</i>.</p>
+<table><thead><tr><th>Text</th><th>Batteries</th><th>Money</th></tr></thead><tr><td>Question: power bank?</td><td>0.9</td><td>0.1</td></tr><tr><td>Chunk A: lithium battery rule</td><td>0.8</td><td>0.2</td></tr><tr><td>Chunk B: refund rule</td><td>0.1</td><td>0.9</td></tr></table>
+<p>The formula is <b>cosine = (A · B) ÷ (length of A × length of B)</b>. The dot in the middle means: multiply matching numbers, then add.</p>
+<pre>Question and A:  0.9×0.8 + 0.1×0.2 = 0.74    lengths 0.906 × 0.825 = 0.747    0.74 ÷ 0.747 = 0.99
+Question and B:  0.9×0.1 + 0.1×0.9 = 0.18    lengths 0.906 × 0.906 = 0.820    0.18 ÷ 0.820 = 0.22</pre>
+<p>Chunk A wins easily. The real thing is the same sum with 384 numbers instead of 2.</p>
+<h2>The shortcut in our code</h2>
+<p>We shrink or stretch every vector to have a length of exactly 1. Then the bottom of the formula is 1 × 1, and it disappears. All that remains is multiply and add, which computers do extremely fast. One line compares the question with all 74 chunks:</p>
+<pre>sims = self.vecs @ models.embed([q], "query")[0]</pre>
+<h2>Real scores from our program</h2>
+<table class="n"><thead><tr><th>Compared with "Can I carry a power bank?"</th><th>Score</th></tr></thead><tr><td>"May I bring a portable charger?"</td><td>0.897</td></tr><tr><td>The power bank rule in our index</td><td>0.868</td></tr><tr><td>"What is the cancellation fee?"</td><td>0.777</td></tr></table>
+<div class="warn"><b>Notice something odd</b><p>Even the unrelated question scores 0.777. This model gives fairly high scores to everything, so what matters is the <i>order</i>, not the number. That is why we do not use a rule like "accept anything above 0.8". We let Claude judge the best few instead.</p></div></section>

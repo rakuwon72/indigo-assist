@@ -1,0 +1,30 @@
+iata,city,airport,country,lat,lon,utc_offset_hours,fee_zone
+DEL,Delhi,Indira Gandhi International Airport,India,28.556,77.1,5.5,0
+BOM,Mumbai,Chhatrapati Shivaji Maharaj International Airport,India,19.089,72.868,5.5,0
+BLR,Bengaluru,Kempegowda International Airport,India,13.199,77.706,5.5,0
+HYD,Hyderabad,Rajiv Gandhi International Airport,India,17.24,78.429,5.5,0
+MAA,Chennai,Chennai International Airport,India,12.99,80.169,5.5,0
+CCU,Kolkata,Netaji Subhas Chandra Bose International Airport,India,22.655,88.447,5.5,0
+AMD,Ahmedabad,Sardar Vallabhbhai Patel International Airport,India,23.077,72.635,5.5,0
+PNQ,Pune,Pune Airport,India,18.582,73.92,5.5,0
+GOI,Goa,Goa International Airport (Dabolim),India,15.381,73.831,5.5,0
+COK,Kochi,Cochin International Airport,India,10.152,76.402,5.5,0
+JAI,Jaipur,Jaipur International Airport,India,26.824,75.812,5.5,0
+LKO,Lucknow,Chaudhary Charan Singh International Airport,India,26.761,80.889,5.5,0
+PAT,Patna,Jay Prakash Narayan Airport,India,25.591,85.088,5.5,0
+GAU,Guwahati,Lokpriya Gopinath Bordoloi International Airport,India,26.106,91.586,5.5,0
+SXR,Srinagar,Srinagar International Airport,India,33.987,74.774,5.5,0
+IXC,Chandigarh,Shaheed Bhagat Singh International Airport,India,30.674,76.788,5.5,0
+VNS,Varanasi,Lal Bahadur Shastri International Airport,India,25.452,82.859,5.5,0
+IDR,Indore,Devi Ahilya Bai Holkar Airport,India,22.722,75.801,5.5,0
+VTZ,Visakhapatnam,Visakhapatnam Airport,India,17.721,83.224,5.5,0
+VGA,Vijayawada,Vijayawada International Airport,India,16.53,80.797,5.5,0
+TIR,Tirupati,Tirupati Airport,India,13.633,79.543,5.5,0
+DXB,Dubai,Dubai International Airport,United Arab Emirates,25.253,55.364,4.0,3
+DOH,Doha,Hamad International Airport,Qatar,25.273,51.608,3.0,3
+SIN,Singapore,Changi Airport,Singapore,1.359,103.989,8.0,2
+BKK,Bangkok,Suvarnabhumi Airport,Thailand,13.681,100.747,7.0,2
+KUL,Kuala Lumpur,Kuala Lumpur International Airport,Malaysia,2.746,101.71,8.0,2
+KTM,Kathmandu,Tribhuvan International Airport,Nepal,27.697,85.359,5.75,1
+CMB,Colombo,Bandaranaike International Airport,Sri Lanka,7.181,79.884,5.5,1
+IST,Istanbul,Istanbul Airport,Turkey,41.275,28.752,3.0,7

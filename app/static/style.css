@@ -1,0 +1,20 @@
+/* Colours follow goindigo.in: indigo #000099, sky #00aee5, ink #25304b. */
+:root{--indigo:#000099;--night:#00005c;--sky:#00aee5;--pale:#eaf8ff;--mist:#d1efff;--ink:#25304b;--soft:#4b5772;--line:#d7e1e9;--ok:#1a7d20;--warn:#8a5f00;--bad:#c3272e;--sun:#ffbd12;
+font-family:Poppins,"Segoe UI","Nirmala UI",system-ui,sans-serif;color:var(--ink);background:#fff;color-scheme:light}
+*{box-sizing:border-box;min-width:0}body{margin:0;font-size:16px;line-height:1.55}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid #9cd9ff;background:#fff;color:var(--indigo);border-radius:99px;padding:9px 18px;min-height:44px;font-weight:500;transition:background .2s,transform .2s,box-shadow .2s}
+button:hover{background:var(--pale)}button:active{transform:scale(.97)}button.main{background:var(--indigo);color:#fff;border-color:var(--indigo)}button.main:hover{background:#0000c4;box-shadow:0 8px 20px #00009940}
+button:disabled{opacity:.45;cursor:default;box-shadow:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}a{color:var(--indigo)}
+dl{display:grid;grid-template-columns:fit-content(46%) minmax(0,1fr);gap:7px 0;margin:0}dt{color:var(--soft);padding-right:20px}dd{margin:0;font-weight:500;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+dt.key,dd.key{border-top:1px solid var(--line);padding-top:10px;margin-top:4px;color:var(--ink);font-weight:600}dt.key:first-child,dt.key:first-child+dd{border:0;padding-top:0;margin-top:0}dd.key{font-size:22px;line-height:1.2;color:var(--indigo)}
+.soft{color:var(--soft);font-size:14px}.row{display:flex;gap:10px;flex-wrap:wrap}
+.sky{background:radial-gradient(ellipse 95% 48% at 62% 112%,#00aee5,#00aee500),linear-gradient(#00005c,#000099 48%,#0a46b8)}
+/* tickets: action cards, payment and boarding pass */
+.ticket{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 1px 2px #00009918,0 18px 44px -18px #00009955}
+.ticket header{background:var(--indigo);color:#fff;padding:16px 22px 18px}.ticket h2{font-size:16px;font-weight:500;margin:0;line-height:1.35}
+.leg{display:flex;align-items:center;gap:14px;margin-top:8px}.leg div{line-height:1.15}.leg b{display:block;font-size:34px;font-weight:600;letter-spacing:-.01em}.leg span{font-size:14px;color:var(--mist)}.leg div:last-child{text-align:right}
+.leg i{flex:1;height:22px;background:radial-gradient(circle,#afe4ff 1.6px,transparent 2px) 0 50%/9px 9px repeat-x;position:relative}.leg svg{position:absolute;left:50%;top:50%;width:32px;height:32px;margin:-16px;fill:#fff;background:var(--indigo);transform:rotate(90deg)}
+.ticket .tear{height:20px;margin:0 -10px;background:radial-gradient(circle at 10px 10px,var(--behind,#f5faff) 9.5px,transparent 10px) 0 0/calc(100% - 20px) 20px repeat-x,linear-gradient(var(--line),var(--line)) 30px 50%/calc(100% - 60px) 1px no-repeat}
+.ticket .in{padding:18px 22px 20px}.ticket .tear+.in{padding-top:4px}.ticket .row{margin-top:18px}.ticket .soft{margin:14px 0 0}

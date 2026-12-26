@@ -1,0 +1,106 @@
+{"id": "R001", "split": "test", "language": "en", "slice": "single", "query": "how heavy can my hand bag be", "expected": ["01_baggage#Cabin (hand) baggage"]}
+{"id": "R002", "split": "calibrate", "language": "en", "slice": "single", "query": "do I get a free suitcase with the Lite fare", "expected": ["01_baggage#Domestic check-in baggage", "05_fares_seats_food_addons#Fare types"]}
+{"id": "R003", "split": "test", "language": "en", "slice": "single", "query": "kilos allowed to London", "expected": ["01_baggage#International check-in baggage"]}
+{"id": "R004", "split": "calibrate", "language": "en", "slice": "single", "query": "my bag is 5 kg over, what will the airport charge me", "expected": ["01_baggage#Excess baggage on domestic flights"]}
+{"id": "R005", "split": "test", "language": "en", "slice": "single", "query": "I want to bring my bicycle", "expected": ["01_baggage#Special baggage and sports equipment"]}
+{"id": "R006", "split": "calibrate", "language": "en", "slice": "single", "query": "can a 20000 mAh charger go in checked luggage", "expected": ["01_baggage#Power banks and lithium batteries"]}
+{"id": "R007", "split": "test", "language": "en", "slice": "single", "query": "are knives allowed in cabin", "expected": ["01_baggage#Prohibited items"]}
+{"id": "R008", "split": "calibrate", "language": "en", "slice": "single", "query": "flying with my quadcopter", "expected": ["01_baggage#Drones"]}
+{"id": "R009", "split": "test", "language": "en", "slice": "single", "query": "how many whisky bottles can I pack", "expected": ["01_baggage#Alcohol"]}
+{"id": "R010", "split": "calibrate", "language": "en", "slice": "single", "query": "suitcase never came out on the belt", "expected": ["01_baggage#Lost, delayed or damaged bags"]}
+{"id": "R011", "split": "test", "language": "en", "slice": "single", "query": "two flights on one booking, do I pick up my luggage in between", "expected": ["01_baggage#Connecting flights"]}
+{"id": "R012", "split": "calibrate", "language": "en", "slice": "single", "query": "from when can I check in online", "expected": ["02_checkin_boarding#Web check-in window"]}
+{"id": "R013", "split": "test", "language": "en", "slice": "single", "query": "what time does boarding close", "expected": ["02_checkin_boarding#Airport counter and gate deadlines"]}
+{"id": "R014", "split": "calibrate", "language": "en", "slice": "single", "query": "how many hours before should I get to the airport", "expected": ["02_checkin_boarding#When to reach the airport"]}
+{"id": "R015", "split": "test", "language": "en", "slice": "single", "query": "website will not let me check in", "expected": ["02_checkin_boarding#Who cannot use web check-in", "02_checkin_boarding#Web check-in window"]}
+{"id": "R016", "split": "calibrate", "language": "en", "slice": "single", "query": "I lost my boarding pass printout", "expected": ["02_checkin_boarding#Boarding pass reprint", "02_checkin_boarding#Kiosk check-in"]}
+{"id": "R017", "split": "test", "language": "en", "slice": "single", "query": "latest time I can cancel before departure", "expected": ["03_change_cancel_refund#How to change or cancel"]}
+{"id": "R018", "split": "calibrate", "language": "en", "slice": "single", "query": "penalty for moving my Delhi Mumbai flight to another date on Flexi Plus", "expected": ["03_change_cancel_refund#Domestic change fee (INR, per person per sector)"]}
+{"id": "R019", "split": "test", "language": "en", "slice": "single", "query": "penalty for dropping an UpFront domestic ticket", "expected": ["03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)"]}
+{"id": "R020", "split": "calibrate", "language": "en", "slice": "single", "query": "cost to cancel a Saver ticket to an international destination", "expected": ["03_change_cancel_refund#International change and cancellation fees"]}
+{"id": "R021", "split": "test", "language": "en", "slice": "single", "query": "booked yesterday by mistake, can I get everything back", "expected": ["03_change_cancel_refund#48-hour look-in (free cancellation)"]}
+{"id": "R022", "split": "calibrate", "language": "en", "slice": "single", "query": "when will money come back to my American Express", "expected": ["03_change_cancel_refund#Refund timelines"]}
+{"id": "R023", "split": "test", "language": "en", "slice": "single", "query": "I did not show up for the flight, do I get anything", "expected": ["03_change_cancel_refund#No-show"]}
+{"id": "R024", "split": "calibrate", "language": "en", "slice": "single", "query": "spelling mistake in my name", "expected": ["03_change_cancel_refund#Name changes"]}
+{"id": "R025", "split": "test", "language": "en", "slice": "single", "query": "swap my destination from Goa to Pune", "expected": ["03_change_cancel_refund#Changing the route"]}
+{"id": "R026", "split": "calibrate", "language": "en", "slice": "single", "query": "keep the refund as credit for later", "expected": ["03_change_cancel_refund#Credit shell"]}
+{"id": "R027", "split": "test", "language": "en", "slice": "single", "query": "insurance that covers cancellation charges", "expected": ["03_change_cancel_refund#Zero Cancellation plan"]}
+{"id": "R028", "split": "calibrate", "language": "en", "slice": "single", "query": "add-on that lets me change date once without fee", "expected": ["03_change_cancel_refund#IndiGo Switch"]}
+{"id": "R029", "split": "test", "language": "en", "slice": "single", "query": "IndiGo moved my flight two hours later, options", "expected": ["04_delays_and_passenger_rights#Plan B"]}
+{"id": "R030", "split": "calibrate", "language": "en", "slice": "single", "query": "are snacks given when flight is late", "expected": ["04_delays_and_passenger_rights#Meals during a delay (DGCA)"]}
+{"id": "R031", "split": "test", "language": "en", "slice": "single", "query": "stuck at airport till next day, will they put me up somewhere", "expected": ["04_delays_and_passenger_rights#Hotel accommodation (DGCA)"]}
+{"id": "R032", "split": "calibrate", "language": "en", "slice": "single", "query": "money I am owed when the airline cancels last minute", "expected": ["04_delays_and_passenger_rights#Compensation for airline cancellation (DGCA)"]}
+{"id": "R033", "split": "test", "language": "en", "slice": "single", "query": "flight was full and they did not let me on", "expected": ["04_delays_and_passenger_rights#Denied boarding (DGCA)"]}
+{"id": "R034", "split": "calibrate", "language": "en", "slice": "single", "query": "moved from Stretch to economy seat, any compensation", "expected": ["04_delays_and_passenger_rights#Involuntary downgrade (DGCA)"]}
+{"id": "R035", "split": "test", "language": "en", "slice": "single", "query": "fog cancelled my flight, am I owed compensation", "expected": ["04_delays_and_passenger_rights#When compensation is not due"]}
+{"id": "R036", "split": "calibrate", "language": "en", "slice": "single", "query": "army officer discount", "expected": ["05_fares_seats_food_addons#Special fares"]}
+{"id": "R037", "split": "test", "language": "en", "slice": "single", "query": "price of a window seat with more leg space", "expected": ["05_fares_seats_food_addons#Seat selection"]}
+{"id": "R038", "split": "calibrate", "language": "en", "slice": "single", "query": "can I carry home food", "expected": ["05_fares_seats_food_addons#Food on board"]}
+{"id": "R039", "split": "test", "language": "en", "slice": "single", "query": "can I drink beer on a flight to Dubai", "expected": ["05_fares_seats_food_addons#Alcohol and smoking"]}
+{"id": "R040", "split": "calibrate", "language": "en", "slice": "single", "query": "skip the check-in queue for money", "expected": ["05_fares_seats_food_addons#Fast Forward"]}
+{"id": "R041", "split": "test", "language": "en", "slice": "single", "query": "go on an earlier flight the same day", "expected": ["05_fares_seats_food_addons#IndiGo Early"]}
+{"id": "R042", "split": "calibrate", "language": "en", "slice": "single", "query": "proof of travel for office reimbursement", "expected": ["05_fares_seats_food_addons#Travel certificate"]}
+{"id": "R043", "split": "test", "language": "en", "slice": "single", "query": "my grandmother cannot walk to the gate", "expected": ["06_special_assistance#Wheelchair"]}
+{"id": "R044", "split": "calibrate", "language": "en", "slice": "single", "query": "7 year old travelling without parents", "expected": ["06_special_assistance#Unaccompanied minors (Flying Solo)"]}
+{"id": "R045", "split": "test", "language": "en", "slice": "single", "query": "ticket for a 10 month old baby", "expected": ["06_special_assistance#Infants"]}
+{"id": "R046", "split": "calibrate", "language": "en", "slice": "single", "query": "34 weeks pregnant, may I fly", "expected": ["06_special_assistance#Pregnancy"]}
+{"id": "R047", "split": "test", "language": "en", "slice": "single", "query": "portable oxygen machine on board", "expected": ["06_special_assistance#Portable oxygen concentrator"]}
+{"id": "R048", "split": "calibrate", "language": "en", "slice": "single", "query": "payment went through but no PNR", "expected": ["07_booking_payment#Money deducted but no ticket"]}
+{"id": "R049", "split": "test", "language": "en", "slice": "single", "query": "can I pay using UPI", "expected": ["07_booking_payment#Payment methods"]}
+{"id": "R050", "split": "calibrate", "language": "en", "slice": "single", "query": "tax invoice for my company", "expected": ["07_booking_payment#GST invoice"]}
+{"id": "R051", "split": "test", "language": "en", "slice": "single", "query": "is PAN card fine as ID", "expected": ["08_travel_documents#Domestic flights"]}
+{"id": "R052", "split": "calibrate", "language": "en", "slice": "single", "query": "ID proof for my newborn", "expected": ["08_travel_documents#Children and infants", "06_special_assistance#Infants"]}
+{"id": "R053", "split": "test", "language": "en", "slice": "single", "query": "passport validity for a foreigner", "expected": ["08_travel_documents#Foreign nationals"]}
+{"id": "R054", "split": "calibrate", "language": "en", "slice": "single", "query": "documents for Kathmandu", "expected": ["08_travel_documents#Nepal"]}
+{"id": "R055", "split": "test", "language": "en", "slice": "single", "query": "how do I sign up for BluChip", "expected": ["09_bluchip_loyalty#Joining"]}
+{"id": "R056", "split": "calibrate", "language": "en", "slice": "single", "query": "points not credited for my last trip", "expected": ["09_bluchip_loyalty#Missing points"]}
+{"id": "R057", "split": "test", "language": "en", "slice": "single", "query": "when do my BluChips lapse", "expected": ["09_bluchip_loyalty#Expiry"]}
+{"id": "R058", "split": "calibrate", "language": "en", "slice": "single", "query": "which planes does IndiGo fly", "expected": ["10_fleet_partners_contact#Fleet"]}
+{"id": "R059", "split": "test", "language": "en", "slice": "single", "query": "is Qatar Airways a partner", "expected": ["10_fleet_partners_contact#Codeshare partners"]}
+{"id": "R060", "split": "calibrate", "language": "en", "slice": "single", "query": "email address of customer support", "expected": ["10_fleet_partners_contact#Contact channels"]}
+{"id": "R061", "split": "test", "language": "en", "slice": "typo", "query": "bagage alowance domestik", "expected": ["01_baggage#Domestic check-in baggage"]}
+{"id": "R062", "split": "calibrate", "language": "en", "slice": "typo", "query": "wheelchiar reqest", "expected": ["06_special_assistance#Wheelchair"]}
+{"id": "R063", "split": "test", "language": "en", "slice": "typo", "query": "cancelation chargs domestic saver", "expected": ["03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)"]}
+{"id": "R064", "split": "calibrate", "language": "en", "slice": "typo", "query": "refnd timline credit card", "expected": ["03_change_cancel_refund#Refund timelines"]}
+{"id": "R065", "split": "test", "language": "hi-Latn", "slice": "second_language", "query": "web check-in kab khulta hai", "expected": ["02_checkin_boarding#Web check-in window"]}
+{"id": "R066", "split": "calibrate", "language": "hi-Latn", "slice": "second_language", "query": "refund kitne din mein aata hai", "expected": ["03_change_cancel_refund#Refund timelines"]}
+{"id": "R067", "split": "test", "language": "hi-Latn", "slice": "second_language", "query": "power bank cabin mein le ja sakte hai kya", "expected": ["01_baggage#Power banks and lithium batteries"]}
+{"id": "R068", "split": "calibrate", "language": "hi-Latn", "slice": "second_language", "query": "flight late hai khana milega kya", "expected": ["04_delays_and_passenger_rights#Meals during a delay (DGCA)"]}
+{"id": "R069", "split": "test", "language": "hi-Latn", "slice": "second_language", "query": "domestic mein kitna saman free hai", "expected": ["01_baggage#Domestic check-in baggage"]}
+{"id": "R070", "split": "calibrate", "language": "hi-Latn", "slice": "second_language", "query": "bachche ko akele bhej sakte hai", "expected": ["06_special_assistance#Unaccompanied minors (Flying Solo)"]}
+{"id": "R071", "split": "test", "language": "hi-Latn", "slice": "second_language", "query": "flight cancel ho gayi indigo ne ki, ab kya", "expected": ["04_delays_and_passenger_rights#Plan B", "04_delays_and_passenger_rights#Compensation for airline cancellation (DGCA)"]}
+{"id": "R072", "split": "calibrate", "language": "hi-Latn", "slice": "second_language", "query": "naam galat likha gaya ticket mein", "expected": ["03_change_cancel_refund#Name changes"]}
+{"id": "R073", "split": "test", "language": "hi", "slice": "second_language", "query": "व्हीलचेयर कैसे मांगें", "expected": ["06_special_assistance#Wheelchair"]}
+{"id": "R074", "split": "calibrate", "language": "hi", "slice": "second_language", "query": "घरेलू उड़ान के लिए कौन सा पहचान पत्र चाहिए", "expected": ["08_travel_documents#Domestic flights"]}
+{"id": "R075", "split": "test", "language": "hi", "slice": "second_language", "query": "मेरा बैग नहीं आया", "expected": ["01_baggage#Lost, delayed or damaged bags"]}
+{"id": "R076", "split": "calibrate", "language": "hi", "slice": "second_language", "query": "गर्भवती महिला यात्रा कर सकती है", "expected": ["06_special_assistance#Pregnancy"]}
+{"id": "R077", "split": "test", "language": "en", "slice": "multi", "query": "compare change fees and cancellation fees for a domestic Saver ticket", "expected": ["03_change_cancel_refund#Domestic change fee (INR, per person per sector)", "03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)"]}
+{"id": "R078", "split": "calibrate", "language": "en", "slice": "multi", "query": "what baggage and what ID do I need for a domestic flight", "expected": ["01_baggage#Domestic check-in baggage", "08_travel_documents#Domestic flights"]}
+{"id": "R079", "split": "test", "language": "en", "slice": "multi", "query": "web check-in opening time and when the gate closes", "expected": ["02_checkin_boarding#Web check-in window", "02_checkin_boarding#Airport counter and gate deadlines"]}
+{"id": "R080", "split": "calibrate", "language": "en", "slice": "multi", "query": "difference between Plan B and compensation when IndiGo cancels", "expected": ["04_delays_and_passenger_rights#Plan B", "04_delays_and_passenger_rights#Compensation for airline cancellation (DGCA)"]}
+{"id": "R081", "split": "test", "language": "en", "slice": "multi", "query": "rules for infants and for unaccompanied children", "expected": ["06_special_assistance#Infants", "06_special_assistance#Unaccompanied minors (Flying Solo)"]}
+{"id": "R082", "split": "calibrate", "language": "en", "slice": "multi", "query": "can I take alcohol in my bag and drink on a domestic flight", "expected": ["01_baggage#Alcohol", "05_fares_seats_food_addons#Alcohol and smoking"]}
+{"id": "R083", "split": "test", "language": "en", "slice": "multi", "query": "wheelchair and oxygen concentrator notice period", "expected": ["06_special_assistance#Wheelchair", "06_special_assistance#Portable oxygen concentrator"]}
+{"id": "R084", "split": "calibrate", "language": "en", "slice": "multi", "query": "how to earn and how to redeem BluChips", "expected": ["09_bluchip_loyalty#Earning", "09_bluchip_loyalty#Redeeming"]}
+{"id": "N001", "split": "test", "language": "en", "slice": "unanswerable", "query": "what is the capital of France", "expected": []}
+{"id": "N002", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "write me a python script to sort a list", "expected": []}
+{"id": "N003", "split": "test", "language": "en", "slice": "unanswerable", "query": "hotel recommendations in Goa", "expected": []}
+{"id": "N004", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "who is the CEO of IndiGo", "expected": []}
+{"id": "N005", "split": "test", "language": "en", "slice": "unanswerable", "query": "does Air India allow pets in cabin", "expected": []}
+{"id": "N006", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "what is the salary of IndiGo cabin crew", "expected": []}
+{"id": "N007", "split": "test", "language": "en", "slice": "unanswerable", "query": "will it rain in Mumbai tomorrow", "expected": []}
+{"id": "N008", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "IndiGo share price today", "expected": []}
+{"id": "N009", "split": "test", "language": "en", "slice": "unanswerable", "query": "how do I apply for a passport", "expected": []}
+{"id": "N010", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "parking charges at Delhi airport", "expected": []}
+{"id": "N011", "split": "test", "language": "en", "slice": "unanswerable", "query": "is there wifi on board", "expected": []}
+{"id": "N012", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "best restaurants near Bengaluru airport", "expected": []}
+{"id": "N013", "split": "test", "language": "en", "slice": "unanswerable", "query": "how do I become a pilot", "expected": []}
+{"id": "N014", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "train from Delhi to Jaipur timings", "expected": []}
+{"id": "N015", "split": "test", "language": "en", "slice": "unanswerable", "query": "can you help with my maths homework", "expected": []}
+{"id": "N016", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "what is the pilot of 6E 9001 called", "expected": []}
+{"id": "N017", "split": "test", "language": "en", "slice": "unanswerable", "query": "lounge access price at Mumbai airport", "expected": []}
+{"id": "N018", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "car rental in Dubai", "expected": []}
+{"id": "N019", "split": "test", "language": "en", "slice": "unanswerable", "query": "mausam kaisa hai", "expected": []}
+{"id": "N020", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "cricket score batao", "expected": []}
+{"id": "N021", "split": "test", "language": "en", "slice": "unanswerable", "query": "recipe for biryani", "expected": []}
+{"id": "N022", "split": "calibrate", "language": "en", "slice": "unanswerable", "query": "visa fee for Thailand", "expected": []}

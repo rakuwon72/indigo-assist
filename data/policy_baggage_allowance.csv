@@ -1,0 +1,40 @@
+destination,iata,standard_kg,upfront_kg,stretch_kg,stretch_plus_kg,source_url
+Domestic India,,15,20,30,40,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Dubai,DXB,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Sharjah,SHJ,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Abu Dhabi,AUH,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Ras Al Khaimah,RKT,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Fujairah,FJR,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Muscat,MCT,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Kuwait,KWI,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Doha,DOH,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Baku,GYD,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Dammam,DMM,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Bangkok,BKK,20,25,30,35,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Phuket,HKT,20,25,30,35,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Krabi,KBV,20,25,30,35,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Denpasar Bali,DPS,20,25,30,35,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Kuala Lumpur,KUL,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Langkawi,LGK,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Penang,PEN,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Singapore,SIN,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Jakarta,CGK,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Ho Chi Minh,SGN,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Hanoi,HAN,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Kathmandu,KTM,20,25,30,35,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Colombo,CMB,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Jaffna,JAF,15,20,20,20,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Dhaka,DAC,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Male,MLE,20,25,30,35,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Amsterdam,AMS,30,40,46,46,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Manchester,MAN,30,40,46,46,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+London Heathrow,LHR,30,40,46,46,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Copenhagen,CPH,30,40,46,46,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Istanbul,IST,30,35,46,46,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Chengdu,CTU,30,35,46,46,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Nairobi,NBO,25,30,35,40,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Mauritius,MRU,20,25,30,35,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Seychelles,SEZ,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Reunion Island,RUN,20,25,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Xiamen,XMN,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html
+Shanghai,PVG,30,35,40,45,https://www.goindigo.in/travel-information/en/baggage-allowance.html

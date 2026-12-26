@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000099"><title>Indigo Assist</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"><link rel="stylesheet" href="/static/style.css?v=5">
+<style>
+html,body{height:100%;overflow:hidden}
+#stage{position:fixed;inset:0;width:100%;height:100%}
+#bar{position:fixed;z-index:3;inset:0 0 auto;display:flex;align-items:center;gap:10px;padding:14px max(20px,2.6vw);color:#fff}#bar strong{font-size:21px;font-weight:600;margin-right:auto}
+.home #bar button{background:#ffffff1f;border-color:#ffffff66;color:#fff}.home #bar button:hover{background:#ffffff33}.home #new,.home #map{display:none}
+#hero{position:relative;z-index:2;height:100%;width:min(600px,48vw);margin-left:max(20px,5vw);display:flex;flex-direction:column;justify-content:center;padding-top:40px;color:#fff}
+h1{font-size:clamp(34px,4.6vw,62px);font-weight:600;line-height:1.06;letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}#hero>p{font-size:18px;margin:0 0 28px;color:#eaf8ff;max-width:34em}
+#try{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}#try button{background:#00005c8c;border-color:#8fdcff80;color:#fff;font-weight:400;font-size:15px;padding:8px 16px}#try button:hover{background:#fff;color:var(--indigo)}
+.chat #hero{display:none}
+#panel{position:fixed;z-index:2;inset:0 0 0 42%;background:#f5faff;border-radius:32px 0 0 32px;display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .75s cubic-bezier(.2,.8,.2,1),visibility 0s .75s;box-shadow:-24px 0 70px #00003d59}
+.chat #panel{transform:none;visibility:visible;transition-delay:0s}
+main{flex:1;overflow-y:auto;padding:88px 28px 20px;mask:linear-gradient(transparent 56px,#000 92px)}#log{max-width:700px;margin:auto;display:flex;flex-direction:column;gap:16px}
+#map{position:fixed;z-index:1;left:max(20px,2.6vw);bottom:34px;color:#fff;width:36%}#where{font-size:clamp(24px,2.5vw,38px);font-weight:600;line-height:1.12;letter-spacing:-.02em}#far{font-size:16px;margin-top:4px}
+.m{animation:up .45s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.customer{align-self:flex-end;max-width:84%;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--indigo);color:#fff;padding:11px 18px;border-radius:22px 22px 5px 22px}
+.assistant{align-self:stretch;overflow-wrap:anywhere}.assistant p{margin:0 0 10px}.assistant>:last-child{margin-bottom:0}.assistant b{font-weight:600;color:var(--indigo)}
+ul{list-style:none;margin:0 0 10px;padding:0}li{padding:6px 0 6px 20px;position:relative}li::before{content:"";position:absolute;left:3px;top:15px;width:7px;height:7px;border-radius:9px;background:var(--sky)}
+sup{display:inline-block;min-width:17px;padding:0 4px;margin-left:3px;border-radius:9px;background:var(--mist);color:var(--indigo);font-size:11px;font-weight:600;line-height:17px;text-align:center;vertical-align:3px}
+#log .ticket{width:min(100%,500px)}.note{color:var(--warn);background:#fff8e5;border-radius:12px;padding:10px 16px;font-size:15px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-size:14px;color:var(--soft)}.src>span{padding:6px 2px}.src details{background:#fff;border:1px solid var(--line);border-radius:17px;max-width:100%}.src details[open]{flex-basis:100%}
+summary{cursor:pointer;padding:6px 14px;color:var(--indigo);font-weight:500;list-style:none}summary::-webkit-details-marker{display:none}.src p{margin:4px 16px 8px}.src pre{white-space:pre-wrap;font:inherit;margin:0;padding:0 16px 12px;max-height:230px;overflow:auto}.src a{display:inline-block;padding:0 16px 12px}
+.rate{gap:4px;margin:-6px 0 6px -12px}.rate button{border:0;background:none;color:var(--soft);font-size:14px;font-weight:400;padding:4px 12px;min-height:36px}.rate button:hover{background:var(--mist)}.rate button[aria-pressed=true]{background:var(--mist);color:var(--indigo);font-weight:500}
+.wait{display:flex;align-items:center;gap:14px;color:var(--soft);font-size:15px}.wait i{width:92px;height:26px;position:relative;overflow:hidden;background:radial-gradient(circle,#00aee5 1.6px,transparent 2px) 0 50%/9px 9px repeat-x}.wait svg{position:absolute;top:0;width:26px;height:26px;fill:var(--indigo);background:#f5faff;animation:go 1.7s linear infinite;rotate:90deg}@keyframes go{from{left:-28px}to{left:94px}}
+.done,.over{margin:0;padding:10px 20px;border-radius:99px;font-weight:600;background:#e4f7ea;color:var(--ok)}.done::before{content:"";display:inline-block;width:7px;height:13px;margin:0 12px 1px 3px;border:solid;border-width:0 3px 3px 0;rotate:45deg}.over{background:#eef2f7;color:var(--soft);font-weight:500}
+.code{display:block;width:100%;margin-top:16px;padding:10px 0 10px .4em;border:1px solid #9cd9ff;border-radius:14px;background:#f5faff;color:var(--indigo);font-size:28px;font-weight:600;letter-spacing:.4em;text-align:center;font-variant-numeric:tabular-nums}.code::placeholder{color:#a9b9cc}
+.seats>div:not(.row){display:flex;justify-content:space-between;align-items:center;gap:16px;padding:4px 0}.seats b{font-size:26px;font-weight:600;color:var(--indigo)}
+form{width:100%}#panel form{max-width:756px;margin:0 auto;padding:8px 28px 14px}.field{display:flex;align-items:flex-end;gap:8px;background:#fff;border-radius:30px;padding:7px;box-shadow:0 0 0 1px #9cd9ff,0 14px 40px -14px #00009966}.home .field{box-shadow:0 26px 70px -14px #000033cc}.field:focus-within{box-shadow:0 0 0 3px var(--sky),0 14px 40px -14px #00009966}
+#t:focus-visible{outline:0}textarea{flex:1;border:0;background:none;color:var(--ink);caret-color:var(--indigo);resize:none;padding:11px 8px 11px 18px;height:46px;overflow:hidden;max-height:140px;line-height:24px}textarea::placeholder{color:#5f6b86}#send{height:46px;padding:0 24px}
+#f p{margin:10px 4px 0;font-size:13px;color:var(--soft);text-align:center}.home #f p{color:#d1efff;text-align:left;margin-left:18px}
+@media(max-width:899px){#bar{padding:10px 16px}#bar strong{font-size:18px;white-space:nowrap}#bar button{font-size:13px;padding:6px 11px;white-space:nowrap}#hero{width:auto;margin:0 16px;justify-content:flex-end;padding-bottom:22px}#hero>p{font-size:16px;margin-bottom:20px}h1{margin-bottom:10px}#try{flex-wrap:nowrap;overflow-x:auto;margin:16px -16px 0;padding:0 16px;scrollbar-width:none}#try button{flex:none}
+#map{display:none}#panel{inset:64px 0 0;border-radius:26px 26px 0 0;transform:translateY(104%)}.chat #bar button{background:#ffffff1f;border-color:#ffffff66;color:#fff}main{padding:24px 16px 12px;mask:none}#panel form{padding:6px 12px 10px}.leg b{font-size:29px}}
+@media(min-width:900px) and (max-height:640px){#hero{justify-content:center;padding-top:60px}h1{font-size:38px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.wait svg{left:33px}}
+@media print{html,body{overflow:visible;background:#fff}body *{visibility:hidden}#panel{position:static;transform:none!important}main{mask:none;overflow:visible}.printing,.printing *{visibility:visible!important}.printing{position:fixed;top:0;left:0;print-color-adjust:exact}.printing button{display:none}}
+</style></head><body class="home sky">
+<canvas id="stage" aria-hidden="true"></canvas>
+<header id="bar"><strong>Indigo Assist</strong><button id="human" type="button">Talk to a person</button><button id="new" type="button">New chat</button></header>
+<div id="hero"><h1>Ask about your IndiGo trip</h1><p>Check a flight, book, change or cancel, get your boarding pass, track a refund or ask about baggage.</p><div id="ask"><form id="f"><div class="field"><textarea id="t" rows="1" aria-label="Message" placeholder="Ask in English, हिन्दी or Hinglish" maxlength="4000"></textarea><button class="main" id="send">Send</button></div><p>AI assistant.</p></form></div><div id="try"></div></div>
+<div id="map" aria-hidden="true"><div id="where"></div><div id="far"></div></div>
+<div id="panel"><main><div id="log" aria-live="polite"></div></main></div>
+<script src="/static/stage.js?v=9"></script>
+<script>
+const $=q=>document.querySelector(q),log=$('#log'),el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+let sid=localStorage.sid||(localStorage.sid=crypto.randomUUID()),busy=false
+const box=$('main'),near=()=>box.scrollHeight-box.scrollTop-box.clientHeight<140,down=()=>{box.scrollTop=1e9},post=(u,b)=>fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)})
+function button(text,main,fn){const b=el('button',main?'main':'',text);b.type='button';b.onclick=()=>fn(b);return b}
+const TOKEN=/\s*\[S(\d+)\]|6E \d{3,4}|INR \d[\d,]*(?:\.\d+)?(?<!,)/g
+function inline(node,text){let last=0;for(const m of text.matchAll(TOKEN)){node.append(text.slice(last,m.index),m[1]?el('sup','',m[1]):el('b','',m[0].replace(' ','\u00a0')));last=m.index+m[0].length}node.append(text.slice(last))}
+function put(node,text){node.replaceChildren();let ul=null;for(const line of text.split('\n')){if(!line.trim()){ul=null;continue}const li=/^\s*[-•]\s+(.*)/.exec(line);if(li){if(!ul)node.append(ul=el('ul'));const x=el('li');inline(x,li[1]);ul.append(x)}else{ul=null;const p=el('p');inline(p,line);node.append(p)}}}
+function add(e){const n=near();log.append(e);if(n)down();return e}
+function bubble(role,text){const e=el('div','m '+role);if(role==='customer')e.textContent=text;else put(e,text);place(text);return add(e)}
+function place(text){const l=findLeg(text);if(!l)return;Stage.leg(l);$('#where').textContent=`${AIR[l[0]][0]} to ${AIR[l[1]][0]}`;$('#far').textContent=km(...l).toLocaleString('en-IN')+' km in a straight line'}
+const SVG='<svg viewBox="-110 -110 220 220" aria-hidden="true"><path d="'+PLANE+'"/></svg>',KEY=/^(to pay|total to pay|you get back)/i
+function ticket(title,lines,legs){const c=el('section','ticket m'),h=el('header');h.append(el('h2','',title));for(const leg of legs||[]){const g=el('div','leg'),mid=el('i');mid.innerHTML=SVG;const end=k=>{const x=el('div');x.append(el('b','',k),el('span','',AIR[k][0]));return x};g.append(end(leg[0]),mid,end(leg[1]));h.append(g)}
+ const body=el('div','in'),dl=el('dl');for(const[k,v]of lines){const key=KEY.test(k)?'key':'';dl.append(el('dt',key,k),el('dd',key,v))}body.append(dl);c.append(h,body);c.body=body;return c}
+function card(d,live){const all=d.lines.filter(x=>/^Flight \d$/.test(x[0])).map(x=>findLeg(x[1])).filter(Boolean),l=all[0]||findLeg(d.lines.map(x=>x[1]).join(' | ')),c=ticket(d.title,d.lines,all.length?all:l&&[l]);if(l)place(l.join(' to '));if(d.note)c.body.append(el('p','soft',d.note))
+ if(live){const r=el('div','row ask'),go=a=>{r.remove();act(a,d.action_id)};r.append(button(d.kind==='cancel'?'Confirm cancellation':'Confirm',true,()=>go('confirm')),button('Not now',false,()=>go('decline')));c.body.append(r)}return add(c)}
+// One-time code. The box stays until the server accepts the code or closes the request; the check itself is on the server.
+function closeCode(ok){const c=log.querySelector('.otp');if(!c)return;c.classList.remove('otp');c.querySelector('.code').remove();c.querySelector('.row').replaceChildren(el('p',ok?'done':'over',ok?'Code accepted':'No longer open'))}
+function codeCard(d){log.querySelector('.otp')?.remove();log.querySelectorAll('.ask').forEach(x=>x.remove())
+ const c=ticket(d.title,[['Code sent to',d.to]]),i=el('input','code'),r=el('div','row');c.classList.add('otp');i.inputMode='numeric';i.autocomplete='one-time-code';i.maxLength=6;i.placeholder='000000'.replace(/0/g,'•');i.setAttribute('aria-label','6-digit code')
+ const go=()=>{if(i.value.length===6&&!busy){const code=i.value;i.value='';v.disabled=true;act('otp',d.action_id,code)}},v=button('Verify',true,go);v.disabled=true
+ i.oninput=()=>{i.value=i.value.replace(/\D/g,'');v.disabled=i.value.length!==6};i.onkeydown=e=>{if(e.key==='Enter')go()}
+ r.append(v,button('Send a new code',false,()=>act('resend',d.action_id)),button('Not now',false,()=>act('decline',d.action_id)));c.body.append(i,r);return add(c)}
+// The card asks the server what really happened, so it can only say "Payment done" once the payment is recorded.
+function payCard(d){const c=ticket(d.title,[['To pay',d.amount]]),r=el('div','row');c.body.append(r);add(c)
+ const open_=()=>r.replaceChildren(button('Open payment page',true,()=>open('/pay/'+d.token,'_blank')))
+ c.check=async()=>{let st='waiting';try{const q=await fetch('/api/pay/'+d.token);if(q.ok)st=(await q.json()).status}catch{}
+  if(st==='waiting'){if(!r.firstChild)open_();return}
+  r.replaceChildren(el('p',st==='paid'?'done':'over',st==='paid'?'Payment done':'No longer open. Nothing was charged.'));if(st==='paid')c.querySelector('dt').textContent='Paid'}
+ c.check()}
+const checkPays=()=>document.querySelectorAll('.ticket').forEach(c=>c.check&&c.check());addEventListener('focus',checkPays)
+function sources(list){const s=el('div','src');s.append(el('span','','Sources'));for(const x of list){const d=el('details'),sum=el('summary','',`${x.id}  ${x.title.split(' › ').pop()}`);d.append(sum,el('p','soft',`${x.title}. Read ${x.read}.`),el('pre','',x.text));if(/^https?:/.test(x.url)){const a=el('a','','Open the page');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';d.append(a)}s.append(d)}add(s)}
+function rating(turn){const r=el('div','rate row');for(const[t,v]of[['Helpful',1],['Not helpful',-1]]){const b=button(t,false,()=>{for(const x of r.children)x.setAttribute('aria-pressed',x===b);post('/api/rate',{session:sid,turn,score:v})});b.setAttribute('aria-pressed',false);r.append(b)}add(r)}
+async function pass(pnr){const r=await post('/api/boarding-pass',{session:sid,pnr});if(!r.ok)return;const v=await r.json(),f=v.flight,l=findLeg(f.route),dep=f.new_departure||f.departs,c=ticket('Boarding pass (demo, not valid for travel)',[['Flight',f.flight],['Departs',dep.date+' at '+dep.time],['Gate',f.gate||'See airport screens'],['PNR',v.pnr]],l&&[l])
+ c.classList.add('pass');const tear=el('div','tear'),seats=el('div','in seats');for(const p of v.passengers){const x=el('div');x.append(el('span','',p.name),el('b','',p.seat));seats.append(x)}
+ const act=el('div','row');act.append(button('Print',false,()=>{document.querySelectorAll('.pass').forEach(x=>x.classList.toggle('printing',x===c));print()}));seats.append(act);c.append(tear,seats);if(l)place(l.join(' to '));add(c)}
+async function run(url,body){if(busy)return;busy=true;$('#send').disabled=true
+ const old=[...log.querySelectorAll('.ticket')].pop();let b=null,text='',again=false,status=el('div','wait'),say=t=>{status.lastChild.textContent=t};status.append(el('i'),el('span','','Reading your message'));status.firstChild.innerHTML=SVG;log.append(status);down()
+ const show=t=>{status.remove();if(!b)b=bubble('assistant','');text=t;const n=near();put(b,t);place(t);if(n)down()}
+ try{const r=await post(url,body);if(!r.ok)throw 0;const rd=r.body.pipeThrough(new TextDecoderStream()).getReader();let buf=''
+  for(;;){const{value,done}=await rd.read();if(done)break;buf+=value;let i;while((i=buf.indexOf('\n\n'))>=0){const[ev,d]=JSON.parse(buf.slice(6,i));buf=buf.slice(i+2)
+   if(ev==='delta')show(text+d);else if(ev==='reset'){if(b){b.remove();b=null}text='';log.append(status)}else if(ev==='status'){say(d);if(!b)log.append(status)}
+   else if(ev==='card'){closeCode(false);card(d,true)}else if(ev==='otp')codeCard(d);else if(ev==='otp_state'){if(d!=='retry')closeCode(d==='ok');else again=true}else if(ev==='citations')sources(d)
+   else if(ev==='pay'){payCard(d);checkPays()}
+   else if(ev==='boarding_pass')await pass(d)
+   else if(ev==='offer_human'){const r=el('div','row');r.append(button('Talk to a person',false,()=>act('human')));log.append(r)}
+   else if(ev==='notice'||ev==='error')log.append(el('div','note',d))
+   else if(ev==='done'){if(d.mode==='human')back();else if(url==='/api/chat'&&text)rating(d.turn)}}}
+ }catch{log.append(el('div','note','The connection dropped. Nothing is confirmed unless you see a reference.'))}
+ const box6=log.querySelector('.otp');if(again&&box6)log.append(box6);status.remove();busy=false;$('#send').disabled=false;down();const tk=[...log.querySelectorAll('.ticket')].pop();if(tk&&tk!==old)box.scrollTop=tk.offsetTop-box.offsetTop-(innerWidth<900?16:84);(log.querySelector('.code')||$('#t')).focus({preventScroll:true})}
+function back(){const r=el('div','row');r.append(button('Back to assistant',false,()=>{r.remove();act('back')}));log.append(r)}
+const act=(action,action_id='',code='')=>{if(action==='decline')closeCode(false);return run('/api/act',{session:sid,action,action_id,code})}
+function home(on){document.body.className='sky '+(on?'home':'chat');$(on?'#ask':'#panel').append($('#f'));if(on){Stage.home();$('#where').textContent='Route network';$('#far').textContent=Object.keys(AIR).length+' airports'}else Stage.chat()}
+for(const q of['Is 6E 9002 on time today?','Delhi to Goa on 28 December','Can I carry a power bank?','Mera refund kab aayega?','मेरी फ़्लाइट बदलनी है'])$('#try').append(button(q,false,()=>send(q)))
+function send(q){if(busy||!q.trim())return;home(false);bubble('customer',q);down();run('/api/chat',{session:sid,text:q})}
+async function load(){log.replaceChildren();const h=await(await post('/api/history',{session:sid,pnr:''})).json();home(!h.messages.length&&h.mode!=='human');for(const m of h.messages){if(m.text)bubble(m.role,m.text);if(m.extra.card)card(m.extra.card,m.extra.card.action_id===h.pending);if(m.extra.otp&&m.extra.otp.action_id===h.otp)codeCard(m.extra.otp);if(m.extra.pay)payCard(m.extra.pay);if(m.extra.boarding_pass)await pass(m.extra.boarding_pass);if(m.extra.citations)sources(m.extra.citations)}if(h.mode==='human')back();down()}
+$('#f').onsubmit=e=>{e.preventDefault();const t=$('#t');if(!busy){const q=t.value;t.value='';grow();send(q)}}
+const grow=()=>{const t=$('#t');t.style.height='auto';t.style.height=Math.min(140,t.scrollHeight)+'px';t.style.overflowY=t.scrollHeight>140?'auto':'hidden'};$('#t').oninput=grow;if(innerWidth<520)$('#t').placeholder='Type your question'
+$('#t').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('#f').requestSubmit()}}
+$('#human').onclick=()=>{if(!busy){home(false);act('human')}};$('#new').onclick=()=>{if(!busy){sid=localStorage.sid=crypto.randomUUID();load()}}
+new BroadcastChannel('pay').onmessage=async e=>{await load();if(e.data==='paid')Stage.takeoff()};load()
+</script></body></html>

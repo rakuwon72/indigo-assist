@@ -1,0 +1,256 @@
+text,intent,category,language
+How much check-in baggage is allowed on domestic flights?,baggage_allowance,baggage,english
+domestic luggage limit,baggage_allowance,baggage,english
+domestic flight me kitna saman le ja sakte hain,baggage_allowance,baggage,hinglish
+How much cabin baggage can I carry?,baggage_allowance,baggage,english
+hand bag weight limit,baggage_allowance,baggage,english
+cabin bag kitne kg ka allowed hai,baggage_allowance,baggage,hinglish
+What is the baggage allowance to Dubai?,baggage_allowance,baggage,english
+Dubai flight luggage,baggage_allowance,baggage,english
+Dubai jaane ke liye kitna baggage milega,baggage_allowance,baggage,hinglish
+What is the baggage allowance to Bangkok?,baggage_allowance,baggage,english
+Thailand luggage limit,baggage_allowance,baggage,english
+Bangkok ke liye kitne kilo allowed hai,baggage_allowance,baggage,hinglish
+What does excess baggage cost at the airport?,excess_baggage,baggage,english
+extra luggage charge per kg,excess_baggage,baggage,english
+extra saman ka charge kitna hai,excess_baggage,baggage,hinglish
+How do I buy extra baggage in advance?,excess_baggage,baggage,english
+prebook additional luggage,excess_baggage,baggage,english
+extra baggage pehle se kaise book kare,excess_baggage,baggage,hinglish
+Can I carry a power bank?,restricted_items,baggage,english
+is powerbank allowed in check-in bag,restricted_items,baggage,english
+power bank le ja sakte hain kya,restricted_items,baggage,hinglish
+Can I carry alcohol in my check-in bag?,restricted_items,baggage,english
+liquor allowed in luggage,restricted_items,baggage,english
+daru check-in bag me allowed hai,restricted_items,baggage,hinglish
+Can I take a drone on the flight?,restricted_items,baggage,english
+drone allowed,restricted_items,baggage,english
+drone le ja sakte hain,restricted_items,baggage,hinglish
+Can I carry a vape or e-cigarette?,restricted_items,baggage,english
+vape allowed,restricted_items,baggage,english
+e-cigarette le ja sakta hu kya,restricted_items,baggage,hinglish
+Can I carry scissors in my hand bag?,restricted_items,baggage,english
+knife in cabin bag,restricted_items,baggage,english
+kainchi hand bag me chalegi,restricted_items,baggage,hinglish
+How much is the fee for sports equipment?,special_baggage,baggage,english
+bicycle or golf bag charge,special_baggage,baggage,english
+cricket kit ka charge,special_baggage,baggage,hinglish
+Can I bring my guitar on board?,special_baggage,baggage,english
+musical instrument policy,special_baggage,baggage,english
+guitar cabin me le ja sakte hain,special_baggage,baggage,hinglish
+My bag did not arrive. What should I do?,lost_baggage,baggage,english
+lost luggage,lost_baggage,baggage,english
+mera bag nahi aaya,lost_baggage,baggage,hinglish
+My bag is damaged. What should I do?,lost_baggage,baggage,english
+suitcase broken after flight,lost_baggage,baggage,english
+bag toot gaya,lost_baggage,baggage,hinglish
+When does web check-in open?,web_checkin,checkin,english
+online check-in time,web_checkin,checkin,english
+web check-in kab shuru hota hai,web_checkin,checkin,hinglish
+Is web check-in free?,web_checkin,checkin,english
+web check-in charges,web_checkin,checkin,english
+web check-in ka paisa lagta hai kya,web_checkin,checkin,hinglish
+Why can't I check in online?,web_checkin,checkin,english
+web check-in not working,web_checkin,checkin,english
+online check-in nahi ho raha,web_checkin,checkin,hinglish
+When does the check-in counter close?,airport_timing,checkin,english
+last time for bag drop,airport_timing,checkin,english
+counter kab band hota hai,airport_timing,checkin,hinglish
+When does the boarding gate close?,airport_timing,checkin,english
+boarding gate closing time,airport_timing,checkin,english
+gate kab band hota hai,airport_timing,checkin,hinglish
+How early should I reach the airport?,airport_timing,checkin,english
+reporting time,airport_timing,checkin,english
+airport kitni der pehle pahuchna hai,airport_timing,checkin,hinglish
+How do I cancel my booking?,cancel_booking,cancellation_refund,english
+cancel ticket,cancel_booking,cancellation_refund,english
+ticket cancel kaise kare,cancel_booking,cancellation_refund,hinglish
+What is the domestic cancellation charge on a Saver fare?,cancellation_fee,cancellation_refund,english
+cancel fee domestic,cancellation_fee,cancellation_refund,english
+domestic ticket cancel karne ka charge,cancellation_fee,cancellation_refund,hinglish
+How much does it cost to change a domestic flight?,change_fee,cancellation_refund,english
+reschedule charge,change_fee,cancellation_refund,english
+flight date change ka charge,change_fee,cancellation_refund,hinglish
+What is the cancellation fee for a Saver ticket to Dubai?,cancellation_fee,cancellation_refund,english
+cancel Dubai flight charge,cancellation_fee,cancellation_refund,english
+Dubai ticket cancel charge,cancellation_fee,cancellation_refund,hinglish
+Can I cancel for free after booking?,free_cancellation,cancellation_refund,english
+48 hour free cancellation,free_cancellation,cancellation_refund,english
+booking ke baad free cancel ho sakta hai,free_cancellation,cancellation_refund,hinglish
+How long does a refund take?,refund_status,cancellation_refund,english
+when will I get my money back,refund_status,cancellation_refund,english
+refund kab aayega,refund_status,cancellation_refund,hinglish
+I booked through a travel agent. Who refunds me?,refund_status,cancellation_refund,english
+MakeMyTrip refund,refund_status,cancellation_refund,english
+agent se booking ki thi refund kaun dega,refund_status,cancellation_refund,hinglish
+I missed my flight. Can I get a refund?,no_show,cancellation_refund,english
+no show refund,no_show,cancellation_refund,english
+flight miss ho gayi refund milega,no_show,cancellation_refund,hinglish
+Can I change the name on my ticket?,name_change,cancellation_refund,english
+transfer ticket to another person,name_change,cancellation_refund,english
+ticket par naam change ho sakta hai,name_change,cancellation_refund,hinglish
+Can I change my destination?,change_booking,cancellation_refund,english
+change route,change_booking,cancellation_refund,english
+destination change kar sakte hain,change_booking,cancellation_refund,hinglish
+What is the Zero Cancellation plan?,insurance,cancellation_refund,english
+cancellation insurance,insurance,cancellation_refund,english
+zero cancellation kya hai,insurance,cancellation_refund,hinglish
+IndiGo cancelled my flight. What are my options?,plan_b,disruption,english
+flight cancelled by airline,plan_b,disruption,english
+indigo ne flight cancel kar di,plan_b,disruption,hinglish
+When am I eligible for Plan B?,plan_b,disruption,english
+plan b eligibility,plan_b,disruption,english
+plan b kab milta hai,plan_b,disruption,hinglish
+My flight is delayed. Will I get food?,delay_rights,disruption,english
+meals during delay,delay_rights,disruption,english
+flight late hai khana milega,delay_rights,disruption,hinglish
+Will I get a hotel if my flight is delayed overnight?,delay_rights,disruption,english
+hotel for delay,delay_rights,disruption,english
+raat bhar delay me hotel milega,delay_rights,disruption,hinglish
+How much compensation is paid for a cancelled flight?,compensation,disruption,english
+cancellation compensation,compensation,disruption,english
+flight cancel hone par kitna paisa milega,compensation,disruption,hinglish
+What if I am denied boarding because of overbooking?,compensation,disruption,english
+bumped from flight,compensation,disruption,english
+overbooking me boarding nahi di,compensation,disruption,hinglish
+Do I get compensation if the weather delays my flight?,compensation,disruption,english
+fog delay compensation,compensation,disruption,english
+kohre ki wajah se late hui to paisa milega,compensation,disruption,hinglish
+What is the difference between Saver and Flexi Plus?,fare_types,fares_addons,english
+fare types,fare_types,fares_addons,english
+saver aur flexi me kya fark hai,fare_types,fares_addons,hinglish
+What do I get with IndiGo Stretch?,fare_types,fares_addons,english
+business class indigo,fare_types,fares_addons,english
+stretch me kya milta hai,fare_types,fares_addons,hinglish
+Is there a student discount?,special_fares,fares_addons,english
+student fare,special_fares,fares_addons,english
+student ko discount milta hai,special_fares,fares_addons,hinglish
+Is there a senior citizen discount?,special_fares,fares_addons,english
+discount for 60 plus,special_fares,fares_addons,english
+senior citizen discount milega,special_fares,fares_addons,hinglish
+Is there an armed forces discount?,special_fares,fares_addons,english
+defence fare,special_fares,fares_addons,english
+fauji discount hai kya,special_fares,fares_addons,hinglish
+How much does seat selection cost?,seat_selection,fares_addons,english
+seat charges,seat_selection,fares_addons,english
+seat choose karne ka charge,seat_selection,fares_addons,hinglish
+Is food free on IndiGo?,meals,fares_addons,english
+meal included,meals,fares_addons,english
+flight me khana free hai kya,meals,fares_addons,hinglish
+Until when can I prebook a meal?,meals,fares_addons,english
+add food to booking,meals,fares_addons,english
+khana kab tak book kar sakte hain,meals,fares_addons,hinglish
+Is alcohol served on board?,meals,fares_addons,english
+can I buy beer on flight,meals,fares_addons,english
+flight me sharab milti hai,meals,fares_addons,hinglish
+What is Fast Forward?,fast_forward,fares_addons,english
+priority check-in,fast_forward,fares_addons,english
+fast forward kya hai,fast_forward,fares_addons,hinglish
+How do I get a travel certificate for LTC?,travel_certificate,fares_addons,english
+proof of travel,travel_certificate,fares_addons,english
+LTC ke liye travel certificate,travel_certificate,fares_addons,hinglish
+How do I request a wheelchair?,wheelchair,special_assistance,english
+wheelchair assistance,wheelchair,special_assistance,english
+wheelchair kaise book kare,wheelchair,special_assistance,hinglish
+Can my 8-year-old fly alone?,unaccompanied_minor,special_assistance,english
+child travelling alone,unaccompanied_minor,special_assistance,english
+baccha akela travel kar sakta hai,unaccompanied_minor,special_assistance,hinglish
+Can my 4-year-old travel alone?,unaccompanied_minor,special_assistance,english
+toddler alone,unaccompanied_minor,special_assistance,english
+4 saal ka baccha akela ja sakta hai,unaccompanied_minor,special_assistance,hinglish
+How much is an infant ticket?,infant,special_assistance,english
+baby ticket price,infant,special_assistance,english
+chhote bacche ka ticket kitne ka hai,infant,special_assistance,hinglish
+Can I fly while pregnant?,pregnancy,special_assistance,english
+pregnancy travel rules,pregnancy,special_assistance,english
+pregnant hu flight le sakti hu,pregnancy,special_assistance,hinglish
+I recently had surgery. Can I fly?,medical,special_assistance,english
+fly after operation,medical,special_assistance,english
+operation ke baad flight le sakte hain,medical,special_assistance,hinglish
+Can I use my oxygen concentrator on board?,medical,special_assistance,english
+POC allowed,medical,special_assistance,english
+oxygen machine le ja sakte hain,medical,special_assistance,hinglish
+Can I bring my dog on the flight?,pets,special_assistance,english
+pet policy,pets,special_assistance,english
+kutta le ja sakte hain,pets,special_assistance,hinglish
+Money was deducted but I have no ticket.,payment_failed,booking_payment,english
+payment failed,payment_failed,booking_payment,english
+paise kat gaye ticket nahi aaya,payment_failed,booking_payment,hinglish
+What is the convenience fee?,convenience_fee,booking_payment,english
+extra charge on payment,convenience_fee,booking_payment,english
+convenience fee kya hai,convenience_fee,booking_payment,hinglish
+How do I book for a large group?,group_booking,booking_payment,english
+group tickets,group_booking,booking_payment,english
+20 logo ki booking karni hai,group_booking,booking_payment,hinglish
+I have no surname. What do I enter?,booking_help,booking_payment,english
+single name on ID,booking_help,booking_payment,english
+surname nahi hai kya likhu,booking_help,booking_payment,hinglish
+Which ID do I need for a domestic flight?,id_proof,documents,english
+ID proof,id_proof,documents,english
+domestic flight ke liye kaunsa ID chahiye,id_proof,documents,hinglish
+Can I travel to Nepal with Aadhaar?,id_proof,documents,english
+Nepal ID,id_proof,documents,english
+Nepal Aadhaar se ja sakte hain,id_proof,documents,hinglish
+Is DigiLocker accepted?,id_proof,documents,english
+digital Aadhaar,id_proof,documents,english
+DigiLocker chalega kya,id_proof,documents,hinglish
+How do I earn BluChips?,loyalty_earn,loyalty,english
+loyalty points,loyalty_earn,loyalty,english
+BluChip kaise milte hain,loyalty_earn,loyalty,hinglish
+How do I reach Blu 1?,loyalty_tier,loyalty,english
+tier upgrade,loyalty_tier,loyalty,english
+Blu 1 kaise bane,loyalty_tier,loyalty,hinglish
+Do BluChips expire?,loyalty_expiry,loyalty,english
+points validity,loyalty_expiry,loyalty,english
+BluChip expire hote hain,loyalty_expiry,loyalty,hinglish
+Can I use BluChips for baggage or seats?,loyalty_redeem,loyalty,english
+redeem points for add-ons,loyalty_redeem,loyalty,english
+BluChip se seat le sakte hain,loyalty_redeem,loyalty,hinglish
+What is the customer care number?,contact_support,contact,english
+phone number,contact_support,contact,english
+customer care ka number,contact_support,contact,hinglish
+What is the status of 6E 9001?,flight_status,transactional,english
+Is my flight on time?,flight_status,transactional,english
+has 6E 9004 landed,flight_status,transactional,english
+meri flight time par hai kya,flight_status,transactional,hinglish
+6E 9010 ka status batao,flight_status,transactional,hinglish
+Flights from Delhi to Mumbai tomorrow,flight_search,transactional,english
+cheapest flight to Goa on 2 January,flight_search,transactional,english
+show evening flights Bengaluru to Delhi,flight_search,transactional,english
+kal Mumbai ki flight hai kya,flight_search,transactional,hinglish
+Hyderabad se Chennai flight dikhao,flight_search,transactional,hinglish
+Show my booking,booking_lookup,transactional,english
+My PNR is XAB23C,booking_lookup,transactional,english
+what is my seat number,booking_lookup,transactional,english
+meri booking dikhao,booking_lookup,transactional,hinglish
+PNR status check karna hai,booking_lookup,transactional,hinglish
+Where is my refund for PNR XAB23C?,refund_lookup,transactional,english
+refund not received yet,refund_lookup,transactional,english
+how much refund will I get if I cancel,refund_lookup,transactional,english
+mera refund kaha hai,refund_lookup,transactional,hinglish
+refund status batao,refund_lookup,transactional,hinglish
+Status of my baggage claim B0003,baggage_claim_lookup,transactional,english
+have you found my suitcase,baggage_claim_lookup,transactional,english
+track my delayed bag,baggage_claim_lookup,transactional,english
+mera bag mila kya,baggage_claim_lookup,transactional,hinglish
+baggage claim ka status,baggage_claim_lookup,transactional,hinglish
+I want to talk to a person,human_agent,conversation,english
+connect me to an agent,human_agent,conversation,english
+"this bot is useless, get me a human",human_agent,conversation,english
+kisi insaan se baat karao,human_agent,conversation,hinglish
+agent se connect karo,human_agent,conversation,hinglish
+Hi,greeting,conversation,english
+Hello there,greeting,conversation,english
+good morning,greeting,conversation,english
+namaste,greeting,conversation,hinglish
+hello ji,greeting,conversation,hinglish
+Thanks,thanks_bye,conversation,english
+"that is all, bye",thanks_bye,conversation,english
+thank you so much,thanks_bye,conversation,english
+dhanyavaad,thanks_bye,conversation,hinglish
+theek hai bye,thanks_bye,conversation,hinglish
+Who will win the election?,out_of_scope,conversation,english
+write my homework,out_of_scope,conversation,english
+book me an Air India flight,out_of_scope,conversation,english
+mujhe ek joke sunao,out_of_scope,conversation,hinglish
+aaj cricket match kaun jeeta,out_of_scope,conversation,hinglish

@@ -1,0 +1,98 @@
+sector,prepaid_3kg,prepaid_5kg,prepaid_10kg,prepaid_15kg,prepaid_20kg,currency,source_url
+Domestic India,2250,3750,7500,11250,15000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Colombo,3600,6000,12000,18000,24000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Dhaka,3400,5700,11300,17000,22700,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Jaffna,2900,4900,9700,14600,19400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Kathmandu,3200,5400,10800,16200,21600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Male,4500,7500,15000,22500,30000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Colombo to India,3400,5600,11200,16800,22400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Dhaka to India,3700,6200,12400,18600,24800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Jaffna to India,3400,5700,11300,17000,22700,INR,https://www.goindigo.in/information/fees-and-charges.html
+Kathmandu to India,2600,4300,8600,13000,17300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Male to India,6800,11400,22800,34200,45600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Bangkok,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Jakarta,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Bali,4600,7600,15200,22800,30400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Hanoi,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Phuket,4600,7600,15200,22800,30400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Krabi,5000,8300,16500,24800,33000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Kuala Lumpur,3500,5900,11900,17800,23800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Langkawi,5000,8300,16500,24800,33000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Penang,4100,7000,13900,20800,27700,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Siem Reap,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Ho Chi Minh City,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Singapore,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Bangkok to India,4800,7900,15800,23800,31700,INR,https://www.goindigo.in/information/fees-and-charges.html
+Jakarta to India,2900,4800,9500,14300,19000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Bali to India,3300,5500,11100,16600,22200,INR,https://www.goindigo.in/information/fees-and-charges.html
+Hanoi to India,5100,8600,17200,25700,34300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Phuket to India,5100,8600,17200,25700,34300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Krabi to India,5900,9900,19700,29600,39500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Kuala Lumpur to India,5100,8600,17200,25700,34300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Langkawi to India,5900,9900,19700,29600,39500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Penang to India,5100,8600,17200,25700,34300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Siem Reap to India,4100,6800,13700,20500,27300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ho Chi Minh City to India,3600,5900,11900,17800,23800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Singapore to India,4100,6900,13700,20600,27500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Abu Dhabi,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Bahrain,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Dammam,4600,7600,15200,22800,30400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Doha,5000,8300,16500,24800,33000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Dubai,3500,5900,11900,17800,23800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Fujairah,5000,8300,16500,24800,33000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Jeddah,5000,8300,16500,24800,33000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Kuwait,4600,7600,15200,22800,30400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Muscat,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Madinah,4100,7000,13900,20800,27700,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Ras Al-Khaimah,5000,8300,16500,24800,33000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Riyadh,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Sharjah,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Abu Dhabi to India,4600,7700,15400,23200,30900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Bahrain to India,4100,6900,13700,20600,27500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Dammam to India,5100,8600,17200,25700,34300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Doha to India,5400,9000,18000,27000,36000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Dubai to India,4100,6900,13700,20600,27500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Fujairah to India,4600,7700,15400,23200,30900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Jeddah to India,4600,7700,15400,23200,30900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Kuwait to India,4100,6900,13700,20600,27500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Muscat to India,4600,7700,15400,23200,30900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Madinah to India,4600,7700,15400,23200,30900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ras Al-Khaimah to India,4600,7700,15400,23200,30900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Riyadh to India,4100,6900,13700,20600,27500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Sharjah to India,4100,6900,13700,20600,27500,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Almaty,6600,11000,22000,33000,44000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Baku,6700,11100,22200,33300,44400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Tashkent,6000,10000,20000,30000,40000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Tbilisi,6700,11100,22200,33300,44400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Almaty to India,7900,13200,26400,39600,52800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Baku to India,8600,14400,28800,43200,57600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Tashkent to India,8600,14400,28800,43200,57600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Tbilisi to India,8600,14400,28800,43200,57600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Mauritius,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Nairobi,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Dar es Salaam,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Reunion Islands,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Seychelles,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Mauritius to India,3900,6500,13000,19400,25900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Nairobi to India,4200,7000,14000,21100,28100,INR,https://www.goindigo.in/information/fees-and-charges.html
+Dar es Salaam to India,4200,7000,14000,21100,28100,INR,https://www.goindigo.in/information/fees-and-charges.html
+Reunion Islands to India,3900,6500,13000,19400,25900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Seychelles to India,4200,7000,14000,21100,28100,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Guangzhou,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Shanghai,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Hong Kong,4000,6600,13200,19800,26400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Guangzhou to India,5100,8600,17200,25700,34300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Shanghai to India,5100,8600,17200,25700,34300,INR,https://www.goindigo.in/information/fees-and-charges.html
+Hong Kong to India,4600,7700,15400,23200,30900,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Amsterdam,7900,13200,26400,39600,52800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Athens,7900,13200,26400,39600,52800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Copenhagen,7900,13200,26400,39600,52800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Istanbul,9900,16500,33000,49500,66000,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to London Heathrow,7900,13200,26400,39600,52800,INR,https://www.goindigo.in/information/fees-and-charges.html
+Ex-India to Manchester,8300,13900,27700,41600,55400,INR,https://www.goindigo.in/information/fees-and-charges.html
+Amsterdam to India,10300,17200,34300,51500,68600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Athens to India,10300,17200,34300,51500,68600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Copenhagen to India,10300,17200,34300,51500,68600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Istanbul to India,10900,18200,36400,54600,72900,INR,https://www.goindigo.in/information/fees-and-charges.html
+London Heathrow to India,10300,17200,34300,51500,68600,INR,https://www.goindigo.in/information/fees-and-charges.html
+Manchester to India,10300,17200,34300,51500,68600,INR,https://www.goindigo.in/information/fees-and-charges.html

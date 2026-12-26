@@ -1,0 +1,16 @@
+service,domestic_inr,international_inr,notes,source_url
+"Excess baggage at airport, per kg",800,varies by sector,,https://www.goindigo.in/information/fees-and-charges.html
+Special baggage fee (airport),2500,4000,,https://www.goindigo.in/information/fees-and-charges.html
+Sports equipment (prebook),2000,3500,,https://www.goindigo.in/information/fees-and-charges.html
+Lite fare 15 kg check-in bag,2000,3500,,https://www.goindigo.in/information/fees-and-charges.html
+Fast Forward (airport),650,850,"INR 1,000 for Europe",https://www.goindigo.in/information/fees-and-charges.html
+Infant (airport),3000,6000-14400,Varies by route; prebooking is cheaper,https://www.goindigo.in/information/fees-and-charges.html
+Unaccompanied minor,5999,12999,,https://www.goindigo.in/information/fees-and-charges.html
+Travel certificate,300,300,INR 100 more through the call centre,https://www.goindigo.in/information/fees-and-charges.html
+"Convenience fee, up to",499,999,"Non-refundable, per person per segment",https://www.goindigo.in/information/fees-and-charges.html
+"Booking fee, call centre or airport",350,550,,https://www.goindigo.in/information/fees-and-charges.html
+6E Prime,999-1499,1499-2399,,https://www.goindigo.in/information/fees-and-charges.html
+6E Seat & Eat,799-1199,1199-1999,,https://www.goindigo.in/information/fees-and-charges.html
+Standard seat,200-1700,200-2000,,https://www.goindigo.in/information/fees-and-charges.html
+Extra legroom seat,1000-2000,1000-5000,,https://www.goindigo.in/information/fees-and-charges.html
+Self-offloading,8000,10000,,https://www.goindigo.in/information/fees-and-charges.html

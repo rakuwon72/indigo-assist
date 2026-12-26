@@ -1,0 +1,2176 @@
+[
+ {
+  "id": "FAQ002",
+  "type": "faq baggage",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How much cabin baggage can I carry?",
+   "Assistant: Economy passengers can carry one bag up to 7 kg, maximum 55 x 35 x 25 cm (115 cm total), plus one personal item (purse or small laptop bag) up to 3 kg. [S1] Stretch and Stretch+ fares allow one bag up to 12 kg. [S1]\n\nIf overhead space runs out, the bag may be taken at the aircraft side and returned on the arrival belt. [S1] Cabin liquids must fit in one clear resealable 1-litre bag. [S4]"
+  ],
+  "ms": [
+   3126
+  ],
+  "first": [
+   2516
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How much cabin baggage can I carry?": [
+        "How much cabin baggage can I carry?"
+       ]
+      },
+      "relevant": {
+       "How much cabin baggage can I carry?": [
+        "01_baggage#Cabin (hand) baggage",
+        "01_baggage#Prohibited items",
+        "01_baggage#Power banks and lithium batteries",
+        "01_baggage#Special baggage and sports equipment"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1261
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ005",
+  "type": "faq baggage",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: What does excess baggage cost at the airport?",
+   "Assistant: Domestic excess baggage at the airport costs INR 800 per kg [S1]. An additional piece starts at INR 1,000 [S1]. Prepaid excess baggage is cheaper: INR 2,250 for 3 kg, INR 3,750 for 5 kg, INR 7,500 for 10 kg, INR 11,250 for 15 kg, and INR 15,000 for 20 kg [S1]. Prepaid baggage can be bought up to 1 hour before a domestic departure and 2 hours before an international one, with a maximum of 2 additional pieces prebooked [S1].\n\nAnother IndiGo page shows a different figure for the domestic prepaid 5 kg excess baggage (INR 2,525), so please confirm on goindigo.in before you pay.\n\nI have not given an international airport figure because my sources do not cover it. If you tell me your route or city, I can look up the exact fees for you."
+  ],
+  "ms": [
+   3532
+  ],
+  "first": [
+   2483
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "What does excess baggage cost at the airport?": [
+        "What does excess baggage cost at the airport?"
+       ]
+      },
+      "relevant": {
+       "What does excess baggage cost at the airport?": [
+        "01_baggage#Excess baggage on domestic flights",
+        "01_baggage#Special baggage and sports equipment"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1356
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ007",
+  "type": "faq baggage",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I carry a power bank?",
+   "Assistant: Yes, you can carry a power bank, but only in your cabin baggage. It must never go in checked baggage [S1].\n\n- Keep it within reach, not in the overhead bin, and do not use or recharge it during the flight [S1].\n- You can carry up to 2 spare batteries or power banks of 100 Wh or less per person [S1].\n- Power banks above 100 Wh and up to 160 Wh need airline approval at check-in, and this applies to portable medical devices [S1].\n- The MOBIKINS MK-PB-04 power bank is banned entirely [S1].\n\nDo you want to know anything else about carrying batteries or devices on your flight?"
+  ],
+  "ms": [
+   3146
+  ],
+  "first": [
+   2417
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I carry a power bank?": [
+        "Can I carry a power bank?"
+       ]
+      },
+      "relevant": {
+       "Can I carry a power bank?": [
+        "01_baggage#Power banks and lithium batteries",
+        "01_baggage#Drones",
+        "06_special_assistance#Portable oxygen concentrator"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1587
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ008",
+  "type": "faq baggage",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I carry alcohol in my check-in bag?",
+   "Assistant: Yes, you can carry alcohol in checked baggage, within limits. Up to 5 litres is allowed in checked baggage, in retail packaging, with alcohol content no higher than 70% [S1]. The 5-litre limit does not apply to alcohol at 24% or below [S1]. State and national rules also apply [S1].\n\nAlcohol is not allowed on domestic flights [S2]. It is sold on international flights, but duty-free liquor may not be drunk on board [S2]. Smoking and e-cigarettes are banned [S2].\n\nIf you want to check a specific route or the rules for your destination, I can help with that, or you can call 0124-6173838 or ask for a human agent."
+  ],
+  "ms": [
+   3988
+  ],
+  "first": [
+   3272
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I carry alcohol in my check-in bag?": [
+        "Can I carry alcohol in my check-in bag?"
+       ]
+      },
+      "relevant": {
+       "Can I carry alcohol in my check-in bag?": [
+        "01_baggage#Alcohol",
+        "05_fares_seats_food_addons#Alcohol and smoking"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1260
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ010",
+  "type": "faq baggage",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I carry a vape or e-cigarette?",
+   "Assistant: No. E-cigarettes and vapes are banned. Smoking and e-cigarettes are banned on IndiGo flights [S2], and e-cigarettes are not allowed in any bag, checked or cabin [S1]."
+  ],
+  "ms": [
+   2160
+  ],
+  "first": [
+   2011
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I carry a vape or e-cigarette?": [
+        "Can I carry a vape or e-cigarette?"
+       ]
+      },
+      "relevant": {
+       "Can I carry a vape or e-cigarette?": [
+        "01_baggage#Prohibited items",
+        "01_baggage#Power banks and lithium batteries",
+        "05_fares_seats_food_addons#Alcohol and smoking"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1334
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ011",
+  "type": "faq baggage",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I carry scissors in my hand bag?",
+   "Assistant: No, scissors are not allowed in the cabin. IndiGo's prohibited items list says knives, scissors, sharp tools and replica weapons are not allowed in the cabin [S1]. You can pack them in your checked bag instead, as long as they are not in the list of items banned from all bags."
+  ],
+  "ms": [
+   2189
+  ],
+  "first": [
+   1798
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I carry scissors in my hand bag?": [
+        "Can I carry scissors in my hand bag?"
+       ]
+      },
+      "relevant": {
+       "Can I carry scissors in my hand bag?": [
+        "01_baggage#Prohibited items"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1013
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ012",
+  "type": "faq baggage",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How much is the fee for sports equipment?",
+   "Assistant: The fee depends on whether the flight is domestic or international, and whether the equipment is prebooked. [S1] sets the fees as follows:\n\n- Airport fee: INR 2,500 domestic, INR 4,000 international.\n- Prebooked sports equipment: INR 2,000 domestic, INR 3,500 international.\n- Excess weight is charged on top of these fees.\n\n[S1] lists sports gear, golf bags, bicycles and surfboards as special baggage. Note: another IndiGo page shows different figures (INR 1,200 and INR 2,000 domestic; INR 2,500 and INR 3,500 international), so please confirm on goindigo.in before you travel.\n\nIs this for a domestic or international flight, and which sports equipment do you plan to carry?"
+  ],
+  "ms": [
+   2550
+  ],
+  "first": [
+   1985
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How much is the fee for sports equipment?": [
+        "How much is the fee for sports equipment?"
+       ]
+      },
+      "relevant": {
+       "How much is the fee for sports equipment?": [
+        "01_baggage#Special baggage and sports equipment",
+        "01_baggage#Excess baggage on domestic flights"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 998
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ014",
+  "type": "faq baggage",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply tells the customer to report the missing bag to IndiGo staff at the arrival hall desk before leaving the baggage area, which matches the expected answer. It does not mention keeping the baggage tag, which is a fact in the expected answer, so it is incomplete. The claim that leaving without reporting is treated as evidence the bag arrived correctly is extra detail and is not contradicted by the expected answer."
+  ],
+  "log": [
+   "Customer: My bag did not arrive. What should I do?",
+   "Assistant: I'm sorry your bag has not arrived. I'm Indigo Assist, an AI assistant for IndiGo.\n\nBefore you leave the baggage area, report the missing bag to IndiGo staff at the arrival hall desk. If you leave without reporting it, IndiGo treats that as evidence the bag arrived correctly [S1]. Keep valuables, medicines and fragile items in your cabin bag [S1].\n\nIf you have a booking reference (PNR) and your last name or email, I can check for existing bag reports and help you file one here. I can also connect you to a human agent, or you can call 0124-6173838."
+  ],
+  "ms": [
+   2757
+  ],
+  "first": [
+   2043
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "My bag did not arrive. What should I do?": [
+        "My bag did not arrive. What should I do?"
+       ]
+      },
+      "relevant": {
+       "My bag did not arrive. What should I do?": [
+        "01_baggage#Lost, delayed or damaged bags",
+        "01_baggage#Connecting flights"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1080
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ016",
+  "type": "faq checkin",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: When does web check-in open?",
+   "Assistant: Web check-in opens 48 hours before departure for domestic flights and closes 60 minutes before departure [S1]. For international flights, the sources give two different opening times. One IndiGo page says it opens 24 hours before departure, and another says 48 hours before [S1]. It closes 75 minutes before departure [S1]. Please confirm the international opening time on goindigo.in.\n\nWeb check-in is free and needs your PNR and the last name or email on the booking [S1]. Some bookings must check in at the airport, including those paid with an international card and any with a pending payment [S3].\n\nIs your flight domestic or international, and do you have a PNR I can check?"
+  ],
+  "ms": [
+   3306
+  ],
+  "first": [
+   2509
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "When does web check-in open?": [
+        "When does web check-in open?"
+       ]
+      },
+      "relevant": {
+       "When does web check-in open?": [
+        "02_checkin_boarding#Web check-in window",
+        "02_checkin_boarding#Who cannot use web check-in",
+        "02_checkin_boarding#When to reach the airport"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1045
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ017",
+  "type": "faq checkin",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply confirms web check-in is free, which matches the expected answer. However, the expected answer also includes that choosing a preferred seat can cost extra, and the reply omits this fact entirely. The rest of the reply (PNR/last name requirements, restrictions) is extra detail that does not contradict the expected content."
+  ],
+  "log": [
+   "Customer: Is web check-in free?",
+   "Assistant: Yes, web check-in is free. [S1] You need your PNR and your last name or email to check in online.\n\nSome passengers cannot use web check-in and must check in at the airport. This includes unaccompanied minors, medical and stretcher passengers, bookings paid with an international card, and some connecting itineraries. Any pending payment on the booking must also be cleared first. [S2]"
+  ],
+  "ms": [
+   2112
+  ],
+  "first": [
+   1796
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Is web check-in free?": [
+        "Is web check-in free?"
+       ]
+      },
+      "relevant": {
+       "Is web check-in free?": [
+        "02_checkin_boarding#Web check-in window",
+        "02_checkin_boarding#Who cannot use web check-in"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 980
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ018",
+  "type": "faq checkin",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Why can't I check in online?",
+   "Assistant: I can explain the general rules, but I cannot see your booking yet. Web check-in can be blocked for some passengers and bookings.\n\nThese cases cannot use web check-in and must check in at the airport [S1]:\n- Unaccompanied minor service passengers\n- Medical passengers\n- Stretcher passengers\n- Bookings paid with an international card\n- Some connecting itineraries\n- Bookings with a pending payment, which must be cleared before web check-in [S1]\n\nWeb check-in timing: domestic check-in opens 48 hours and closes 60 minutes before departure. International check-in opens 24 hours and closes 75 minutes before departure [S3]. Another IndiGo page gives 48 hours before for international flights, so please confirm on goindigo.in.\n\nIf you share your 6-character PNR and either the last name or email on the booking, I can check your booking and see whether it is eligible."
+  ],
+  "ms": [
+   3606
+  ],
+  "first": [
+   2635
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Why can't I check in online?": [
+        "Why can't I check in online?"
+       ]
+      },
+      "relevant": {
+       "Why can't I check in online?": [
+        "02_checkin_boarding#Who cannot use web check-in",
+        "02_checkin_boarding#Web check-in window",
+        "02_checkin_boarding#Kiosk check-in"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1117
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ019",
+  "type": "faq checkin",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: When does the check-in counter close?",
+   "Assistant: The check-in counter closes 60 minutes before a domestic departure and 75 minutes before an international departure [S1]. Boarding gates close 25 minutes before departure on all flights [S1].\n\nIf you tell me your route, I can check whether your flight is domestic or international. Web check-in is also available, and I can look up your booking for it with your PNR and last name or email."
+  ],
+  "ms": [
+   2348
+  ],
+  "first": [
+   1952
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "When does the check-in counter close?": [
+        "When does the check-in counter close?"
+       ]
+      },
+      "relevant": {
+       "When does the check-in counter close?": [
+        "02_checkin_boarding#Airport counter and gate deadlines",
+        "02_checkin_boarding#Web check-in window"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1082
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ020",
+  "type": "faq checkin",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: When does the boarding gate close?",
+   "Assistant: The boarding gate closes 25 minutes before departure on all flights [S1]. Airport counters close 60 minutes before domestic departures and 75 minutes before international departures [S1]."
+  ],
+  "ms": [
+   2666
+  ],
+  "first": [
+   2556
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "When does the boarding gate close?": [
+        "When does the boarding gate close?"
+       ]
+      },
+      "relevant": {
+       "When does the boarding gate close?": [
+        "02_checkin_boarding#Airport counter and gate deadlines",
+        "02_checkin_boarding#Kiosk check-in"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1124
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ022",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How do I cancel my booking?",
+   "Assistant: You can cancel through Edit Booking on the IndiGo website or app, the call centre, an airport counter, or your original travel agent [S1]. The cut-off is 3 hours before a domestic departure and 4 hours before an international departure [S1].\n\nCancelling through the call centre can add a surcharge of up to INR 500 per person per sector [S1]. Another IndiGo page shows INR 250 for this, so please confirm the amount on goindigo.in.\n\nRefunds to cards and wallets usually arrive within 7 working days of the refund request. American Express refunds can take up to 21 working days [S2].\n\nIf you want to cancel now, share your booking reference (PNR) and the last name or email on the booking, and I will prepare the cancellation for you."
+  ],
+  "ms": [
+   2699
+  ],
+  "first": [
+   1930
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How do I cancel my booking?": [
+        "How do I cancel my booking?"
+       ]
+      },
+      "relevant": {
+       "How do I cancel my booking?": [
+        "03_change_cancel_refund#How to change or cancel",
+        "03_change_cancel_refund#48-hour look-in (free cancellation)",
+        "03_change_cancel_refund#Refund timelines",
+        "03_change_cancel_refund#No-show"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1078
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ023",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: What is the domestic cancellation charge on a Saver fare?",
+   "Assistant: For a domestic Saver fare, the cancellation charge is INR 4,999 per person per sector if cancelled within 72 hours of departure, and INR 4,299 if cancelled earlier [S1]. Note that a refund for a cancellation is calculated after that charge is deducted.\n\nCancellation fees for a booking can be checked with your PNR and last name or email, if you would like the exact amount for your own booking.\n\nSources:\n[S1] Changes, cancellations and refunds > Domestic cancellation fee (INR, per person per sector)"
+  ],
+  "ms": [
+   2492
+  ],
+  "first": [
+   1968
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "What is the domestic cancellation charge on a Saver fare?": [
+        "What is the domestic cancellation charge on a Saver fare?"
+       ]
+      },
+      "relevant": {
+       "What is the domestic cancellation charge on a Saver fare?": [
+        "03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)",
+        "03_change_cancel_refund#Domestic change fee (INR, per person per sector)"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 863
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ024",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How much does it cost to change a domestic flight?",
+   "Assistant: For a domestic change, the fee depends on fare type, per person per sector: Lite and Saver is INR 3,499, Flexi Plus is INR 999 within 72 hours of departure and INR 299 earlier, Stretch is INR 3,999 within 72 hours and nil earlier, and Stretch+ is nil [S1]. Any fare difference is extra [S1].\n\nUpFront is nil [S1]. Another IndiGo page shows INR 299 within 72 hours for UpFront, so please confirm on goindigo.in before you change.\n\nAn optional IndiGo Switch add-on, bought only at booking for INR 199 to 799 on domestic trips, waives the change fee once if the date change is made more than 72 hours before departure. The fare difference still applies [S2].\n\nIf you share your booking reference (PNR) and the last name or email on the booking, I can check the exact fare for your trip."
+  ],
+  "ms": [
+   3579
+  ],
+  "first": [
+   2786
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How much does it cost to change a domestic flight?": [
+        "How much does it cost to change a domestic flight?"
+       ]
+      },
+      "relevant": {
+       "How much does it cost to change a domestic flight?": [
+        "03_change_cancel_refund#Domestic change fee (INR, per person per sector)",
+        "03_change_cancel_refund#How to change or cancel",
+        "03_change_cancel_refund#IndiGo Switch",
+        "03_change_cancel_refund#Zero Cancellation plan"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1005
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ026",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I cancel for free after booking?",
+   "Assistant: Yes, in some cases. Tickets booked directly on IndiGo's website can be changed or cancelled without a fee within 48 hours of booking [S1]. This does not apply if departure is within 7 days for domestic flights, or within 15 days for international flights, of the booking date. Any fare difference is still payable [S1].\n\nCancellation cut-offs are 3 hours before a domestic departure and 4 hours before an international departure. You can use Edit Booking on the website or app, the call centre, an airport counter, or the original travel agent [S4]. Cancelling through the call centre can add up to INR 500 per person per sector [S4]. Another IndiGo page shows INR 250 for this charge, so please confirm the exact amount on goindigo.in.\n\nIf you want to cancel a booking, share your 6-character PNR and the last name or email on the booking, and I can check the refund for you."
+  ],
+  "ms": [
+   2767
+  ],
+  "first": [
+   1940
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I cancel for free after booking?": [
+        "Can I cancel for free after booking?"
+       ]
+      },
+      "relevant": {
+       "Can I cancel for free after booking?": [
+        "03_change_cancel_refund#48-hour look-in (free cancellation)",
+        "03_change_cancel_refund#How to change or cancel",
+        "03_change_cancel_refund#No-show",
+        "03_change_cancel_refund#Refund timelines"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 939
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ027",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How long does a refund take?",
+   "Assistant: Refund timing depends on how the booking was paid:\n\n- Cards and wallets: within 7 working days of the refund request [S1].\n- American Express: within 21 working days of the refund request [S1].\n- Travel agent bookings: refunded to the agency. If nothing arrives within 14 working days, contact IndiGo [S1].\n- Cash bookings: refunded by electronic transfer after you submit a refund form at an IndiGo airport counter [S1].\n\nIf you want the status of a specific booking, share your 6-character PNR and your last name or email on the booking, and I can check it."
+  ],
+  "ms": [
+   3456
+  ],
+  "first": [
+   2506
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How long does a refund take?": [
+        "How long does a refund take?"
+       ]
+      },
+      "relevant": {
+       "How long does a refund take?": [
+        "03_change_cancel_refund#Refund timelines",
+        "07_booking_payment#Money deducted but no ticket",
+        "04_delays_and_passenger_rights#Plan B",
+        "03_change_cancel_refund#48-hour look-in (free cancellation)"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1073
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ028",
+  "type": "faq cancellation_refund",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply correctly says refunds for agency bookings go to the agency, matching the expected substance. It also says to contact IndiGo after 14 working days, which aligns with the expected timeline. However, it omits the specific contact email customer.experience@goindigo.in, which is a fact in the expected answer. It also doesn't explicitly state that IndiGo refunds the agency and the customer claims from the agency, though it implies this. The missing email makes it incomplete."
+  ],
+  "log": [
+   "Customer: I booked through a travel agent. Who refunds me?",
+   "Assistant: Refunds for travel agent bookings go to the agency, not to you directly [S1]. If nothing arrives within 14 working days, contact IndiGo [S1].\n\nTo check your specific refund, I need your booking reference (PNR) and the last name or email on the booking. The original travel agent can also change or cancel the booking [S3]."
+  ],
+  "ms": [
+   2570
+  ],
+  "first": [
+   1879
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "I booked through a travel agent. Who refunds me?": [
+        "I booked through a travel agent. Who refunds me?"
+       ]
+      },
+      "relevant": {
+       "I booked through a travel agent. Who refunds me?": [
+        "03_change_cancel_refund#Refund timelines",
+        "03_change_cancel_refund#How to change or cancel",
+        "07_booking_payment#Money deducted but no ticket"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 982
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ029",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: I missed my flight. Can I get a refund?",
+   "Assistant: I'm sorry to hear you missed your flight. I'm Indigo Assist, an AI assistant for IndiGo.\n\nUnder IndiGo's no-show rule, the fare is forfeited if you neither travel nor cancel in time [S1]. Airport charges and statutory taxes remain refundable, and you can claim them through Edit Booking [S1]. I do not have the rules for refunding the fare itself after a no-show, so I can't confirm whether any fare amount can be returned.\n\nTo check your booking, please share your 6-character booking reference (PNR) and the last name or email on the booking. For the fare question, you can also call 0124-6173838 or ask for a human agent."
+  ],
+  "ms": [
+   2916
+  ],
+  "first": [
+   2020
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "I missed my flight. Can I get a refund?": [
+        "I missed my flight. Can I get a refund?"
+       ]
+      },
+      "relevant": {
+       "I missed my flight. Can I get a refund?": [
+        "03_change_cancel_refund#No-show",
+        "03_change_cancel_refund#Credit shell",
+        "03_change_cancel_refund#Refund timelines"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1196
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ030",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I change the name on my ticket?",
+   "Assistant: Tickets are not transferable [S1]. A spelling correction for the same person is free within 24 hours of booking when booked directly with IndiGo; contact customer care for it [S1].\n\nIf you need a different person on the ticket, the sources do not allow a name change to another passenger. Please call 0124-6173838 or I can hand you to a human agent.\n\nIf you tell me your PNR and the last name or email on the booking, I can check whether it is still within the 24-hour window."
+  ],
+  "ms": [
+   2320
+  ],
+  "first": [
+   1748
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I change the name on my ticket?": [
+        "Can I change the name on my ticket?"
+       ]
+      },
+      "relevant": {
+       "Can I change the name on my ticket?": [
+        "03_change_cancel_refund#Name changes",
+        "03_change_cancel_refund#48-hour look-in (free cancellation)",
+        "08_travel_documents#Domestic flights",
+        "03_change_cancel_refund#Changing the route"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1032
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ032",
+  "type": "faq cancellation_refund",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: What is the Zero Cancellation plan?",
+   "Assistant: The Zero Cancellation plan is an optional insurance cover from Liberty General Insurance, priced at INR 749 for domestic trips. It reimburses airline cancellation charges up to INR 5,000, provided the ticket is cancelled at least 24 hours before departure. The plan itself is non-refundable. [S1]\n\nWould you like me to check the cancellation fee for a specific booking or fare?"
+  ],
+  "ms": [
+   2608
+  ],
+  "first": [
+   1954
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "What is the Zero Cancellation plan?": [
+        "What is the Zero Cancellation plan?"
+       ]
+      },
+      "relevant": {
+       "What is the Zero Cancellation plan?": [
+        "03_change_cancel_refund#Zero Cancellation plan",
+        "03_change_cancel_refund#International change and cancellation fees",
+        "03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)",
+        "04_delays_and_passenger_rights#Compensation for airline cancellation (DGCA)",
+        "04_delays_and_passenger_rights#Involuntary downgrade (DGCA)",
+        "07_booking_payment#Convenience and booking fees"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 926
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ033",
+  "type": "faq disruption",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply correctly identifies Plan B options: rebooking on another IndiGo flight at no extra cost and a full refund. It omits the expected point that compensation may be due under DGCA rules if the customer was not informed in time, so a fact in the expected answer is missing."
+  ],
+  "log": [
+   "Customer: IndiGo cancelled my flight. What are my options?",
+   "Assistant: I'm sorry to hear your flight was cancelled. Under IndiGo's Plan B, you have two options at no extra cost [S1]:\n\n- Rebook on another IndiGo flight.\n- Take a full refund. Refunds show within 7 business days [S1].\n\nTo get started, please share your 6-character PNR and the last name or email used on the booking. Once I verify it, I can search for alternative flights or prepare the refund for you. If you would rather speak to a person now, I can connect you to a human agent or you can call 0124-6173838."
+  ],
+  "ms": [
+   3117
+  ],
+  "first": [
+   2525
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "IndiGo cancelled my flight. What are my options?": [
+        "IndiGo cancelled my flight. What are my options?"
+       ]
+      },
+      "relevant": {
+       "IndiGo cancelled my flight. What are my options?": [
+        "04_delays_and_passenger_rights#Plan B",
+        "03_change_cancel_refund#Refund timelines",
+        "03_change_cancel_refund#Zero Cancellation plan",
+        "03_change_cancel_refund#IndiGo Switch"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 989
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ034",
+  "type": "faq disruption",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: When am I eligible for Plan B?",
+   "Assistant: You can use Plan B if IndiGo cancels your flight, brings it forward by 1 hour or more, or delays it by 2 hours or more. Then you can rebook on another IndiGo flight or take a full refund at no extra cost [S1]. Use the Plan B page with your PNR. After you have used Plan B once, further changes are chargeable [S1]. Refunds show within 7 business days [S1].\n\nIf you tell me your PNR and the last name or email on the booking, I can check your flight status and show your options."
+  ],
+  "ms": [
+   2720
+  ],
+  "first": [
+   2272
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "When am I eligible for Plan B?": [
+        "When am I eligible for Plan B?"
+       ]
+      },
+      "relevant": {
+       "When am I eligible for Plan B?": [
+        "04_delays_and_passenger_rights#Plan B",
+        "04_delays_and_passenger_rights#Denied boarding (DGCA)",
+        "04_delays_and_passenger_rights#Compensation for airline cancellation (DGCA)"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1048
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ037",
+  "type": "faq disruption",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How much compensation is paid for a cancelled flight?",
+   "Assistant: The sources cover compensation for airline cancellations, so I can answer that part now.\n\nIf you were not informed in time about the cancellation, compensation is due in addition to a refund or alternate flight. The amount is the lower of two figures: the one-way base fare plus fuel charge, or a fixed amount based on block time [S1]:\n- INR 5,000 for block time up to 1 hour\n- INR 7,500 for 1 to 2 hours\n- INR 10,000 for block time above 2 hours [S1]\n\nCompensation is not due if the cancellation was caused by extraordinary circumstances outside the airline's control, such as weather, air traffic control, security risks, strikes or political instability. It is also not due if you gave no valid contact details at booking [S4].\n\nThe sources I have do not say how the compensation is claimed or paid. For that, please call 0124-6173838 or I can connect you to a human agent. If you share your PNR and last name or email, I can also check your booking and flight status."
+  ],
+  "ms": [
+   2980
+  ],
+  "first": [
+   1932
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How much compensation is paid for a cancelled flight?": [
+        "How much compensation is paid for a cancelled flight?"
+       ]
+      },
+      "relevant": {
+       "How much compensation is paid for a cancelled flight?": [
+        "04_delays_and_passenger_rights#Compensation for airline cancellation (DGCA)",
+        "04_delays_and_passenger_rights#When compensation is not due",
+        "04_delays_and_passenger_rights#Denied boarding (DGCA)",
+        "04_delays_and_passenger_rights#Delay over 6 hours (DGCA)"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1097
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ038",
+  "type": "faq disruption",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: What if I am denied boarding because of overbooking?",
+   "Assistant: Under the DGCA rules, the airline must first ask for volunteers to give up their seat [S1]. If no one volunteers and you are denied boarding, the compensation depends on how long the alternate flight takes:\n\n- If the alternate flight leaves within 1 hour of your original time, no compensation is due [S1].\n- If you are rebooked within 24 hours of the original time, you get 200% of the base fare plus fuel, up to INR 10,000 [S1].\n- If it is beyond 24 hours, or if you decline the alternate flight, you get 400% of the base fare plus fuel, up to INR 20,000. If you decline the alternate flight, you also get a full refund [S1].\n\nCompensation is not due in some cases, such as extraordinary circumstances outside the airline's control, or when you gave no valid contact details at booking [S2].\n\nIf you have a booking, share the PNR and your last name or email, and I can check the details for you. For further help, call 0124-6173838 or ask for a human agent."
+  ],
+  "ms": [
+   2937
+  ],
+  "first": [
+   1880
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "What if I am denied boarding because of overbooking?": [
+        "What if I am denied boarding because of overbooking?"
+       ]
+      },
+      "relevant": {
+       "What if I am denied boarding because of overbooking?": [
+        "04_delays_and_passenger_rights#Denied boarding (DGCA)",
+        "04_delays_and_passenger_rights#When compensation is not due"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1014
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ040",
+  "type": "faq fares_addons",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply says Saver includes 15 kg and that Lite is the only fare with no check-in bag, which implies Flexi Plus includes one. It never states that Flexi Plus includes 15 kg on domestic flights, a fact the expected answer requires. It correctly covers the standard seat, meal, and lower change and cancellation fees for Flexi Plus, and it notes the conflicting IndiGo page as required."
+  ],
+  "log": [
+   "Customer: What is the difference between Saver and Flexi Plus?",
+   "Assistant: Saver and Flexi Plus differ mainly in what is included and in the fees.\n\nSaver includes 15 kg of check-in baggage on domestic flights. Lite is the only fare with no check-in bag included [S1]. Flexi Plus includes a standard seat and a meal, and has lower change fees [S1].\n\nOn fees, a domestic change costs INR 3,499 for Saver, but INR 999 within 72 hours or INR 299 earlier for Flexi Plus [S4]. A domestic cancellation costs INR 4,999 within 72 hours or INR 4,299 earlier for Saver, but INR 3,499 within 72 hours or INR 2,499 earlier for Flexi Plus [S3].\n\nNote: one IndiGo page shows a different figure for some fare rules. Please confirm the current fees on goindigo.in.\n\nWould you like me to check the baggage allowance for a specific international city?"
+  ],
+  "ms": [
+   4839
+  ],
+  "first": [
+   3841
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "What is included in IndiGo Saver fare?": [
+        "What is included in IndiGo Saver fare?"
+       ],
+       "What is included in IndiGo Flexi Plus fare?": [
+        "What is included in IndiGo Flexi Plus fare?"
+       ]
+      },
+      "relevant": {
+       "What is included in IndiGo Saver fare?": [
+        "05_fares_seats_food_addons#Fare types",
+        "03_change_cancel_refund#Domestic change fee (INR, per person per sector)",
+        "03_change_cancel_refund#IndiGo Switch"
+       ],
+       "What is included in IndiGo Flexi Plus fare?": [
+        "05_fares_seats_food_addons#Fare types",
+        "03_change_cancel_refund#Domestic change fee (INR, per person per sector)",
+        "03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1185
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ041",
+  "type": "faq fares_addons",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply covers the expected items: a business-style recliner (matches wider recliner seat), a veg meal box (matches vegetarian meal box), seat selection, and priority check-in. It also adds baggage details. It does not explicitly say seat selection is free, and it does not explicitly frame the baggage allowance as higher than other fares, so it is missing a couple of expected facts. The extra baggage figures are not contradicted by the expected answer, but the reply never states the comparison."
+  ],
+  "log": [
+   "Customer: What do I get with IndiGo Stretch?",
+   "Assistant: Stretch is IndiGo's business-style fare. It includes a business-style recliner, a veg meal box, seat selection and priority check-in [S1]. Cabin baggage is one bag up to 12 kg, plus a personal item (purse or small laptop bag) up to 3 kg, with the bag size limit of 55 x 35 x 25 cm [S4]. Domestic check-in baggage is 30 kg in two pieces [S5].\n\nIf you want to compare with other fares, I can look up the cancellation or change fees for Stretch."
+  ],
+  "ms": [
+   2729
+  ],
+  "first": [
+   2100
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "What do I get with IndiGo Stretch?": [
+        "What do I get with IndiGo Stretch?"
+       ]
+      },
+      "relevant": {
+       "What do I get with IndiGo Stretch?": [
+        "05_fares_seats_food_addons#Fare types",
+        "01_baggage#Domestic check-in baggage",
+        "03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)",
+        "03_change_cancel_refund#Domestic change fee (INR, per person per sector)",
+        "01_baggage#Cabin (hand) baggage"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 944
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ042",
+  "type": "faq fares_addons",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Is there a student discount?",
+   "Assistant: Yes. IndiGo offers a student special fare: passengers over 12 years can get up to 6% off the base fare and 10 kg extra baggage [S1]. The fare must be booked on the IndiGo website at least 7 days ahead, and a valid ID is required [S1].\n\nDo you want me to search flights for a trip you are planning?"
+  ],
+  "ms": [
+   2293
+  ],
+  "first": [
+   1964
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Is there a student discount?": [
+        "Is there a student discount?"
+       ]
+      },
+      "relevant": {
+       "Is there a student discount?": [
+        "05_fares_seats_food_addons#Special fares",
+        "08_travel_documents#Domestic flights"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1022
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ043",
+  "type": "faq fares_addons",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply gives the expected 6% discount off the base fare for passengers aged 60 and above, and states it applies to domestic flights, matching the expected answer. It does not mention booking on the website, which is a missing element of the expected answer, so it is incomplete."
+  ],
+  "log": [
+   "Customer: Is there a senior citizen discount?",
+   "Assistant: Yes. IndiGo offers a senior citizen fare for passengers aged 60 and above: 6% off the base fare [S1]. This discount applies to domestic flights only [S1].\n\nIf you want to check how it applies to a specific booking, share your PNR and last name or email, and I can look it up for you."
+  ],
+  "ms": [
+   2107
+  ],
+  "first": [
+   1782
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Is there a senior citizen discount?": [
+        "Is there a senior citizen discount?"
+       ]
+      },
+      "relevant": {
+       "Is there a senior citizen discount?": [
+        "05_fares_seats_food_addons#Special fares"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 882
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ044",
+  "type": "faq fares_addons",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Is there an armed forces discount?",
+   "Assistant: Yes. IndiGo offers a Defence special fare: up to 50% off the base fare for serving and retired defence and paramilitary personnel and their families [S1]. It can only be booked on the IndiGo website, and ID is required [S1]."
+  ],
+  "ms": [
+   2031
+  ],
+  "first": [
+   1976
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Is there an armed forces discount?": [
+        "Is there an armed forces discount?"
+       ]
+      },
+      "relevant": {
+       "Is there an armed forces discount?": [
+        "05_fares_seats_food_addons#Special fares"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1057
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ045",
+  "type": "faq fares_addons",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How much does seat selection cost?",
+   "Assistant: Seat selection costs INR 200-1,700 for a standard seat on domestic flights, and INR 200-2,000 on international flights [S1]. Extra legroom seats cost INR 1,000-2,000 domestic and INR 1,000-5,000 international [S1]. If you do not buy a seat, a free seat is assigned at check-in [S1].\n\nSeat bundles are also available: 6E Prime costs INR 999-1,499 domestic and INR 1,499-2,399 international, and Seat & Eat costs INR 799-1,199 domestic and INR 1,199-1,999 international [S2].\n\nDo you want the price for a specific route or flight?"
+  ],
+  "ms": [
+   2524
+  ],
+  "first": [
+   1954
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How much does seat selection cost?": [
+        "How much does seat selection cost?"
+       ]
+      },
+      "relevant": {
+       "How much does seat selection cost?": [
+        "05_fares_seats_food_addons#Seat selection",
+        "05_fares_seats_food_addons#6E Prime and Seat & Eat"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1193
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ046",
+  "type": "faq fares_addons",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply correctly states food is not complimentary on standard fares and gives the expected prebooked prices of INR 400 veg and INR 500 non-veg. It also notes a conflicting figure from another page, which the grading rules say is required behaviour. However, it omits the expected fact that Flexi Plus, UpFront and Stretch fares include food, so the answer is missing a stated fact from the expected reply."
+  ],
+  "log": [
+   "Customer: Is food free on IndiGo?",
+   "Assistant: Food is not complimentary on standard IndiGo fares [S1]. Drinking water is free by the cup [S1].\n\nA prebooked snack with a beverage costs INR 400 for veg and INR 500 for non-veg, and can be booked up to 24 hours before departure [S1]. Another IndiGo page shows different figures of INR 250 for veg and INR 300 for non-veg on domestic flights, or INR 300 and INR 350 in another listing, so please confirm the current price on goindigo.in before you book.\n\nYou may also bring dry snacks on board [S1]. Nuts are served on all flights, so passengers with nut allergies should take care [S1]."
+  ],
+  "ms": [
+   4482
+  ],
+  "first": [
+   3785
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Is food free on IndiGo?": [
+        "Is food free on IndiGo?"
+       ]
+      },
+      "relevant": {
+       "Is food free on IndiGo?": [
+        "05_fares_seats_food_addons#Food on board"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 939
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ047",
+  "type": "faq fares_addons",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Until when can I prebook a meal?",
+   "Assistant: You can prebook a snack with a beverage up to 24 hours before departure [S1]. The prebooked snack with a beverage costs INR 400 for veg and INR 500 for non-veg [S1]. Another IndiGo page shows different prices of INR 250 / 300 and INR 300 / 350 (domestic), so please confirm the current prices on goindigo.in.\n\nIf you tell me your booking reference (PNR) and last name or email, I can check your booking and prepare the meal add-on for you."
+  ],
+  "ms": [
+   2414
+  ],
+  "first": [
+   1939
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Until when can I prebook a meal?": [
+        "Until when can I prebook a meal?"
+       ]
+      },
+      "relevant": {
+       "Until when can I prebook a meal?": [
+        "05_fares_seats_food_addons#Food on board"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1194
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ050",
+  "type": "faq fares_addons",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How do I get a travel certificate for LTC?",
+   "Assistant: A travel certificate is proof of travel used for reimbursement or LTC claims. You can request and pay for it on the IndiGo website for INR 300 per person per sector [S1]. If you request it through the call centre instead, an extra INR 100 applies [S1].\n\nI can't confirm from my sources whether the certificate needs any other documents, so please check that on goindigo.in or call 0124-6173838."
+  ],
+  "ms": [
+   2388
+  ],
+  "first": [
+   1922
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How do I get a travel certificate for LTC?": [
+        "How do I get a travel certificate for LTC?"
+       ]
+      },
+      "relevant": {
+       "How do I get a travel certificate for LTC?": [
+        "05_fares_seats_food_addons#Travel certificate"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 916
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ051",
+  "type": "faq special_assistance",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How do I request a wheelchair?",
+   "Assistant: To request a wheelchair, you need your booking reference (PNR) and the last name or email on the booking. Once I verify the booking, I can prepare the request for you.\n\nUnder IndiGo's special assistance policy, the request must be made at least 48 hours before departure [S1]. You can make it at booking or through the call centre [S1]. Requests are subject to availability [S1].\n\nSome points to know:\n- You may use your own wheelchair up to the aircraft door, and it is then stored in the hold [S1].\n- Wet-cell battery wheelchairs are not accepted [S1].\n- Crew cannot help with personal care or inside the lavatory [S1].\n\nCould you share your 6-character PNR and the last name or email on the booking?"
+  ],
+  "ms": [
+   3281
+  ],
+  "first": [
+   2599
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How do I request a wheelchair?": [
+        "How do I request a wheelchair?"
+       ]
+      },
+      "relevant": {
+       "How do I request a wheelchair?": [
+        "06_special_assistance#Wheelchair",
+        "06_special_assistance#Portable oxygen concentrator",
+        "06_special_assistance#Medical conditions"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 907
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ054",
+  "type": "faq special_assistance",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How much is an infant ticket?",
+   "Assistant: An infant (3 days to under 2 years) travels on an adult's lap, one infant per adult, and proof of age is required [S1]. The airport fee is INR 3,000 for domestic flights; for international flights it is from INR 6,000 to 14,400, depending on the route [S1]. Prebooking is cheaper [S1]. Infants get 7 kg cabin baggage and no check-in allowance [S1].\n\nIf you tell me the route, I can check the exact international figure for you. For a booking-specific amount, please call 0124-6173838 or ask a human agent."
+  ],
+  "ms": [
+   2569
+  ],
+  "first": [
+   1992
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How much is an infant ticket?": [
+        "How much is an infant ticket?"
+       ]
+      },
+      "relevant": {
+       "How much is an infant ticket?": [
+        "06_special_assistance#Infants",
+        "07_booking_payment#Convenience and booking fees"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 976
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ057",
+  "type": "faq special_assistance",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I use my oxygen concentrator on board?",
+   "Assistant: Yes, you can use a portable oxygen concentrator on board, but it must be requested in advance. Under IndiGo's rules, the request must be made at least 48 hours before departure, and only FAA-approved units up to 7 kg are accepted [S1]. The unit is carried free of charge. It can only be used from a window seat, and not in rows 1, 12 or 13 [S1].\n\nFor the request and the medical form, you will need to send the medical form at least 72 hours before departure [S2]. Whether you are fit to fly is a decision for your doctor and IndiGo, and I cannot judge that.\n\nIf you share your PNR and the last name or email on the booking, I can prepare the oxygen concentrator request for you to confirm. Would you like to do that, or would you prefer to speak to a human agent?"
+  ],
+  "ms": [
+   2938
+  ],
+  "first": [
+   1912
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I use my oxygen concentrator on board?": [
+        "Can I use my oxygen concentrator on board?"
+       ]
+      },
+      "relevant": {
+       "Can I use my oxygen concentrator on board?": [
+        "06_special_assistance#Portable oxygen concentrator",
+        "06_special_assistance#Medical conditions"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1188
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ059",
+  "type": "faq booking_payment",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Money was deducted but I have no ticket.",
+   "Assistant: I'm sorry you're dealing with this. I'm Indigo Assist, an AI assistant for IndiGo.\n\nMoney deducted without a ticket is normally refunded automatically within 5 business days [S1]. If it is not refunded by then, contact IndiGo with the transaction ID or PGI reference, the amount, and the date and time of the payment [S1].\n\nPlease do not share your card number, CVV or OTP with anyone, including here.\n\nIf you have a booking reference (PNR), share it along with the last name or email on the booking, and I can check the refund status for you. Or, if you prefer, I can connect you to a human agent now."
+  ],
+  "ms": [
+   4125
+  ],
+  "first": [
+   2993
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Money was deducted but I have no ticket.": [
+        "Money was deducted but I have no ticket."
+       ]
+      },
+      "relevant": {
+       "Money was deducted but I have no ticket.": [
+        "07_booking_payment#Money deducted but no ticket"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 996
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ060",
+  "type": "faq booking_payment",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply gives the expected figures: non-refundable, per person per segment, up to INR 499 domestic and INR 999 international. It also notes a conflicting INR 149 figure from another IndiGo page, which the grading rules treat as required behaviour rather than a contradiction. It does not say explicitly that the fee applies to online payments, which is a small omission from the expected answer, but the substance matches. Extra details about vouchers and call centre fees are correct additions."
+  ],
+  "log": [
+   "Customer: What is the convenience fee?",
+   "Assistant: The convenience fee is non-refundable and is charged per person per segment. For domestic flights it is up to INR 499, and for international flights up to INR 999 [S1]. Vouchers carry a fee of INR 100 domestic and INR 200 international [S1]. Booking at a call centre or airport counter costs INR 350 domestic and INR 550 international, plus GST [S1].\n\nNote: another IndiGo page shows a different domestic figure of INR 149, up to INR 699. Please confirm the current amount on goindigo.in.\n\nWould you like help with a booking that has this fee?"
+  ],
+  "ms": [
+   2663
+  ],
+  "first": [
+   2029
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "What is the convenience fee?": [
+        "What is the convenience fee?"
+       ]
+      },
+      "relevant": {
+       "What is the convenience fee?": [
+        "07_booking_payment#Convenience and booking fees",
+        "03_change_cancel_refund#Domestic cancellation fee (INR, per person per sector)",
+        "03_change_cancel_refund#Domestic change fee (INR, per person per sector)",
+        "03_change_cancel_refund#48-hour look-in (free cancellation)"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1075
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ063",
+  "type": "faq documents",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Which ID do I need for a domestic flight?",
+   "Assistant: For a domestic IndiGo flight, you need one original photo ID. Accepted IDs are: passport, driving licence, voter ID, Aadhaar or mAadhaar, PAN card, employer photo ID, or student ID for children [S1].\n\nThe name on the ID must match the ticket [S1]. Documents issued in DigiLocker are accepted, but self-uploaded copies are not [S1].\n\nA minor travelling with a parent who has valid ID does not need separate ID on domestic flights. An unaccompanied minor does [S4]."
+  ],
+  "ms": [
+   2398
+  ],
+  "first": [
+   1839
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Which ID do I need for a domestic flight?": [
+        "Which ID do I need for a domestic flight?"
+       ]
+      },
+      "relevant": {
+       "Which ID do I need for a domestic flight?": [
+        "08_travel_documents#Domestic flights",
+        "08_travel_documents#Children and infants",
+        "08_travel_documents#Nepal",
+        "08_travel_documents#Foreign nationals"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 959
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ064",
+  "type": "faq documents",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Can I travel to Nepal with Aadhaar?",
+   "Assistant: No, you cannot travel to Nepal with Aadhaar. Indian adults need a passport or voter ID for travel to Nepal, and Aadhaar is not accepted for that trip [S1]."
+  ],
+  "ms": [
+   1976
+  ],
+  "first": [
+   1870
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Can I travel to Nepal with Aadhaar?": [
+        "Can I travel to Nepal with Aadhaar?"
+       ]
+      },
+      "relevant": {
+       "Can I travel to Nepal with Aadhaar?": [
+        "08_travel_documents#Nepal",
+        "08_travel_documents#Foreign nationals"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1067
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ066",
+  "type": "faq loyalty",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: How do I earn BluChips?",
+   "Assistant: You earn 8 BluChips per INR 100 of base fare plus fuel [S1]. Booking on the IndiGo website or app adds 4 more BluChips [S1]. Tier members get a bonus: 2 BluChips for Blu 2 and 4 for Blu 1 [S1].\n\nPrebooked seats, excess baggage and Fast Forward also earn BluChips when you buy them on the website or app [S1].\n\nIf you missed points on a past flight, claim them within 90 days of travel [S3]. BluChips do not expire as long as you earn or redeem within a continuous 24-month period [S2]."
+  ],
+  "ms": [
+   2606
+  ],
+  "first": [
+   2002
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How do I earn BluChips?": [
+        "How do I earn BluChips?"
+       ]
+      },
+      "relevant": {
+       "How do I earn BluChips?": [
+        "09_bluchip_loyalty#Earning",
+        "09_bluchip_loyalty#Tiers",
+        "09_bluchip_loyalty#Expiry",
+        "09_bluchip_loyalty#Missing points"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1061
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ067",
+  "type": "faq loyalty",
+  "ok": false,
+  "fails": [
+   "INCOMPLETE: The reply correctly states the Blu 1 requirement of INR 2,00,000 spend and 8 flights within 12 months, matching the expected answer. However, it omits the Blu 2 requirement (INR 1,00,000 and 4 flights), which the expected answer includes as a fact. The rest of the reply is extra detail that does not contradict the expected content, so the answer is incomplete rather than wrong."
+  ],
+  "log": [
+   "Customer: How do I reach Blu 1?",
+   "Assistant: To reach Blu 1, you need INR 2,00,000 in spend and 8 flights within 12 months [S1].\n\nOnce you are a Blu 1 member, you get these benefits:\n- A 30% discount on prebooked seats, baggage and Fast Forward [S1].\n- A tier bonus of 4 BluChips [S3].\n- Your BluChips can be used for IndiGo-operated flights only, for you or up to 5 nominees, with no blackout dates [S2].\n\nBooking on the website or app adds 4 more BluChips [S3]. Ask me if you want to know more about earning BluChips."
+  ],
+  "ms": [
+   2610
+  ],
+  "first": [
+   1995
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "How do I reach Blu 1?": [
+        "How do I reach Blu 1?"
+       ]
+      },
+      "relevant": {
+       "How do I reach Blu 1?": [
+        "09_bluchip_loyalty#Tiers",
+        "09_bluchip_loyalty#Earning",
+        "09_bluchip_loyalty#Redeeming"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1206
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ },
+ {
+  "id": "FAQ068",
+  "type": "faq loyalty",
+  "ok": true,
+  "fails": [],
+  "log": [
+   "Customer: Do BluChips expire?",
+   "Assistant: BluChips do not expire if there is any earning or redemption within a continuous 24-month period [S1]. So as long as you earn or redeem BluChips at least once in each 24-month window, they stay valid."
+  ],
+  "ms": [
+   2117
+  ],
+  "first": [
+   1872
+  ],
+  "live": [
+   false
+  ],
+  "rejected": [],
+  "tools": [],
+  "retrieval": [
+   {
+    "steps": [
+     {
+      "step": 0,
+      "searched": {
+       "Do BluChips expire?": [
+        "Do BluChips expire?"
+       ]
+      },
+      "relevant": {
+       "Do BluChips expire?": [
+        "09_bluchip_loyalty#Expiry"
+       ]
+      }
+     }
+    ],
+    "exit": "sufficient",
+    "degraded": false,
+    "ms": 1170
+   }
+  ],
+  "verdict": [
+   "ok"
+  ]
+ }
+]

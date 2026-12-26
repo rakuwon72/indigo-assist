@@ -1,0 +1,57 @@
+fare_type,zone,region,change_fee_within_72h,change_fee_72h_plus,cancel_fee_under_24h,cancel_fee_24_72h,cancel_fee_72h_plus,currency,unit,source_url
+Lite,0,Domestic India,3499,3499,4999,4999,4299,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,0,Domestic India,3499,3499,4999,4999,4299,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,0,Domestic India,999,299,3499,3499,2499,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,0,Domestic India,0,0,1599,1599,999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,1,Indian Sub-Continent,3499,3499,5999,5999,3999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,2,Asia Pacific,3999,3999,8999,8999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,3,Middle East,3999,3999,8999,8999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,4,CIS,3999,3999,8999,8999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,5,Africa,6499,5999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,6,"China, Far East",5999,5999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,7,Europe,7999,7999,19999,19999,14999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,8,America,12999,12999,19999,19999,14999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Lite,9,"Australia, New Zealand",12999,12999,19999,19999,14999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,1,Indian Sub-Continent,3499,3499,5999,5999,3999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,2,Asia Pacific,3999,3999,8999,8999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,3,Middle East,3999,3999,8999,8999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,4,CIS,3999,3999,8999,8999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,5,Africa,6499,5999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,6,"China, Far East",5999,5999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,7,Europe,7999,7999,19999,19999,14999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,8,America,12999,12999,19999,19999,14999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Saver,9,"Australia, New Zealand",12999,12999,19999,19999,14999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,1,Indian Sub-Continent,1999,299,3999,3999,2999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,2,Asia Pacific,2999,299,5999,5999,4999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,3,Middle East,2999,499,5999,5999,4999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,4,CIS,2999,299,5999,5999,4999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,5,Africa,3999,499,7999,7999,4999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,6,"China, Far East",4999,499,5999,5999,4999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Flexi Plus,7,Europe,6999,499,9999,9999,8999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,1,Indian Sub-Continent,0,0,2499,1999,1499,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,2,Asia Pacific,0,0,2999,1999,1499,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,3,Middle East,0,0,2499,1999,1499,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,4,CIS,0,0,2499,1999,1499,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,5,Africa,0,0,2499,1999,1499,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,6,"China, Far East",0,0,2999,2999,1999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+UpFront,7,Europe,0,0,2999,2999,1999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,1,Indian Sub-Continent,4999,3999,6499,6499,4999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,2,Asia Pacific,4999,4999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,3,Middle East,4999,4999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,4,CIS,4999,4999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,5,Africa,4999,4999,9999,9999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,6,"China, Far East",4999,4999,11999,11999,7999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,7,Europe,8999,8999,19999,15999,13999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,8,America,10999,10999,19999,15999,13999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,9,"Australia, New Zealand",10999,10999,19999,15999,13999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,1,Indian Sub-Continent,999,999,2999,2999,2999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,2,Asia Pacific,999,999,2999,2999,2999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,3,Middle East,999,999,2999,2999,2999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,4,CIS,999,999,2999,2999,2999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,5,Africa,999,999,2999,2999,2999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,6,"China, Far East",999,999,2999,2999,2999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,7,Europe,999,999,4999,4999,4999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,8,America,999,999,6999,6999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,9,"Australia, New Zealand",999,999,6999,6999,6999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch,0,Domestic India,3999,0,6999,6999,5999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html
+Stretch+,0,Domestic India,0,0,999,999,999,INR,per person per sector,https://www.goindigo.in/information/fees-and-charges.html

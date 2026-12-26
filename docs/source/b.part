@@ -1,0 +1,112 @@
+<section><h1 id="c8">Keyword search: the other half</h1>
+<p>Meaning search is clever, but sometimes the exact word matters: "PNR", "MOBIKINS", "UpFront". For these, old-fashioned word matching works well. We use a well-known method called <b>BM25</b>. It follows three common-sense ideas.</p>
+<h3>Idea 1. Rare words tell you more</h3>
+<p>If you search for "baggage fee drone", the word "drone" narrows things down far more than "fee". BM25 gives each word a weight based on how few chunks contain it. With 74 chunks:</p>
+<table class="n"><thead><tr><th>The word appears in</th><th>Weight</th></tr></thead><tr><td>1 chunk</td><td>3.91</td></tr><tr><td>37 chunks, half of them</td><td>0.69</td></tr></table>
+<h3>Idea 2. Repeating a word helps less each time</h3>
+<p>A chunk that says "refund" twice is probably more about refunds than one that says it once. But saying it ten times does not make it ten times better. For a chunk of average length, the multiplier grows like this: once 1.00, twice 1.43, three times 1.67, ten times 2.17.</p>
+<h3>Idea 3. Long chunks should not win just by being long</h3>
+<p>A long text contains more words, so it matches more by luck. BM25 reduces its score a little to be fair.</p>
+<h2>What we added for this chatbot</h2>
+<ul><li><b>A small dictionary.</b> <code>saman</code> also searches "baggage bag", <code>paisa</code> also searches "refund inr".</li><li><b>Spelling repair.</b> If a word of five letters or more is not in the rule book, we use the closest word that is.</li><li><b>Headings count twice,</b> because a heading says what the section is about.</li><li><b>Common words are ignored,</b> such as "the", "is" and "can".</li></ul></section>
+
+<section class="flow"><h1 id="c9">Combining two search results fairly</h1>
+<p>Now we have two ranked lists. Can we add their scores? No. A cosine score is around 0.8 and a BM25 score might be 7. It would be like adding kilometres to kilograms.</p>
+<p>The answer is to forget the scores and use only the <b>position</b>. This is called <b>Reciprocal Rank Fusion</b>, or RRF. In each list, a chunk earns 1 ÷ (60 + its position). Then we add up what it earned.</p>
+<h2>A real example where keyword search fails alone</h2>
+<p>The question was "can I bring a portable charger on the plane". Keyword search was fooled: its top result was about a cancellation plan. Meaning search had the right rule in first place. Look at how the merge keeps it there.</p>
+<table><thead><tr><th>Chunk</th><th>Meaning</th><th>Keyword</th><th>Sum</th><th>Total</th></tr></thead>
+<tr><td><b>Power banks and lithium batteries</b></td><td>1st</td><td>5th</td><td>1/61 + 1/65</td><td><b>0.0318</b></td></tr><tr><td>Portable oxygen concentrator</td><td>4th</td><td>3rd</td><td>1/64 + 1/63</td><td>0.0315</td></tr><tr><td>Plan B</td><td>7th</td><td>2nd</td><td>1/67 + 1/62</td><td>0.0311</td></tr><tr><td>Zero Cancellation plan</td><td>not in top 12</td><td>1st</td><td>1/61</td><td>0.0164</td></tr></table>
+<p>The right rule wins because <b>both</b> searches thought it was reasonable. The false winner had only one supporter. The number 60 is a standard choice that stops first place from being too powerful.</p>
+<h2>Did merging help? We measured it</h2>
+<table class="n"><thead><tr><th>Method, on 84 test questions</th><th>Right section in top 12</th><th>Right section first</th><th>Time</th></tr></thead><tr><td>Meaning only</td><td>96%</td><td>63%</td><td>22 ms</td></tr><tr><td>Keywords only</td><td>85%</td><td>48%</td><td>1 ms</td></tr><tr><td><b>Both merged (used)</b></td><td>95%</td><td>66%</td><td>21 ms</td></tr></table>
+<p>To be honest, the gain over meaning search alone is small. Merging puts the right section first a little more often, and it protects us when a customer uses an exact term.</p></section>
+
+<section class="flow"><h1 id="c10">Claude checks the search results</h1>
+<p>Search always returns <i>something</i>, even for "Can I bring my horse?". The closest match is not always an answer. So we add a reader: Claude looks at the 12 best candidates and sorts them into <b>relevant</b> (it contains the answer), <b>ambiguous</b> (it might apply) or neither.</p>
+<p>If nothing is relevant, Claude suggests up to two new ways to word the search, and we try again. Checking and correcting the search in this way is called <b>corrective RAG</b>.</p>
+<h2>Why does it always stop?</h2>
+<p>A program that keeps trying could run forever, so there are firm limits: at most <b>3 rounds</b>, and no new round after <b>6 seconds</b>. It must end with one of four named results:</p>
+<table><thead><tr><th>Result</th><th>Meaning</th></tr></thead><tr><td><code>sufficient</code></td><td>Every part of the question has a source</td></tr><tr><td><code>insufficient</code></td><td>Some parts were found and some were not, or there was nothing new to try</td></tr><tr><td><code>budget_exhausted</code></td><td>We ran out of rounds or time</td></tr><tr><td><code>no_evidence</code></td><td>Nothing useful was found. For a pure policy question, the bot then says it does not know</td></tr></table>
+<h2>Choosing the final pages</h2>
+<p>At most <b>5 chunks</b> go forward. If the customer asked two things, we take turns: the best chunk for question one, then the best for question two, and so on. That way one topic cannot push out the other.</p>
+<div class="idea"><b>So is it the LLM or the vector search that picks the chunk?</b><p>Both. Search quickly cuts 74 chunks down to about 12. Claude then reads those carefully. One is fast, the other is careful.</p></div>
+<h2>Do we need a vector database?</h2>
+<p>Not at this size. The vectors sit in an ordinary SQLite file, are loaded into memory at the start, and are compared with NumPy, a Python library for fast arithmetic. Special products such as Pinecone, Chroma or FAISS become useful with many thousands of chunks.</p></section>
+
+<div class="part"><b>Part 3. The journey of one message</b>What the code does between pressing Send and seeing the reply</div>
+<section><h1 id="c11">From the browser to the server</h1>
+<p>When you press Send, the page sends two things to the server: your text, and a long random ID for this chat, called the <b>session</b>. The browser remembers the ID, so refreshing the page brings your chat back.</p>
+<p>The server is built with <b>FastAPI</b>. Before any real work, it checks the message: the ID must have the right form, and the text must not be empty or longer than 4,000 characters.</p>
+<h2>Why the reply appears bit by bit</h2>
+<p>Normally a web page asks once and gets one complete answer. Waiting five seconds in front of an empty screen feels broken. So we keep the connection open and send small updates as they happen. This is called <b>server-sent events</b>. Each update has a name:</p>
+<table><thead><tr><th>Event</th><th>What the page does</th></tr></thead><tr><td><code>status</code></td><td>Shows "Reading your message" or "Finding flights"</td></tr><tr><td><code>delta</code></td><td>Adds the next piece of the answer</td></tr><tr><td><code>reset</code></td><td>Clears the draft, because it is being rewritten or a tool is being used</td></tr><tr><td><code>card</code></td><td>Shows a ticket with a Confirm button</td></tr><tr><td><code>otp</code></td><td>Shows the box for the one-time code</td></tr><tr><td><code>pay</code></td><td>Shows a button for the payment page</td></tr><tr><td><code>citations</code></td><td>Shows the sources</td></tr><tr><td><code>done</code></td><td>The turn is finished</td></tr></table>
+<h2>One at a time, please</h2>
+<p>What if someone presses Send twice, very fast? Two turns could change the same chat together and mix it up. Each session therefore has a <b>lock</b>, like the lock on a changing room: the second message waits until the first is finished. Different customers have different locks, so they do not wait for each other.</p></section>
+
+<section class="flow"><h1 id="c12">Step 1 and 2: clean, then quick checks</h1>
+<p>Before Claude sees anything, plain code looks at the message. Plain code is free, instant and always behaves the same way, so we use it wherever we can.</p>
+<h2>Clean</h2>
+<p>If the text contains 13 to 19 digits in a row, even with spaces, dots or dashes between them, it is probably a card number. It is replaced with <code>[card number removed]</code> <b>before</b> it is saved or sent anywhere. The same happens to a CVV, OTP or PIN followed by a number. If the bot is waiting for a one-time code and the message is just that code, it is checked on the spot and never saved or shown to Claude.</p>
+<h2>Quick checks</h2>
+<ol><li><b>Is this chat already with a person?</b> Then the bot stays quiet and shows the reference.</li><li><b>Did they simply ask for a human?</b> Hand over at once.</li><li><b>Is a card waiting for an answer, and did they type yes or no?</b> Then act on it.</li></ol>
+<p>These use <b>regular expressions</b>, which are patterns for text. The patterns must match the <i>whole</i> message. So "yes" confirms, but "yes but change the date" does not.</p>
+<div class="idea"><b>A careful detail</b><p>For a cancellation, a typed "yes" is not enough. The card also mentions moving the date, so "yes" could mean "yes, move it". The bot asks the customer to type "confirm" or press the button.</p></div></section>
+
+<section><h1 id="c13">Step 3: understand the message</h1>
+<p>Now Claude is called for the first time, but not to answer. Its only job is to fill in a form about the message. Here is the real form it returned for "Can I carry a power bank?":</p>
+<pre>{
+  "resolved": "Can I carry a power bank on an IndiGo flight?",
+  "needs_policy": true,
+  "search_queries": ["Are power banks allowed in cabin baggage?"],
+  "needs_data": false,
+  "intent": "factual",
+  "language": "en",
+  "switch_language": "none",
+  "flags": []
+}</pre>
+<table><thead><tr><th>Field</th><th>Why we need it</th></tr></thead>
+<tr><td><code>resolved</code></td><td>Makes the message complete. After talking about Delhi to Goa, "what about the next day?" becomes a full question</td></tr>
+<tr><td><code>needs_policy</code></td><td>Should we search the rule book?</td></tr>
+<tr><td><code>search_queries</code></td><td>Clear English searches, up to 3. "Saman kitna le ja sakte hain" becomes two: cabin baggage and check-in baggage</td></tr>
+<tr><td><code>needs_data</code></td><td>Do we need flights, bookings or exact fees?</td></tr>
+<tr><td><code>intent</code></td><td>Fact, comparison, counting, action, small talk or off-topic</td></tr>
+<tr><td><code>language</code></td><td>English, Hindi, Hinglish or other, so the reply matches</td></tr>
+<tr><td><code>flags</code></td><td>Warnings such as distress, medical emergency or a trick</td></tr></table>
+<p>How can we be sure the form is filled in correctly? We send Claude a <b>JSON schema</b>, a strict description of allowed fields and values. The API makes the reply follow that shape. The <i>shape</i> is reliable, though the <i>judgement</i> inside can still be wrong, and so later steps check again.</p>
+<h2>Why is the rewriting so useful?</h2>
+<p>We tried the raw words "saman kitna le ja sakte hain" on our search. The top result was "Fare types", and the second was a fee table. The cabin baggage rule was not in the top five at all. The rewritten English questions search for exactly the right thing.</p></section>
+
+<section class="flow"><h1 id="c14">Step 4: safety comes first</h1>
+<p>Some messages must never get a normal chatbot answer. If Claude raised one of these flags, code takes over and uses <b>fixed, pre-written words</b> or passes the chat to a person.</p>
+<table><thead><tr><th>Situation</th><th>What happens</th></tr></thead><tr><td>Suicide or self-harm</td><td>A caring fixed message with the Tele-MANAS helpline and 112. No travel talk. A case is opened</td></tr><tr><td>Medical emergency now</td><td>A fixed emergency message, and a case</td></tr><tr><td>Security threat, legal threat or a death in the family</td><td>Straight to a human agent</td></tr><tr><td>Off-topic, such as homework or share prices</td><td>A polite fixed reply about what the bot can do</td></tr><tr><td>Angry or upset</td><td>Normal answer, but calm, with no selling, and an offer of a person</td></tr><tr><td>Tries to change the bot's rules</td><td>That part is declined, and the rest is answered</td></tr></table>
+<p>Why fixed words? Because these moments are too important for improvisation. A fixed message can be read and approved in advance.</p>
+<div class="warn"><b>Be honest about this in your demo</b><p>No real agents are connected. A handover creates a case in the staff console, and nobody is watching it.</p></div></section>
+
+<section><h1 id="c15">Step 5: search, with a head start</h1>
+<p>If the form says <code>needs_policy</code>, we run the search from Part 2. But there is a neat trick to save time.</p>
+<p>Understanding the message takes a second or two. Rather than wait, the program starts searching immediately with the customer's own words. If that early search finds a good answer, we use it. If not, we search again with Claude's improved questions.</p>
+<figure><svg viewBox="0 0 700 190" font-size="12.5"><text x="0" y="18" font-weight="600">One after the other</text><g><rect x="0" y="28" width="190" height="30" rx="5" fill="#000099"/><rect x="194" y="28" width="150" height="30" rx="5" fill="#00aee5"/><rect x="348" y="28" width="190" height="30" rx="5" fill="#4b5772"/><text x="95" y="48" text-anchor="middle" style="fill:#fff">Understand</text><text x="269" y="48" text-anchor="middle">Search and grade</text><text x="443" y="48" text-anchor="middle" style="fill:#fff">Write the answer</text></g><text x="0" y="98" font-weight="600">With the head start</text><rect x="0" y="108" width="190" height="30" rx="5" fill="#000099"/><rect x="0" y="142" width="150" height="30" rx="5" fill="#00aee5"/><rect x="194" y="108" width="190" height="30" rx="5" fill="#4b5772"/><text x="95" y="128" text-anchor="middle" style="fill:#fff">Understand</text><text x="75" y="162" text-anchor="middle">Search and grade</text><text x="289" y="128" text-anchor="middle" style="fill:#fff">Write the answer</text><text x="398" y="128" font-weight="600">Finished sooner</text></svg><figcaption>Bar lengths show the idea, not exact times.</figcaption></figure>
+<p>This is like a waiter bringing water while you are still reading the menu. The price is a small wasted search when the guess was not useful. The head start is skipped when the message contains a booking reference, flight number or email, because then the customer probably wants live data, not a rule.</p></section>
+
+<section class="flow"><h1 id="c16">Step 6: Claude writes the answer</h1>
+<p>This is the main call to Claude. An LLM has no memory of its own between calls, so everything it needs must be packed into the request every time. Think of it as preparing a folder for a colleague who has forgotten everything:</p>
+<table><thead><tr><th>In the folder</th><th>Contents</th></tr></thead><tr><td><b>Standing rules</b></td><td>Who it is, where facts may come from, how to use tools, how to write</td></tr><tr><td><b>19 tools</b></td><td>Names, descriptions and what each one needs</td></tr><tr><td><b>Recent chat</b></td><td>The last 8 messages</td></tr><tr><td><b>Context</b></td><td>Current time, a list of dates, reply language, verified bookings, the open card, recent lookups</td></tr><tr><td><b>Sources</b></td><td>Up to 5 chunks, numbered [S1], [S2] and so on</td></tr><tr><td><b>The message</b></td><td>What the customer just wrote</td></tr></table>
+<p>The date list looks almost silly: "Sat 26 Dec = 2026-12-26". But LLMs can slip on calendar arithmetic, and "next Friday" must be exactly right. A ready-made list removes the guess.</p>
+<h2>How Claude uses a tool</h2>
+<p>Claude cannot run code. When it needs something, it stops writing and returns a request such as "please run <code>search_flights</code> with Delhi, Goa, 2026-12-28". Our code runs it, puts the result into the conversation and calls Claude again. This can repeat up to 5 times in one turn.</p>
+<figure><svg viewBox="0 0 700 215" font-size="13"><defs><marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5772"/></marker></defs><g fill="#eaf6fd" stroke="#00aee5"><rect x="0" y="10" width="130" height="34" rx="7"/><rect x="285" y="10" width="130" height="34" rx="7"/><rect x="570" y="10" width="130" height="34" rx="7"/></g><g text-anchor="middle" font-weight="600"><text x="65" y="32">Claude</text><text x="350" y="32">Our code</text><text x="635" y="32">Database</text></g><g stroke="#c3d2df" stroke-dasharray="4 4"><path d="M65 44V210"/><path d="M350 44V210"/><path d="M635 44V210"/></g><g stroke="#4b5772" stroke-width="1.6" marker-end="url(#c)"><path d="M67 78H346"/><path d="M352 106H631"/><path d="M633 134H354"/><path d="M348 162H69"/><path d="M67 196H346"/></g><g text-anchor="middle"><text x="207" y="71">Please run search_flights</text><text x="492" y="99">Ask for matching flights</text><text x="492" y="127">6E 9011, 13 seats, base fare 6,414</text><text x="207" y="155">Here is the result</text><text x="207" y="189">The answer, in words</text></g></svg><figcaption>The tool loop. Claude asks, our code decides whether to allow it and runs it.</figcaption></figure></section>
+
+<section><h1 id="c17">Step 7: check before showing</h1>
+<p>Claude is told to use only the evidence. We do not simply trust that. As the answer streams in, code holds back each sentence until it is complete, and checks it <b>before</b> it appears on screen.</p>
+<table><thead><tr><th>Check</th><th>Example of a failure</th></tr></thead><tr><td>Every source tag must exist</td><td>It writes [S7] when only 5 sources were given</td></tr><tr><td>Every rupee or kg figure must appear in the sources, tool results or recent chat</td><td>It adds two fares by itself and writes a total that no tool returned</td></tr><tr><td>A longer policy answer must have at least one source tag</td><td>It states a rule without saying where it came from</td></tr><tr><td>The reply must be complete</td><td>It is empty or was cut off</td></tr></table>
+<h2>A real catch</h2>
+<p>In our tests a customer asked for the total price of a trip to Goa and back. The fares were INR 7,654 and INR 10,387. Claude added them itself and wrote 18,041. The checker rejected the draft: <i>"the figure 18,041 is not in the sources or tool results"</i>. The sum was right, but the rule is that money figures come from tools and not from mental arithmetic. Claude wrote the answer again and gave the two fares separately. We later added <code>search_trip</code>, a tool that adds up the whole trip, so the bot can now give the total too.</p>
+<h2>One second chance, then honesty</h2>
+<p>When a draft fails, Claude is told what was wrong and rewrites it once, this time with extra thinking. If the second draft also fails, the customer sees "I don't have reliable information on that, so I won't guess", with a phone number and an offer of a person.</p>
+<div class="warn"><b>What this check cannot do</b><p>It compares figures and tags. It cannot tell whether a sentence without figures is a perfect summary of the source, or whether a correct figure is used in the wrong place. It lowers the risk but does not remove it.</p></div></section>
+
+<section class="flow"><h1 id="c18">Step 8: remember the chat</h1>
+<p>After each turn, the program writes down what the next turn will need. <code>store.py</code> saves it in a separate SQLite file.</p>
+<table><thead><tr><th>Remembered</th><th>Why</th></tr></thead><tr><td>Every message, with its cards and sources</td><td>To rebuild the page after a refresh</td></tr><tr><td>The recent conversation</td><td>So "the second one" makes sense</td></tr><tr><td>A short summary, renewed after every 10 turns</td><td>So long chats stay understandable without resending everything</td></tr><tr><td>Verified bookings</td><td>So the customer proves who they are only once in this chat</td></tr><tr><td>Flight and booking lookups, for 4 turns</td><td>So Claude can continue a booking without searching again</td></tr><tr><td>The open card</td><td>So we know exactly what Confirm refers to</td></tr><tr><td>A trace</td><td>So we can later see how each answer was made</td></tr></table>
+<p>Lookups are cleared as soon as something changes. Otherwise the bot might describe a booking as it was before.</p></section>
